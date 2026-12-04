@@ -1,0 +1,258 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>免疫组库日报 · 2026-12-04 / Immune Repertoire Daily</title>
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-weight:400;line-height:1.7;-webkit-font-smoothing:antialiased}
+.wrap{margin:0 auto}
+.ic{width:14px;height:14px;display:inline-block;vertical-align:-2px}
+.kicker{font-weight:500}
+.dot{opacity:.55}
+.sec-rule{height:1px}
+.chip{font-weight:500}
+a{text-decoration:none}
+.notes ul{margin:0;padding-left:18px}
+details summary{cursor:pointer;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary:before{content:"+";margin-right:9px;font-weight:400}
+details[open] summary:before{content:"2"}
+@media (max-width:640px){
+  .wrap{padding:36px 18px 72px}
+  .row{grid-template-columns:1fr;gap:3px}
+  .row .lb .en{display:inline;margin-left:6px}
+}
+
+:root{--bg:#fdfcf8;--ink:#1f1b16;--ink2:#3f3830;--muted:#8a8175;--line:#e4dccd;--line2:#efe8dc;
+--accent:#8c2f39;--accent-soft:#f6f0e4;--warm:#8a5a20;--warm-soft:#f3e8d2}
+body{background:var(--bg);color:var(--ink);
+font-family:"Source Serif 4",Georgia,"Noto Serif SC","Songti SC",serif}
+.wrap{max-width:820px;padding:72px 30px 110px}
+.kicker{font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+h1{font-size:38px;line-height:1.2;font-weight:400;letter-spacing:.01em;margin:14px 0 0}
+h1 .en{display:block;font-size:14px;font-family:Inter,"PingFang SC",sans-serif;letter-spacing:.06em;
+color:var(--muted);margin-top:10px;text-transform:uppercase}
+.sub{font-size:12.5px;color:var(--muted);margin-top:16px;display:flex;gap:9px;flex-wrap:wrap;
+border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:9px 0}
+.lead{margin-top:28px;font-size:17px;line-height:1.85;color:var(--ink2);
+padding:4px 0 4px 20px;border-left:1px solid var(--accent);background:none}
+.sec{margin-top:56px}
+h2{display:flex;align-items:baseline;gap:10px;font-size:12px;font-weight:400;letter-spacing:.22em;
+text-transform:uppercase;color:var(--ink);margin:0 0 2px;font-family:Inter,"PingFang SC",sans-serif}
+h2 .en{font-size:10px;letter-spacing:.24em;color:var(--muted)}
+h2 .n{font-size:10px;color:var(--muted);letter-spacing:.16em}
+.sec-rule{background:var(--ink);margin:8px 0 4px;height:2px}
+.sec-rule:after{content:"";display:block;height:1px;background:var(--line);margin-top:3px}
+.card{padding:26px 0 24px;margin:0;border-bottom:1px solid var(--line);background:none;border-radius:0}
+.num{font-size:11px;letter-spacing:.2em;color:var(--accent);font-family:Inter,sans-serif}
+.card h3{font-size:22px;line-height:1.5;font-weight:400;letter-spacing:.005em;margin:8px 0 4px}
+.card .t-en{font-size:13px;line-height:1.6;color:var(--muted);font-style:italic;margin:0 0 12px}
+.meta{display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:11.5px;color:var(--muted);
+font-family:Inter,sans-serif;letter-spacing:.04em;margin-bottom:16px}
+.chip{font-size:10px;letter-spacing:.12em;padding:1px 6px;border:1px solid var(--line);border-radius:0;text-transform:uppercase}
+.chip-j{color:var(--muted);background:none}
+.chip-p{color:var(--warm);background:var(--warm-soft);border-color:transparent}
+.chip-if{background:var(--warm-soft);color:#6b5f45;border-color:transparent}
+.chip-q{background:#eef2f6;color:#455a75;border-color:transparent}
+.chip-cas{background:#eef4ee;color:#3f6245;border-color:transparent}
+.row{display:grid;grid-template-columns:104px 1fr;gap:16px;padding:10px 0;border-top:1px solid var(--line2)}
+.row:first-child{border-top:0;padding-top:0}
+.row .lb{font-size:11px;color:var(--muted);font-family:Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.row .lb .en{display:block;font-size:9.5px;letter-spacing:.16em;color:#b3a99a;margin-top:2px}
+.row p{margin:0;font-size:15px;color:var(--ink2);line-height:1.8}
+a{color:var(--accent);border-bottom:1px solid rgba(140,47,57,.3)}
+a:hover{border-bottom-color:var(--accent)}
+.en-rows{margin-top:12px;padding-top:12px;border-top:1px solid var(--line2)}
+.en-rows p{margin:0 0 4px;font-size:12.5px;color:#9c9384;font-style:italic;line-height:1.75}
+.item{border-top:1px solid var(--line);padding:15px 0}
+.item .zh{font-size:15.5px;color:var(--ink)}
+.item .en{font-size:12.5px;color:var(--muted);font-style:italic;margin-top:2px}
+.item .v{font-size:11px;color:#b3a99a;margin-top:4px;display:flex;gap:8px;flex-wrap:wrap;font-family:Inter,sans-serif;letter-spacing:.06em}
+.item .note{font-size:13.5px;color:var(--ink2);margin-top:6px;line-height:1.75}
+.notes{margin-top:16px;background:var(--accent-soft);border:0;border-left:2px solid var(--line);padding:18px 22px;border-radius:0}
+.notes li{font-size:12.5px;color:var(--muted);line-height:1.85}
+details{border-top:1px solid var(--line);padding:12px 0}
+details summary{font-size:13.5px;color:var(--ink2)}
+details summary:before{color:#b3a99a}
+details .ab{font-size:12.5px;color:var(--muted);margin:10px 0 4px;line-height:1.8}
+details .src{font-size:11px;color:#b3a99a;margin-top:2px;font-family:Inter,sans-serif;letter-spacing:.06em}
+footer{margin-top:60px;padding-top:16px;border-top:2px solid var(--ink);font-size:11px;color:#b3a99a;line-height:1.9;font-family:Inter,sans-serif;letter-spacing:.04em}
+</style></head><body><div style="max-width:820px;margin:0 auto;padding:26px 30px 0;font-family:Inter,-apple-system,Segoe UI,PingFang SC,sans-serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#b3a99a"><a href="./index.html" style="color:#8c2f39;text-decoration:none;border-bottom:1px solid rgba(140,47,57,.3)">&larr; 全部日报 All issues</a></div><div class="wrap">
+<div class="kicker">Immune Repertoire · Daily Digest</div>
+<h1>免疫组库日报<span class="en">Immune Repertoire Daily</span></h1>
+<div class="sub"><span>2026-12-04</span><span class="dot">/</span><span>窗口 2026-12-01 – 2026-12-04</span><span class="dot">/</span><span>期刊 3 · 预印本 1</span><span class="dot">/</span><span>Journals 3 · Preprints 1</span></div>
+<p class="lead">今日 4 条（期刊 3 / 预印本 1）：AlphaFold 3 的 TCR 特异性判别被拆开看——整体置信度只够粗筛，真正分得开肽的是 CDR3 与肽的短程接触；硬脑膜在慢性感染中自建 B 细胞生成龛，长出一套与脾不同的 Ig 组库。 / 4 items today (3 journal, 1 preprint): AlphaFold 3 TCR specificity dissected—overall confidence suffices only for coarse screens while short-range CDR3-peptide contacts separate peptides; and the dura mater runs an autonomous B lymphopoiesis niche producing a repertoire distinct from the spleen.</p>
+<section class="sec"><h2>精选<span class="en">Selected</span><span class="n">2</span></h2><div class="sec-rule"></div>
+<article class="card">
+<div class="num">01</div>
+<h3>AlphaFold 3 判 TCR 特异性到底行不行：整体置信度只够粗筛，真正分得开肽的是 CDR3–肽的短程接触</h3>
+<p class="t-en">Structural resolution of T-cell receptor specificity in AlphaFold 3 predictions</p>
+<div class="meta"><span>bioRxiv (bioinformatics)</span><span class="dot">/</span><span>2026-12-03</span><span class="dot">/</span><span class="chip chip-p">预印本 Preprint</span></div>
+<div class="rows"><div class="row"><div class="lb">做了什么<span class="en">What</span></div><p>把「AF3 能不能认对肽」拆成可检验的几层。做法核心是交叉设计：同一个 HLA 等位基因上，用两个 TCR × 两个肽互相交叉，这样受体侧与肽侧的基线分会被抵消掉。结果显示这些基线偏移能解释 36.5–68.5% 的分数方差；扣掉之后，AF3 的整体置信度在 1,635 个测试里仍有 83–86% 能把正确配对挑到诱饵之上。但一旦把变量收紧——固定 TCR 框架与 HLA-B*27:05、只换 48 个肽——整体置信度（ipTM）就掉到随机水平（AUROC 0.49）。真正带来区分度的是短程（&lt;4.5 Å）的 CDR3–肽接触，它在氨基酸化学特征之外还多出 +0.358 bits。稳定性方面：换随机种子时，野生型复合物上被预测的接触变化比例是 58.3%，而 22 个突变体晶体对之间只有 14.6%；同时 PDB 模板会明显偏置 CDR3 环的构象。作者据此给了操作建议：粗筛用整体置信度，细排肽用局部接触，评估突变用多随机种子 + 无模板。</p></div>
+<div class="row"><div class="lb">为什么重要<span class="en">Why</span></div><p>这篇是给「用 AF3 做 TCR–pMHC 打分」这件事降温的：它证明整体置信度里混着大量受体/肽基线，同一批数据换个设计就能从 83–86% 掉到随机。对我们直接有用的三条：①如果我们拿 AF3 去筛候选表位，必须先做交叉/基线校正，否则「AF3 说这个肽结合」几乎没有特异性含义；②细排时看 &lt;4.5 Å 的 CDR3–肽接触数，而不是 ipTM；③报突变影响时必须多 seed 无模板跑，否则读到的是模板偏置。方法学上的加分是它把「分数方差从哪来」量化了，这比再刷一个 benchmark 有用。</p></div></div>
+<div class="rows en-rows">
+<p>Across two TCRs crossed against two peptides on one HLA allele, receptor and peptide baseline score offsets explained 36.5-68.5% of score variance; after removing them AlphaFold&#x27;s overall confidence still ranked matching pairs above decoys in 83-86% of 1,635 tests, but with the TCR framework and HLA-B*27:05 held fixed across 48 peptide-swapped tests ipTM performed at chance (AUROC 0.49); short-range (&lt;4.5 A) CDR3-peptide contacts added +0.358 bits beyond amino-acid chemistry, predicted contacts changed on 58.3% of wild-type complexes across random seeds versus 14.6% across 22 mutant crystal pairs, and PDB templates biased CDR3 loops, supporting overall confidence for coarse screens, local contacts for fine peptide ranking and multi-seed template-free runs for mutations.</p>
+<p class="why-en">It quantifies where AF3 confidence comes from and shows that without baseline correction and contact-level readout the score carries little specificity information, which sets concrete rules for using AF3 to triage candidate epitopes or to assess mutation effects.</p>
+</div>
+<a class="link" href="https://doi.org/10.64898/2026.12.03.770993"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="ic"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg> https://doi.org/10.64898/2026.12.03.770993</a>
+</article>
+<article class="card">
+<div class="num">02</div>
+<h3>硬脑膜是能自给自足的 B 细胞生成龛：慢性感染下撑起一套与脾不同的 Ig 组库</h3>
+<p class="t-en">The dura mater maintains autonomous B cell lymphopoiesis and antibody diversification during chronic Trypanosoma brucei infection</p>
+<div class="meta"><span>PLoS biology</span><span class="dot">/</span><span>2026-12-03</span><span class="dot">/</span><span class="chip chip-j">期刊 Journal</span><span class="chip chip-if" title="JCR 影响因子（第三方数据快照，仅供粗筛）">IF 7.2</span><span class="chip chip-q" title="JCR 分区（第三方数据快照）">JCR Q1</span><span class="chip chip-cas" title="中科院分区（第三方数据快照）">中科院 1区</span></div>
+<div class="rows"><div class="row"><div class="lb">做了什么<span class="en">What</span></div><p>用慢性布氏锥虫（Trypanosoma brucei）感染小鼠制造外周 B 细胞耗竭，再看硬脑膜这套边界 B 细胞还在不在。结论是：在骨髓与脾都被拖垮的情况下，硬脑膜仍维持完整的 B 细胞生成，靠的是硬脑膜基质来源的趋化与促存活因子，且雌雄一致。更关键的是组库层面——硬脑膜来源 B 细胞的免疫球蛋白组库与脾不同，慢性感染期以 Ighv1 家族为主。这些在 CNS 边界就地产生的抗体是多反应性的，既能认 CNS 抗原也能认寄生虫抗原。功能上，把硬脑膜 B 细胞或其同源抗体过继给 B 细胞缺陷鼠，能延迟虫血症出现；而同一批感染宿主的脾 B 细胞做不到。</p></div>
+<div class="row"><div class="lb">为什么重要<span class="en">Why</span></div><p>它把「组库是分室的」这件事做成了功能证据，而不只是描述差异：一个解剖上的边界组织在系统免疫崩掉时自己维持 B 细胞生成、自己长出一套偏移的 Ig 组库（Ighv1 家族占优）、并且这套局部抗体真的能保护。对我们的意义有三层：①抽血或取脾做 BCR 组库时，不能默认它代表全身——屏障/边界隔室可能有完全不重叠的应答；②CNS 边界局部产生的多反应性抗体是神经感染与神经自身免疫的共同候选机制，值得在脑膜/CSF 组库里专门看 IGHV1 家族与多反应性签名；③「过继硬脑膜 B 细胞优于脾 B 细胞」是一个可复现的功能对照设计，我们自己比较不同来源 B 细胞时可以直接借。局限是纯小鼠模型、单一病原，人类硬脑膜能否同样自主生成 B 细胞仍待验证。</p></div></div>
+<div class="rows en-rows">
+<p>In mice with chronic Trypanosoma brucei infection and peripheral B cell depletion, the dura mater sustained intact B cell lymphopoiesis independently of bone marrow and spleen through dura-derived stromal chemotactic and pro-survival factors; dura-derived B cells carried an immunoglobulin repertoire distinct from the splenic repertoire and dominated by Ighv1 family members during chronic infection, and locally produced antibodies at CNS borders were polyreactive against both CNS and parasite antigens; adoptive transfer of dura mater B cells or their cognate antibodies delayed parasitaemia onset whereas splenic B cells from infected hosts did not.</p>
+<p class="why-en">It turns compartmentalised repertoire organisation into functional evidence: a border tissue keeps its own B lymphopoiesis and a skewed Ighv1-dominated repertoire that protects, which argues against treating blood or spleen BCR repertoires as system-wide and nominates CNS-border IGHV1 polyreactive antibodies for neuroinfection and neuroautoimmunity, while the dura-versus-spleen adoptive transfer is a reusable functional control.</p>
+</div>
+<a class="link" href="https://doi.org/10.1371/journal.pbio.3004040"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="ic"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg> https://doi.org/10.1371/journal.pbio.3004040</a>
+</article>
+</section>
+<section class="sec"><h2>其他<span class="en">More</span><span class="n">2</span></h2><div class="sec-rule"></div>
+<div class="item"><div class="zh">小鼠子宫的组织驻留 Treg：非孕内膜就已存在、TCR 组库多克隆，孕期扩增并促进子宫血管重塑</div>
+<div class="en">Tissue-resident uterine FOXP3+ T cells support uterine remodeling and placental development in mice</div>
+<div class="v">Cell reports<span class="dot">/</span>2026-12-02<span class="dot">/</span>IF 6.9 · JCR Q1 · 中科院 1区<span class="dot">/</span><a href="https://doi.org/10.1016/j.celrep.2026.118277">链接/Link</a></div>
+<div class="note">表型 + 转录组 + 连体共生证明非孕子宫内膜就有一群 CD25 低/阴、驻留效应记忆表型的 uTreg，TCR 组库为多克隆（这里组库是「未被寡克隆选择」的读数，不是克隆追踪）；孕期扩增、维持驻留表型与多克隆性，并上调缺氧应答与血管发育程序；体外能促子宫微血管内皮增殖，早孕选择性清除造成明显宫内生长受限但不影响着床。与组库方法的关联在于组织驻留 Treg 的克隆结构，可作为我们看黏膜/组织 Treg 时的对照背景。</div>
+</div>
+<div class="item"><div class="zh">MIS-C 与川崎病共享的「公共克隆型」抗体：浆母细胞应答差异（会议摘要，仅题录）</div>
+<div class="en">P-2115. Plasmablast responses and differences in shared &#x27;public clonotype&#x27; antibodies to SARS-CoV-2 circulating during Multisystem Inflammatory Syndrome in Children (MIS-C) in comparison to Kawasaki Disease (KD)</div>
+<div class="v">Open forum infectious diseases<span class="dot">/</span>2026-12-01<span class="dot">/</span>IF 3.8 · JCR Q1 · 中科院 4区<span class="dot">/</span><a href="https://europepmc.org/article/PMC/PMC13829616">链接/Link</a></div>
+<div class="note">OFID 增刊（Suppl 3）会议摘要 P-2115，Europe PMC 只提供题录、无 abstractText，具体数据需读 PMC 全文，故此处只记题录与主题：比较 MIS-C 与 KD 患儿针对 SARS-CoV-2 的浆母细胞应答，以及两者之间共享「公共克隆型」抗体的差异。</div>
+</div>
+</section>
+<section class="sec"><h2>备注<span class="en">Notes</span></h2><div class="sec-rule"></div>
+<div class="notes"><ul>
+<li>抓</li>
+<li>取</li>
+<li>告</li>
+<li>警</li>
+<li>：</li>
+<li>a</li>
+<li>r</li>
+<li>X</li>
+<li>i</li>
+<li>v</li>
+<li> </li>
+<li>4</li>
+<li>2</li>
+<li>9</li>
+<li>、</li>
+<li>O</li>
+<li>p</li>
+<li>e</li>
+<li>n</li>
+<li>A</li>
+<li>l</li>
+<li>e</li>
+<li>x</li>
+<li> </li>
+<li>4</li>
+<li>0</li>
+<li>3</li>
+<li>（</li>
+<li>均</li>
+<li>不</li>
+<li>影</li>
+<li>响</li>
+<li>本</li>
+<li>地</li>
+<li> </li>
+<li>I</li>
+<li>F</li>
+<li>/</li>
+<li>分</li>
+<li>区</li>
+<li>判</li>
+<li>断</li>
+<li>；</li>
+<li>预</li>
+<li>印</li>
+<li>本</li>
+<li>不</li>
+<li>标</li>
+<li> </li>
+<li>I</li>
+<li>F</li>
+<li>）</li>
+<li>。</li>
+<li>E</li>
+<li>u</li>
+<li>r</li>
+<li>o</li>
+<li>p</li>
+<li>e</li>
+<li> </li>
+<li>P</li>
+<li>M</li>
+<li>C</li>
+<li> </li>
+<li>期</li>
+<li>刊</li>
+<li>侧</li>
+<li>今</li>
+<li>日</li>
+<li>正</li>
+<li>常</li>
+<li>（</li>
+<li>期</li>
+<li>刊</li>
+<li> </li>
+<li>3</li>
+<li> </li>
+<li>条</li>
+<li>）</li>
+<li>。</li>
+<li>第</li>
+<li> </li>
+<li>4</li>
+<li> </li>
+<li>条</li>
+<li>为</li>
+<li>会</li>
+<li>议</li>
+<li>摘</li>
+<li>要</li>
+<li>，</li>
+<li>仅</li>
+<li>有</li>
+<li>题</li>
+<li>录</li>
+<li>、</li>
+<li>无</li>
+<li>摘</li>
+<li>要</li>
+<li>正</li>
+<li>文</li>
+<li>，</li>
+<li>未</li>
+<li>转</li>
+<li>述</li>
+<li>未</li>
+<li>读</li>
+<li>到</li>
+<li>的</li>
+<li>数</li>
+<li>据</li>
+<li>。</li>
+</ul></div></section>
+<section class="sec"><h2>全部条目<span class="en">All entries</span><span class="n">4</span></h2><div class="sec-rule"></div>
+<details><summary>Tissue-resident uterine FOXP3+ T cells support uterine remodeling and placental development in mice</summary><div class="src">Cell reports · 2026-12-02 · 期刊 Journal · IF 6.9 · JCR Q1 · 中科院 1区</div>
+<div class="ab">Regulatory T cells (Tregs) are essential for maternal-fetal tolerance, yet their roles beyond immune regulation remain incompletely understood. Using phenotypic, transcriptional, and parabiosis approaches in mice, we identify a population of tissue-resident uterine Tregs (uTregs) present in the non-pregnant endometrium. These uTregs display a low or absent CD25 expression, a resident effector-memory phenotype, and a polyclonal T cell receptor repertoire. Transcriptomic profiling distinguishes uTregs from circulating and other tissue-resident Tregs and reveals enrichment in extracellular matrix remodeling and vasculogenesis programs. During pregnancy, uTregs expand while maintaining their resident phenotype and polyclonal repertoire, and upregulate hypoxia response and vascular-development pathways. uTregs promote uterine microvascular endothelial cell proliferation in vitro, while their selective depletion during early gestation causes marked intra-uterine growth retardation without impairing implantation. These findings identify tissue-resident uTregs as key regulators of uterine remodeling and placental development, revealing a trophic function beyond maternal-fetal immune tolerance, required for normal fetal growth.</div>
+<div class="ab"><a href="https://doi.org/10.1016/j.celrep.2026.118277">https://doi.org/10.1016/j.celrep.2026.118277</a></div>
+</details>
+<details><summary>The dura mater maintains autonomous B cell lymphopoiesis and antibody diversification during chronic Trypanosoma brucei infection</summary><div class="src">PLoS biology · 2026-12-03 · 期刊 Journal · IF 7.2 · JCR Q1 · 中科院 1区</div>
+<div class="ab">The dura mater hosts a rich population of B cell progenitors, but its capacity to sustain B cell development during systemic lymphopenia remains unclear. Using a murine model of chronic Trypanosoma brucei infection, which induces peripheral B cell depletion, we demonstrate that the dura mater maintains intact B cell lymphopoiesis independently of bone marrow and spleen in both male and female mice, in a process involving various chemotactic and pro-survival factors derived from the dura mater stroma. Furthermore, dura mater-derived B cells exhibit an immunoglobulin repertoire that is distinct from the splenic repertoire and is dominated by Ighv1 family members during chronic infection. The immunoglobulins produced locally at the central nervous system (CNS) borders are polyreactive and able to recognise both CNS and parasite antigens. Lastly, adoptive transfer of dura mater B cells, or their cognate antibodies, into B cell-deficient mice delays parasitaemia onset, whereas splenic B cells from infected hosts fail to confer similar protection. These findings identify the dura mater as a resilient, autonomous B cell lymphopoietic niche that shapes specialised humoral responses during chronic infections, highlighting its potential role in coordinating immune defence when conventional lymphoid organs are compromised.</div>
+<div class="ab"><a href="https://doi.org/10.1371/journal.pbio.3004040">https://doi.org/10.1371/journal.pbio.3004040</a></div>
+</details>
+<details><summary>P-2115. Plasmablast responses and differences in shared &#x27;public clonotype&#x27; antibodies to SARS-CoV-2 circulating during Multisystem Inflammatory Syndrome in Children (MIS-C) in comparison to Kawasaki Disease (KD)</summary><div class="src">Open forum infectious diseases · 2026-12-01 · 期刊 Journal · IF 3.8 · JCR Q1 · 中科院 4区</div>
+<div class="ab"><a href="https://europepmc.org/article/PMC/PMC13829616">https://europepmc.org/article/PMC/PMC13829616</a></div>
+</details>
+<details><summary>Structural resolution of T-cell receptor specificity in AlphaFold 3 predictions</summary><div class="src">bioRxiv (bioinformatics) · 2026-12-03 · 预印本 Preprint</div>
+<div class="ab">AlphaFold 3 predicts 3D T-cell receptor (TCR)-peptide-human leukocyte antigen (HLA) structures, yet how finely it distinguishes true peptide targets remains unclear. Crossing two TCRs against two peptides on one HLA allele cancels receptor and peptide baseline scores. In repertoire benchmarks, those baseline offsets explain 36.5-68.5% of score variance. After removing them, AlphaFold&#x27;s overall confidence scores still pick matching pairs over decoys in 83-86% of 1,635 tests. When the TCR framework and HLA-B*27:05 are held fixed across 48 peptide-swapped tests, overall confidence (ipTM) performs at chance (AUROC 0.49). Instead, short-range (&lt;4.5 A) CDR3-peptide contacts improve pairing predictions (+0.358 bits) beyond amino-acid chemistry. Across random seeds, more predicted contacts change on wild-type complexes (58.3%) than across 22 mutant crystal pairs (14.6%), and PDB templates bias CDR3 loops. These findings guide practical TCR-peptide ranking: use overall confidence for coarse screens, local contacts for fine peptide ranking, and multi-seed template-free runs for mutations.</div>
+<div class="ab"><a href="https://www.biorxiv.org/content/10.64898/2026.12.03.770993v1">https://www.biorxiv.org/content/10.64898/2026.12.03.770993v1</a></div>
+</details>
+</section>
+<footer>来源 Sources：Europe PMC（MEDLINE + 预印本库）· bioRxiv / medRxiv RSS · arXiv q-bio · OpenAlex (best effort)<br>生成 Generated 2026-12-04 09:05 (UTC+8) · 扫描 lit-scan/scan.py · 渲染 lit-scan/render.py</footer>
+</div></body></html>
