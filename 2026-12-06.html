@@ -1,0 +1,188 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>免疫组库日报 · 2026-12-06 / Immune Repertoire Daily</title>
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-weight:400;line-height:1.7;-webkit-font-smoothing:antialiased}
+.wrap{margin:0 auto}
+.ic{width:14px;height:14px;display:inline-block;vertical-align:-2px}
+.kicker{font-weight:500}
+.dot{opacity:.55}
+.sec-rule{height:1px}
+.chip{font-weight:500}
+a{text-decoration:none}
+.notes ul{margin:0;padding-left:18px}
+details summary{cursor:pointer;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary:before{content:"+";margin-right:9px;font-weight:400}
+details[open] summary:before{content:"2"}
+@media (max-width:640px){
+  .wrap{padding:36px 18px 72px}
+  .row{grid-template-columns:1fr;gap:3px}
+  .row .lb .en{display:inline;margin-left:6px}
+}
+
+:root{--bg:#fdfcf8;--ink:#1f1b16;--ink2:#3f3830;--muted:#8a8175;--line:#e4dccd;--line2:#efe8dc;
+--accent:#8c2f39;--accent-soft:#f6f0e4;--warm:#8a5a20;--warm-soft:#f3e8d2}
+body{background:var(--bg);color:var(--ink);
+font-family:"Source Serif 4",Georgia,"Noto Serif SC","Songti SC",serif}
+.wrap{max-width:820px;padding:72px 30px 110px}
+.kicker{font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+h1{font-size:38px;line-height:1.2;font-weight:400;letter-spacing:.01em;margin:14px 0 0}
+h1 .en{display:block;font-size:14px;font-family:Inter,"PingFang SC",sans-serif;letter-spacing:.06em;
+color:var(--muted);margin-top:10px;text-transform:uppercase}
+.sub{font-size:12.5px;color:var(--muted);margin-top:16px;display:flex;gap:9px;flex-wrap:wrap;
+border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:9px 0}
+.lead{margin-top:28px;font-size:17px;line-height:1.85;color:var(--ink2);
+padding:4px 0 4px 20px;border-left:1px solid var(--accent);background:none}
+.sec{margin-top:56px}
+h2{display:flex;align-items:baseline;gap:10px;font-size:12px;font-weight:400;letter-spacing:.22em;
+text-transform:uppercase;color:var(--ink);margin:0 0 2px;font-family:Inter,"PingFang SC",sans-serif}
+h2 .en{font-size:10px;letter-spacing:.24em;color:var(--muted)}
+h2 .n{font-size:10px;color:var(--muted);letter-spacing:.16em}
+.sec-rule{background:var(--ink);margin:8px 0 4px;height:2px}
+.sec-rule:after{content:"";display:block;height:1px;background:var(--line);margin-top:3px}
+.card{padding:26px 0 24px;margin:0;border-bottom:1px solid var(--line);background:none;border-radius:0}
+.num{font-size:11px;letter-spacing:.2em;color:var(--accent);font-family:Inter,sans-serif}
+.card h3{font-size:22px;line-height:1.5;font-weight:400;letter-spacing:.005em;margin:8px 0 4px}
+.card .t-en{font-size:13px;line-height:1.6;color:var(--muted);font-style:italic;margin:0 0 12px}
+.meta{display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:11.5px;color:var(--muted);
+font-family:Inter,sans-serif;letter-spacing:.04em;margin-bottom:16px}
+.chip{font-size:10px;letter-spacing:.12em;padding:1px 6px;border:1px solid var(--line);border-radius:0;text-transform:uppercase}
+.chip-j{color:var(--muted);background:none}
+.chip-p{color:var(--warm);background:var(--warm-soft);border-color:transparent}
+.chip-if{background:var(--warm-soft);color:#6b5f45;border-color:transparent}
+.chip-q{background:#eef2f6;color:#455a75;border-color:transparent}
+.chip-cas{background:#eef4ee;color:#3f6245;border-color:transparent}
+.row{display:grid;grid-template-columns:104px 1fr;gap:16px;padding:10px 0;border-top:1px solid var(--line2)}
+.row:first-child{border-top:0;padding-top:0}
+.row .lb{font-size:11px;color:var(--muted);font-family:Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.row .lb .en{display:block;font-size:9.5px;letter-spacing:.16em;color:#b3a99a;margin-top:2px}
+.row p{margin:0;font-size:15px;color:var(--ink2);line-height:1.8}
+a{color:var(--accent);border-bottom:1px solid rgba(140,47,57,.3)}
+a:hover{border-bottom-color:var(--accent)}
+.en-rows{margin-top:12px;padding-top:12px;border-top:1px solid var(--line2)}
+.en-rows p{margin:0 0 4px;font-size:12.5px;color:#9c9384;font-style:italic;line-height:1.75}
+.item{border-top:1px solid var(--line);padding:15px 0}
+.item .zh{font-size:15.5px;color:var(--ink)}
+.item .en{font-size:12.5px;color:var(--muted);font-style:italic;margin-top:2px}
+.item .v{font-size:11px;color:#b3a99a;margin-top:4px;display:flex;gap:8px;flex-wrap:wrap;font-family:Inter,sans-serif;letter-spacing:.06em}
+.item .note{font-size:13.5px;color:var(--ink2);margin-top:6px;line-height:1.75}
+.notes{margin-top:16px;background:var(--accent-soft);border:0;border-left:2px solid var(--line);padding:18px 22px;border-radius:0}
+.notes li{font-size:12.5px;color:var(--muted);line-height:1.85}
+details{border-top:1px solid var(--line);padding:12px 0}
+details summary{font-size:13.5px;color:var(--ink2)}
+details summary:before{color:#b3a99a}
+details .ab{font-size:12.5px;color:var(--muted);margin:10px 0 4px;line-height:1.8}
+details .src{font-size:11px;color:#b3a99a;margin-top:2px;font-family:Inter,sans-serif;letter-spacing:.06em}
+footer{margin-top:60px;padding-top:16px;border-top:2px solid var(--ink);font-size:11px;color:#b3a99a;line-height:1.9;font-family:Inter,sans-serif;letter-spacing:.04em}
+</style></head><body><div style="max-width:820px;margin:0 auto;padding:26px 30px 0;font-family:Inter,-apple-system,Segoe UI,PingFang SC,sans-serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#b3a99a"><a href="./index.html" style="color:#8c2f39;text-decoration:none;border-bottom:1px solid rgba(140,47,57,.3)">&larr; 全部日报 All issues</a></div><div class="wrap">
+<div class="kicker">Immune Repertoire · Daily Digest</div>
+<h1>免疫组库日报<span class="en">Immune Repertoire Daily</span></h1>
+<div class="sub"><span>2026-12-06</span><span class="dot">/</span><span>窗口 2026-12-03 – 2026-12-06</span><span class="dot">/</span><span>期刊 3 · 预印本 0</span><span class="dot">/</span><span>Journals 3 · Preprints 0</span></div>
+<p class="lead">今日 3 条（全期刊）：40 万个人 T 细胞把克隆型、转录状态与抗原特异性对齐——克隆扩增随年龄上升、扩增克隆仍留一小撮可自我更新的干样储备，且单克隆可携带多条有效 TCR 转录本；PSC 肝内扩增 B 克隆带抗原呈递表型，并从中钓出抗 α-actinin-4 抗体，血清阳性与更短的无移植生存相关。 / 3 items today (all journal): 400,000 human T cells align clonotype, transcriptional state and antigen specificity—expansion rises with age, expanded clones keep a small self-renewing stem-like reservoir and a single clone can carry several productive TCR transcripts; and expanded liver B clones in primary sclerosing cholangitis show antigen-presenting features and yield anti-alpha-actinin-4 antibodies associated with shorter transplant-free survival.</p>
+<section class="sec"><h2>精选<span class="en">Selected</span><span class="n">2</span></h2><div class="sec-rule"></div>
+<article class="card">
+<div class="num">01</div>
+<h3>40 万个人记忆 T 细胞的「克隆—转录—抗原」三联图谱：扩增随年龄升、扩增克隆留着干样储备，且一个克隆能带多条有效 TCR 转录本</h3>
+<p class="t-en">The clonal and transcriptional architecture underlying human T cell diversity and memory</p>
+<div class="meta"><span>Science advances</span><span class="dot">/</span><span>2026-12-04</span><span class="dot">/</span><span class="chip chip-j">期刊 Journal</span><span class="chip chip-if" title="JCR 影响因子（第三方数据快照，仅供粗筛）">IF 12.5</span><span class="chip chip-q" title="JCR 分区（第三方数据快照）">JCR Q1</span><span class="chip chip-cas" title="中科院分区（第三方数据快照）">中科院 1区</span></div>
+<div class="rows"><div class="row"><div class="lb">做了什么<span class="en">What</span></div><p>对 4 位健康供者（27–73 岁）约 40 万个人 T 细胞做单细胞转录组 + TCR 测序，把克隆型身份、转录状态和抗原特异性三者对齐。主要读数：①克隆扩增随年龄上升，CD8 尤其明显；②扩增克隆的转录状态相当分散，但里面始终保留一个小比例的干样（stem-like）细胞池，具备自我更新能力；③有证据表明单个 T 细胞克隆可以同时携带多条有效的 TCR 转录本，符合等位基因共表达（allelic inclusion）；④方法上把「抗原驱动的扩增」与「稳定克隆的稳态维持」区分开来。</p></div>
+<div class="row"><div class="lb">为什么重要<span class="en">Why</span></div><p>这篇对我们做组库有三个直接后果。第一，「扩增 = 抗原驱动」这个默认假设被拆开了：同一个扩增的克隆里既有终末分化细胞也有干样储备，只报克隆大小会把这两种完全不同的生物学混在一起，得同时看转录状态。第二，等位基因共表达意味着**一个细胞里抓到两条 TCR 并不等于双细胞或污染**，我们做配对链质控时如果把这类细胞一律当 doublet 删掉，会系统性丢掉真实信号——判 doublet 要结合转录谱而不是只看 TCR 条数。第三，它给了一个可借的框架：把年龄、克隆大小、转录状态、抗原特异性放在同一张表里做分层，这正是我们组库数据现在缺的那一层。局限是仅 4 位供者、健康人，年龄效应只有 4 个点，别当成定量规律。</p></div></div>
+<div class="rows en-rows">
+<p>Single-cell transcriptomics plus TCR sequencing of about 400,000 individual T cells from four healthy donors aged 27 to 73 linked clonotype identity to transcriptional state and antigenic specificity, showing that clonal expansion increases with age (especially among CD8+ T cells), that expanded clones are transcriptionally diverse yet retain a small self-renewing stem-like reservoir, that single clones can carry multiple productive TCR transcripts consistent with allelic inclusion, and distinguishing antigen-driven expansion from homeostatic maintenance of stable clones.</p>
+<p class="why-en">It breaks the default equation of expansion with antigen drive by showing expanded clones mix differentiated and stem-like states, warns that multiple productive TCR transcripts per cell reflect allelic inclusion rather than doublets so pairing QC must use transcriptional identity, and offers a framework that layers age, clone size, transcriptional state and antigen specificity together.</p>
+</div>
+<a class="link" href="https://doi.org/10.1126/sciadv.aeg3832"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="ic"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg> https://doi.org/10.1126/sciadv.aeg3832</a>
+</article>
+<article class="card">
+<div class="num">02</div>
+<h3>PSC 肝里的扩增 B 克隆走「抗原呈递」路线，钓出的抗 α-actinin-4 抗体与更短的无移植生存相关</h3>
+<p class="t-en">Enrichment of antigen-presenting B cells and alpha-actinin-4 antibodies in primary sclerosing cholangitis</p>
+<div class="meta"><span>Journal of autoimmunity</span><span class="dot">/</span><span>2026-12-03</span><span class="dot">/</span><span class="chip chip-j">期刊 Journal</span><span class="chip chip-if" title="JCR 影响因子（第三方数据快照，仅供粗筛）">IF 7.0</span><span class="chip chip-q" title="JCR 分区（第三方数据快照）">JCR Q1</span><span class="chip chip-cas" title="中科院分区（第三方数据快照）">中科院 1区</span></div>
+<div class="rows"><div class="row"><div class="lb">做了什么<span class="en">What</span></div><p>对 24 例肝移植/切除标本（12 例 PSC、9 例 PBC、3 例酒精性肝病）做肝 B 细胞富集后的 scRNA-seq + BCR-seq，共 46,737 个肝 B 细胞。结果：PSC 相比 PBC 有更多 IGHG2+TNFSF9+ 记忆 B、IGHA1+ 活化记忆 B 与 IGHG1+ 浆细胞（与 ALD 无显著差异）；**PSC 的扩增克隆型更像 naive/记忆 B，并高表达抗原呈递分子 CD74、HLA-DRA、HLA-DQA1**，而 PBC 的扩增克隆型走的是浆细胞路线（FKBP11、MZB1、XBP1）。功能验证：把 3 例 PSC 肝里扩增最强的 9 个克隆型重做成单克隆抗体，用全蛋白组芯片筛抗原，命中 α-actinin-4（ACTN4），ELISA 确认结合；抗 ACTN4 血清学与 PSC 患者更短的无移植生存相关；PSC 与疾病对照肝中胆管细胞与免疫浸润均强表达 ACTN4。</p></div>
+<div class="row"><div class="lb">为什么重要<span class="en">Why</span></div><p>这是我们最关心的那条链的完整示范：**从组库出发 → 挑扩增克隆 → 重表达成抗体 → 全蛋白组筛 → 血清学定临床关联**。它证明了 BCR-seq 不只是描述克隆大小，扩增克隆本身就是抗原发现的入口。两点方法学细节值得抄：①扩增克隆要按「转录表型」分路线（抗原呈递型 vs 浆细胞型），PSC 与 PBC 的差别正是在这条轴上，而不是在克隆数量上；②验证端用全蛋白组芯片而不是候选抗原清单，命中 ACTN4 这种不在预期里的靶点。对我们的直接价值：自免疾病里如果要做「克隆→抗原」的闭环，这套五步流程可以直接套，且第一步只需要扩增克隆的转录表型做筛选。局限是样本量 12 例 PSC、单中心，且疾病对照本身也在扩增，差异是「扩增克隆的性质」而非有无扩增。</p></div></div>
+<div class="rows en-rows">
+<p>Integrated scRNA-seq and BCR-seq of 46,737 negatively enriched liver B cells from 12 PSC, 9 PBC and 3 alcohol-related liver disease explants showed isotype skewing in PSC and expanded PSC clonotypes with naive-like/memory features expressing antigen-presentation markers (CD74, HLA-DRA, HLA-DQA1) whereas expanded PBC clonotypes expressed plasma cell markers (FKBP11, MZB1, XBP1); nine most-expanded clonotypes from three PSC livers were expressed as monoclonal antibodies and screened on whole-proteome arrays, identifying alpha-actinin-4 (ACTN4) binding confirmed by ELISA, with anti-ACTN4 serology associated with shorter transplant-free survival.</p>
+<p class="why-en">It demonstrates the full repertoire-to-antigen chain—pick expanded clones, express them as antibodies, screen the whole proteome, then link serology to outcome—and shows expanded clones must be stratified by transcriptional route (antigen-presenting versus plasma cell) rather than by clone counts alone.</p>
+</div>
+<a class="link" href="https://doi.org/10.1016/j.jaut.2026.103667"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="ic"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg> https://doi.org/10.1016/j.jaut.2026.103667</a>
+</article>
+</section>
+<section class="sec"><h2>其他<span class="en">More</span><span class="n">1</span></h2><div class="sec-rule"></div>
+<div class="item"><div class="zh">把 CD45 从免疫突触里「隔离」出去降低淋巴细胞活化阈值，配合瘤内 IL-12 拓宽抗肿瘤 T 细胞组库</div>
+<div class="en">CD45 sequestration lowers the signaling threshold in lymphocytes and enhances anti-tumor immunity</div>
+<div class="v">PloS one<span class="dot">/</span>2026-12-04<span class="dot">/</span>IF 2.6 · JCR Q2 · 中科院 3区<span class="dot">/</span><a href="https://doi.org/10.1371/journal.pone.0361961">链接/Link</a></div>
+<div class="note">蛋白工程手段诱导 CD45 多价聚集，模拟免疫突触形成时内源的受体隔离，从而可调地控制 CD45 表面定位与活性。与瘤内锚定 IL-12 联用有协同：显著延缓同种小鼠黑色素瘤与癌模型的进展并延长生存，CD8 T 细胞为必需；机制上 IL-12 先启动一波抗原生成与 T 细胞致敏，随后 CD45 隔离增强引流淋巴结内肿瘤特异 CD8 的活化、扩增与功能状态。作者据此认为 CD45 隔离降低活化阈值、**拓宽肿瘤反应性 T 细胞组库**——组库在这里是功能读出（更宽的应答），不是测序层面的克隆分析，所以我们只当机制线索看。</div>
+</div>
+</section>
+<section class="sec"><h2>备注<span class="en">Notes</span></h2><div class="sec-rule"></div>
+<div class="notes"><ul>
+<li>抓</li>
+<li>取</li>
+<li>告</li>
+<li>警</li>
+<li>：</li>
+<li>O</li>
+<li>p</li>
+<li>e</li>
+<li>n</li>
+<li>A</li>
+<li>l</li>
+<li>e</li>
+<li>x</li>
+<li> </li>
+<li>4</li>
+<li>0</li>
+<li>3</li>
+<li>（</li>
+<li>不</li>
+<li>影</li>
+<li>响</li>
+<li>本</li>
+<li>地</li>
+<li> </li>
+<li>I</li>
+<li>F</li>
+<li>/</li>
+<li>分</li>
+<li>区</li>
+<li>判</li>
+<li>断</li>
+<li>）</li>
+<li>。</li>
+<li>今</li>
+<li>日</li>
+<li>无</li>
+<li>预</li>
+<li>印</li>
+<li>本</li>
+<li>命</li>
+<li>中</li>
+<li>；</li>
+<li>3</li>
+<li> </li>
+<li>条</li>
+<li>均</li>
+<li>为</li>
+<li>期</li>
+<li>刊</li>
+<li>。</li>
+</ul></div></section>
+<section class="sec"><h2>全部条目<span class="en">All entries</span><span class="n">3</span></h2><div class="sec-rule"></div>
+<details><summary>The clonal and transcriptional architecture underlying human T cell diversity and memory</summary><div class="src">Science advances · 2026-12-04 · 期刊 Journal · IF 12.5 · JCR Q1 · 中科院 1区</div>
+<div class="ab">How the human immune system builds and maintains long-lasting protective memory from a diverse repertoire of T cells remains a fundamental open question. Here, by profiling ∼400,000 individual T cells from four healthy donors aged 27 to 73 years using single-cell transcriptomics and T cell receptor (TCR) sequencing, we map the clonal landscape of the adaptive immune system at remarkable depth, connecting TCR clonotype identity with transcriptional state and antigenic specificity. We find that clonal expansion increases with age, particularly among CD8+ T cells, and that expanded clones display remarkable transcriptional diversity while retaining a small reservoir of stem-like cells capable of self-renewal. We also provide evidence that individual T cell clones can carry multiple productive TCR transcripts, consistent with allelic inclusion, and we distinguish antigen-driven expansion from homeostatic maintenance of stable clones. These findings elucidate the complex clonal architecture and functional plasticity of human T cells, providing insights into mechanisms that maintain immune memory.</div>
+<div class="ab"><a href="https://doi.org/10.1126/sciadv.aeg3832">https://doi.org/10.1126/sciadv.aeg3832</a></div>
+</details>
+<details><summary>Enrichment of antigen-presenting B cells and alpha-actinin-4 antibodies in primary sclerosing cholangitis</summary><div class="src">Journal of autoimmunity · 2026-12-03 · 期刊 Journal · IF 7.0 · JCR Q1 · 中科院 1区</div>
+<div class="ab">Primary sclerosing cholangitis (PSC) is an immune-mediated hepatobiliary disorder featuring a high prevalence of autoantibodies but the phenotype of antigen-expanded liver B cells remains unclear. To profile expanded B cell clonotypes, we negatively-enriched and viability-sorted liver B cells from 12 PSC, 9 primary biliary cholangitis (PBC) and 3 alcohol-related liver disease (ALD) explants for integrated single-cell RNA and B cell receptor sequencing (scRNA-seq/BCR-seq). ScRNA-seq of 46,737 liver B cells from all 24 livers revealed greater overall proportions of IGHG2+TNFSF9+ memory, IGHA1+ activated memory B cells and IGHG1+ plasma B cells in PSC versus PBC, with no significant differences to ALD. Expanded clonotypes in PSC livers resembled naïve-like and memory B cells, and expressed markers of antigen-presentation (CD74, HLA-DRA, HLA-DQA1). Expanded clonotypes in PBC livers conversely expressed prototypical plasma cell markers (FKBP11, MZB1, XBP1). Nine of the most-expanded clonotypes from 3 PSC livers were generated into monoclonal antibodies (mAb) and screened for antigen specificity using whole-proteome arrays. Strong binding of PSC mAb to alpha-actinin-4 (ACTN4) was confirmed by enzyme-linked immunosorbent assays and anti-ACTN4 serology associated with shorter transplant-free survival in patients with PSC. PSC and disease control livers showed strong ACTN4 expression in</div>
+<div class="ab"><a href="https://doi.org/10.1016/j.jaut.2026.103667">https://doi.org/10.1016/j.jaut.2026.103667</a></div>
+</details>
+<details><summary>CD45 sequestration lowers the signaling threshold in lymphocytes and enhances anti-tumor immunity</summary><div class="src">PloS one · 2026-12-04 · 期刊 Journal · IF 2.6 · JCR Q2 · 中科院 3区</div>
+<div class="ab">CD45 plays a central role in immune signal regulation by controlling the spatial dynamics of phosphatase activity through steric segregation of its bulky rigid extracellular domain. To modulate CD45 activity, here we develop and characterize protein engineering approaches to induce multivalent clustering of CD45, effectively mimicking the endogenous local receptor sequestration during immune synapse formation. In doing so, we engineer a biologic that enables precise, tunable control over CD45 surface localization and activity. CD45 sequestration exhibited striking synergy when administered in combination with intratumorally anchored IL-12 therapy, markedly delaying tumor progression and extending survival in syngeneic murine melanoma and carcinoma models. Immune profiling revealed that CD8 ⁺ T cells are essential mediators of this synergistic antitumor response. Mechanistically, IL-12 initiates a wave of antigen generation and T cell priming, while CD45 sequestration subsequently enhances tumor-specific CD8 ⁺ T cell activation, expansion, and functional states within the tumor-draining lymph node. These findings suggest that CD45 sequestration lowers the activation threshold of T cells, broadens the tumor-reactive T cell repertoire, and therefore promotes more robust tumor-specific T cell responses. Altogether, we establish CD45 as a promising novel target for cancer immunother</div>
+<div class="ab"><a href="https://doi.org/10.1371/journal.pone.0361961">https://doi.org/10.1371/journal.pone.0361961</a></div>
+</details>
+</section>
+<footer>来源 Sources：Europe PMC（MEDLINE + 预印本库）· bioRxiv / medRxiv RSS · arXiv q-bio · OpenAlex (best effort)<br>生成 Generated 2026-12-06 09:44 (UTC+8) · 扫描 lit-scan/scan.py · 渲染 lit-scan/render.py</footer>
+</div></body></html>
