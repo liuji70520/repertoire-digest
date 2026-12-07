@@ -1,0 +1,262 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>免疫组库日报 · 2026-12-07 / Immune Repertoire Daily</title>
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-weight:400;line-height:1.7;-webkit-font-smoothing:antialiased}
+.wrap{margin:0 auto}
+.ic{width:14px;height:14px;display:inline-block;vertical-align:-2px}
+.kicker{font-weight:500}
+.dot{opacity:.55}
+.sec-rule{height:1px}
+.chip{font-weight:500}
+a{text-decoration:none}
+.notes ul{margin:0;padding-left:18px}
+details summary{cursor:pointer;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary:before{content:"+";margin-right:9px;font-weight:400}
+details[open] summary:before{content:"2"}
+@media (max-width:640px){
+  .wrap{padding:36px 18px 72px}
+  .row{grid-template-columns:1fr;gap:3px}
+  .row .lb .en{display:inline;margin-left:6px}
+}
+
+:root{--bg:#fdfcf8;--ink:#1f1b16;--ink2:#3f3830;--muted:#8a8175;--line:#e4dccd;--line2:#efe8dc;
+--accent:#8c2f39;--accent-soft:#f6f0e4;--warm:#8a5a20;--warm-soft:#f3e8d2}
+body{background:var(--bg);color:var(--ink);
+font-family:"Source Serif 4",Georgia,"Noto Serif SC","Songti SC",serif}
+.wrap{max-width:820px;padding:72px 30px 110px}
+.kicker{font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+h1{font-size:38px;line-height:1.2;font-weight:400;letter-spacing:.01em;margin:14px 0 0}
+h1 .en{display:block;font-size:14px;font-family:Inter,"PingFang SC",sans-serif;letter-spacing:.06em;
+color:var(--muted);margin-top:10px;text-transform:uppercase}
+.sub{font-size:12.5px;color:var(--muted);margin-top:16px;display:flex;gap:9px;flex-wrap:wrap;
+border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:9px 0}
+.lead{margin-top:28px;font-size:17px;line-height:1.85;color:var(--ink2);
+padding:4px 0 4px 20px;border-left:1px solid var(--accent);background:none}
+.sec{margin-top:56px}
+h2{display:flex;align-items:baseline;gap:10px;font-size:12px;font-weight:400;letter-spacing:.22em;
+text-transform:uppercase;color:var(--ink);margin:0 0 2px;font-family:Inter,"PingFang SC",sans-serif}
+h2 .en{font-size:10px;letter-spacing:.24em;color:var(--muted)}
+h2 .n{font-size:10px;color:var(--muted);letter-spacing:.16em}
+.sec-rule{background:var(--ink);margin:8px 0 4px;height:2px}
+.sec-rule:after{content:"";display:block;height:1px;background:var(--line);margin-top:3px}
+.card{padding:26px 0 24px;margin:0;border-bottom:1px solid var(--line);background:none;border-radius:0}
+.num{font-size:11px;letter-spacing:.2em;color:var(--accent);font-family:Inter,sans-serif}
+.card h3{font-size:22px;line-height:1.5;font-weight:400;letter-spacing:.005em;margin:8px 0 4px}
+.card .t-en{font-size:13px;line-height:1.6;color:var(--muted);font-style:italic;margin:0 0 12px}
+.meta{display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:11.5px;color:var(--muted);
+font-family:Inter,sans-serif;letter-spacing:.04em;margin-bottom:16px}
+.chip{font-size:10px;letter-spacing:.12em;padding:1px 6px;border:1px solid var(--line);border-radius:0;text-transform:uppercase}
+.chip-j{color:var(--muted);background:none}
+.chip-p{color:var(--warm);background:var(--warm-soft);border-color:transparent}
+.chip-if{background:var(--warm-soft);color:#6b5f45;border-color:transparent}
+.chip-q{background:#eef2f6;color:#455a75;border-color:transparent}
+.chip-cas{background:#eef4ee;color:#3f6245;border-color:transparent}
+.row{display:grid;grid-template-columns:104px 1fr;gap:16px;padding:10px 0;border-top:1px solid var(--line2)}
+.row:first-child{border-top:0;padding-top:0}
+.row .lb{font-size:11px;color:var(--muted);font-family:Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.row .lb .en{display:block;font-size:9.5px;letter-spacing:.16em;color:#b3a99a;margin-top:2px}
+.row p{margin:0;font-size:15px;color:var(--ink2);line-height:1.8}
+a{color:var(--accent);border-bottom:1px solid rgba(140,47,57,.3)}
+a:hover{border-bottom-color:var(--accent)}
+.en-rows{margin-top:12px;padding-top:12px;border-top:1px solid var(--line2)}
+.en-rows p{margin:0 0 4px;font-size:12.5px;color:#9c9384;font-style:italic;line-height:1.75}
+.item{border-top:1px solid var(--line);padding:15px 0}
+.item .zh{font-size:15.5px;color:var(--ink)}
+.item .en{font-size:12.5px;color:var(--muted);font-style:italic;margin-top:2px}
+.item .v{font-size:11px;color:#b3a99a;margin-top:4px;display:flex;gap:8px;flex-wrap:wrap;font-family:Inter,sans-serif;letter-spacing:.06em}
+.item .note{font-size:13.5px;color:var(--ink2);margin-top:6px;line-height:1.75}
+.notes{margin-top:16px;background:var(--accent-soft);border:0;border-left:2px solid var(--line);padding:18px 22px;border-radius:0}
+.notes li{font-size:12.5px;color:var(--muted);line-height:1.85}
+details{border-top:1px solid var(--line);padding:12px 0}
+details summary{font-size:13.5px;color:var(--ink2)}
+details summary:before{color:#b3a99a}
+details .ab{font-size:12.5px;color:var(--muted);margin:10px 0 4px;line-height:1.8}
+details .src{font-size:11px;color:#b3a99a;margin-top:2px;font-family:Inter,sans-serif;letter-spacing:.06em}
+footer{margin-top:60px;padding-top:16px;border-top:2px solid var(--ink);font-size:11px;color:#b3a99a;line-height:1.9;font-family:Inter,sans-serif;letter-spacing:.04em}
+</style></head><body><div style="max-width:820px;margin:0 auto;padding:26px 30px 0;font-family:Inter,-apple-system,Segoe UI,PingFang SC,sans-serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#b3a99a"><a href="./index.html" style="color:#8c2f39;text-decoration:none;border-bottom:1px solid rgba(140,47,57,.3)">&larr; 全部日报 All issues</a></div><div class="wrap">
+<div class="kicker">Immune Repertoire · Daily Digest</div>
+<h1>免疫组库日报<span class="en">Immune Repertoire Daily</span></h1>
+<div class="sub"><span>2026-12-07</span><span class="dot">/</span><span>窗口 2026-12-04 – 2026-12-07</span><span class="dot">/</span><span>期刊 1 · 预印本 0</span><span class="dot">/</span><span>Journals 1 · Preprints 0</span></div>
+<p class="lead">今日 1 条（期刊）：把健康供者的病毒特异 T 细胞冻存后再转 CAR——TRB CDR3 测序证明病毒特异克隆型在冻融与 CAR 转导后仍被富集，抗病毒与抗肿瘤两种特异性可以并存；预印本侧今日整体不可达（bioRxiv/medRxiv 连接超时），故只有期刊来源。 / 1 item today (journal): cryopreserved healthy-donor virus-specific T cells engineered with CAR—TRB CDR3 sequencing shows virus-specific clonotypes stay enriched through freeze-thaw and CAR transduction, with antiviral and antitumor specificities coexisting; the preprint side was unreachable today (bioRxiv/medRxiv timed out), so only journal sources contributed.</p>
+<section class="sec"><h2>精选<span class="en">Selected</span><span class="n">1</span></h2><div class="sec-rule"></div>
+<article class="card">
+<div class="num">01</div>
+<h3>健康供者的病毒特异 T 细胞冻存后转 CAR：TRB CDR3 证明病毒特异克隆型在冻融与转导后仍被富集，抗病毒与抗肿瘤功能并存</h3>
+<p class="t-en">Modular virus-specific CAR-T cells derived from cryopreserved healthy donor VSTs support the development of an off-the-shelf CAR-T cell immunotherapy platform</p>
+<div class="meta"><span>Oncoimmunology</span><span class="dot">/</span><span>2026-12-05</span><span class="dot">/</span><span class="chip chip-j">期刊 Journal</span><span class="chip chip-if" title="JCR 影响因子（第三方数据快照，仅供粗筛）">IF 6.3</span><span class="chip chip-q" title="JCR 分区（第三方数据快照）">JCR Q1</span><span class="chip chip-cas" title="中科院分区（第三方数据快照）">中科院 2区</span></div>
+<div class="rows"><div class="row"><div class="lb">做了什么<span class="en">What</span></div><p>把「病毒特异 T 细胞（VST）」当成现成 CAR-T 的平台来搭流程：从病毒血清阳性健康供者出发，用肽段刺激 + 细胞因子支持扩增出 EBV 与 CMV 特异 T 细胞，按 GMP 兼容流程冻存；复苏后用抗 CD3/CD28 磁珠或单抗 CD3 再激活，再借慢病毒转第二代 CAR（CAR19 打 B 细胞肿瘤、CAR84 打 AML）。过程中用 **TRB CDR3 测序监控病毒特异克隆型**。结果：VST 能成功扩增并冻存，复苏后仍保留强病毒依赖的脱颗粒与细胞因子应答，测序显示病毒特异克隆型被富集，且只杀伤负载对应肽段的靶细胞（抗病毒活性成立）；**单抗 CD3 再激活比 CD3/CD28 更能表达 CAR，同时保住了抗病毒活性**；CAR19-VST 能杀 CD19⁺ 白血病细胞并对病毒肽脱颗粒，CAR84 改造的 CMVST 同样保留抗病毒功能并打 CD84⁺ 肿瘤细胞。</p></div>
+<div class="row"><div class="lb">为什么重要<span class="en">Why</span></div><p>这篇的组库价值不在新方法，而在**用 TRB CDR3 给细胞治疗产品做「身份质控」**：在扩增、冻存、复苏、再激活、CAR 转导这一长串操作之后，还能证明「富集的仍是病毒特异克隆型」，这是把组库测序当放行指标（release assay）在用的写法。对我们有两点可借：①如果将来要评估任何体外扩增/基因改造后的 T 细胞产品，克隆型富集度是比「比例」更稳的读数，因为它不受总细胞数变化影响；②「抗病毒特异性 + 抗肿瘤特异性并存」意味着 CAR 只是叠加上去的效应臂，内源 TCR 仍在——所以做这类产品的组库分析时，TRB 克隆型不能只当背景，它是产品安全性的组成部分（GVHD 风险低正是因为 TCR 组库受限）。局限是纯临床前、样本量小，克隆型数据只有富集描述、没给多样性指数或克隆共享分析。</p></div></div>
+<div class="rows en-rows">
+<p>A GMP-compatible preclinical protocol expanded and cryopreserved EBV- and CMV-specific T cells from virus-seropositive healthy donors by peptide stimulation plus cytokine support, reactivated thawed cells with anti-CD3/CD28 beads or anti-CD3 antibody, and transduced second-generation CAR19 or CAR84 constructs; TRB CDR3 sequencing tracked virus-specific clonotypes, which remained enriched after thawing and transduction while cells kept virus-dependent degranulation, cytokine responses and peptide-restricted killing, and anti-CD3 stimulation gave better CAR expression than anti-CD3/CD28 while preserving antiviral activity.</p>
+<p class="why-en">It uses TRB CDR3 sequencing as an identity release assay across expansion, cryopreservation, reactivation and CAR transduction, showing clonal enrichment is a stabler readout than proportions for engineered T cell products and that the retained endogenous antiviral TCR repertoire is part of the safety argument for low GVHD risk.</p>
+</div>
+<a class="link" href="https://doi.org/10.1080/2162402x.2026.2770965"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="ic"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg> https://doi.org/10.1080/2162402x.2026.2770965</a>
+</article>
+</section>
+<section class="sec"><h2>备注<span class="en">Notes</span></h2><div class="sec-rule"></div>
+<div class="notes"><ul>
+<li>抓</li>
+<li>取</li>
+<li>告</li>
+<li>警</li>
+<li>：</li>
+<li>b</li>
+<li>i</li>
+<li>o</li>
+<li>R</li>
+<li>x</li>
+<li>i</li>
+<li>v</li>
+<li> </li>
+<li>九</li>
+<li>个</li>
+<li>学</li>
+<li>科</li>
+<li>与</li>
+<li> </li>
+<li>m</li>
+<li>e</li>
+<li>d</li>
+<li>R</li>
+<li>x</li>
+<li>i</li>
+<li>v</li>
+<li> </li>
+<li>R</li>
+<li>S</li>
+<li>S</li>
+<li> </li>
+<li>全</li>
+<li>部</li>
+<li>连</li>
+<li>接</li>
+<li>超</li>
+<li>时</li>
+<li>（</li>
+<li>c</li>
+<li>u</li>
+<li>r</li>
+<li>l</li>
+<li> </li>
+<li>实</li>
+<li>测</li>
+<li> </li>
+<li>4</li>
+<li>0</li>
+<li> </li>
+<li>s</li>
+<li> </li>
+<li>返</li>
+<li>回</li>
+<li> </li>
+<li>0</li>
+<li>0</li>
+<li>0</li>
+<li>，</li>
+<li>非</li>
+<li>瞬</li>
+<li>时</li>
+<li>抖</li>
+<li>动</li>
+<li>）</li>
+<li>，</li>
+<li>今</li>
+<li>日</li>
+<li>预</li>
+<li>印</li>
+<li>本</li>
+<li>侧</li>
+<li>零</li>
+<li>覆</li>
+<li>盖</li>
+<li>；</li>
+<li>O</li>
+<li>p</li>
+<li>e</li>
+<li>n</li>
+<li>A</li>
+<li>l</li>
+<li>e</li>
+<li>x</li>
+<li> </li>
+<li>4</li>
+<li>0</li>
+<li>3</li>
+<li>。</li>
+<li>E</li>
+<li>u</li>
+<li>r</li>
+<li>o</li>
+<li>p</li>
+<li>e</li>
+<li> </li>
+<li>P</li>
+<li>M</li>
+<li>C</li>
+<li> </li>
+<li>正</li>
+<li>常</li>
+<li>，</li>
+<li>本</li>
+<li>条</li>
+<li>来</li>
+<li>自</li>
+<li>期</li>
+<li>刊</li>
+<li>侧</li>
+<li>。</li>
+<li>重</li>
+<li>跑</li>
+<li>过</li>
+<li>一</li>
+<li>次</li>
+<li>扫</li>
+<li>描</li>
+<li>仍</li>
+<li>只</li>
+<li>有</li>
+<li> </li>
+<li>1</li>
+<li> </li>
+<li>条</li>
+<li>，</li>
+<li>故</li>
+<li>按</li>
+<li>实</li>
+<li>际</li>
+<li>结</li>
+<li>果</li>
+<li>出</li>
+<li>报</li>
+<li>，</li>
+<li>但</li>
+<li>需</li>
+<li>注</li>
+<li>意</li>
+<li>预</li>
+<li>印</li>
+<li>本</li>
+<li>侧</li>
+<li>缺</li>
+<li>失</li>
+<li>不</li>
+<li>等</li>
+<li>于</li>
+<li>无</li>
+<li>预</li>
+<li>印</li>
+<li>本</li>
+<li>。</li>
+</ul></div></section>
+<section class="sec"><h2>全部条目<span class="en">All entries</span><span class="n">1</span></h2><div class="sec-rule"></div>
+<details><summary>Modular virus-specific CAR-T cells derived from cryopreserved healthy donor VSTs support the development of an off-the-shelf CAR-T cell immunotherapy platform</summary><div class="src">Oncoimmunology · 2026-12-05 · 期刊 Journal · IF 6.3 · JCR Q1 · 中科院 2区</div>
+<div class="ab">Chimeric antigen receptor (CAR) T cell therapy has reshaped the management of hematologic cancers, but allogeneic CAR-T approaches still face challenges. Virus-specific T cells (VSTs) are reported to possess a restricted T cell receptor (TCR) repertoire, long-term survival after infusion, and a low graft-versus-host activity, offering a promising off-the-shelf CAR-T platform. This work presents a protocol for transducing EBV- and CMV-specific T cells with CAR19 or CAR84 to target B-cell malignancies and acute myeloid leukemia. VSTs were generated from virus-seropositive donors using peptide-based stimulation followed by cytokine-supported expansion. TRB CDR3 sequencing monitored virus-specific clonotypes. Thawed VSTs were reactivated with either anti-CD3/CD28 beads or anti-CD3 antibody before lentiviral transduction of second-generation CAR constructs. CAR transduction was also evaluated during viral peptide-driven VST expansion without separate polyclonal activation. EBV- and CMV-specific T cells were successfully expanded and cryopreserved using GMP-compatible protocols. VSTs maintained strong virus-dependent degranulation and cytokine responses after thawing, displayed enriched virus-specific TCR clonotypes, and lysed only peptide-pulsed targets, confirming antiviral activity. Anti-CD3 stimulation maintained antiviral activity while enabling CAR expression more effectively t</div>
+<div class="ab"><a href="https://doi.org/10.1080/2162402x.2026.2770965">https://doi.org/10.1080/2162402x.2026.2770965</a></div>
+</details>
+</section>
+<footer>来源 Sources：Europe PMC（MEDLINE + 预印本库）· bioRxiv / medRxiv RSS · arXiv q-bio · OpenAlex (best effort)<br>生成 Generated 2026-12-07 09:08 (UTC+8) · 扫描 lit-scan/scan.py · 渲染 lit-scan/render.py</footer>
+</div></body></html>
