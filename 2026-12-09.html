@@ -1,0 +1,129 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>免疫组库日报 · 2026-12-09 / Immune Repertoire Daily</title>
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-weight:400;line-height:1.7;-webkit-font-smoothing:antialiased}
+.wrap{margin:0 auto}
+.ic{width:14px;height:14px;display:inline-block;vertical-align:-2px}
+.kicker{font-weight:500}
+.dot{opacity:.55}
+.sec-rule{height:1px}
+.chip{font-weight:500}
+a{text-decoration:none}
+.notes ul{margin:0;padding-left:18px}
+details summary{cursor:pointer;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary:before{content:"+";margin-right:9px;font-weight:400}
+details[open] summary:before{content:"2"}
+@media (max-width:640px){
+  .wrap{padding:36px 18px 72px}
+  .row{grid-template-columns:1fr;gap:3px}
+  .row .lb .en{display:inline;margin-left:6px}
+}
+
+:root{--bg:#fdfcf8;--ink:#1f1b16;--ink2:#3f3830;--muted:#8a8175;--line:#e4dccd;--line2:#efe8dc;
+--accent:#8c2f39;--accent-soft:#f6f0e4;--warm:#8a5a20;--warm-soft:#f3e8d2}
+body{background:var(--bg);color:var(--ink);
+font-family:"Source Serif 4",Georgia,"Noto Serif SC","Songti SC",serif}
+.wrap{max-width:820px;padding:72px 30px 110px}
+.kicker{font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+h1{font-size:38px;line-height:1.2;font-weight:400;letter-spacing:.01em;margin:14px 0 0}
+h1 .en{display:block;font-size:14px;font-family:Inter,"PingFang SC",sans-serif;letter-spacing:.06em;
+color:var(--muted);margin-top:10px;text-transform:uppercase}
+.sub{font-size:12.5px;color:var(--muted);margin-top:16px;display:flex;gap:9px;flex-wrap:wrap;
+border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:9px 0}
+.lead{margin-top:28px;font-size:17px;line-height:1.85;color:var(--ink2);
+padding:4px 0 4px 20px;border-left:1px solid var(--accent);background:none}
+.sec{margin-top:56px}
+h2{display:flex;align-items:baseline;gap:10px;font-size:12px;font-weight:400;letter-spacing:.22em;
+text-transform:uppercase;color:var(--ink);margin:0 0 2px;font-family:Inter,"PingFang SC",sans-serif}
+h2 .en{font-size:10px;letter-spacing:.24em;color:var(--muted)}
+h2 .n{font-size:10px;color:var(--muted);letter-spacing:.16em}
+.sec-rule{background:var(--ink);margin:8px 0 4px;height:2px}
+.sec-rule:after{content:"";display:block;height:1px;background:var(--line);margin-top:3px}
+.card{padding:26px 0 24px;margin:0;border-bottom:1px solid var(--line);background:none;border-radius:0}
+.num{font-size:11px;letter-spacing:.2em;color:var(--accent);font-family:Inter,sans-serif}
+.card h3{font-size:22px;line-height:1.5;font-weight:400;letter-spacing:.005em;margin:8px 0 4px}
+.card .t-en{font-size:13px;line-height:1.6;color:var(--muted);font-style:italic;margin:0 0 12px}
+.meta{display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:11.5px;color:var(--muted);
+font-family:Inter,sans-serif;letter-spacing:.04em;margin-bottom:16px}
+.chip{font-size:10px;letter-spacing:.12em;padding:1px 6px;border:1px solid var(--line);border-radius:0;text-transform:uppercase}
+.chip-j{color:var(--muted);background:none}
+.chip-p{color:var(--warm);background:var(--warm-soft);border-color:transparent}
+.chip-if{background:var(--warm-soft);color:#6b5f45;border-color:transparent}
+.chip-q{background:#eef2f6;color:#455a75;border-color:transparent}
+.chip-cas{background:#eef4ee;color:#3f6245;border-color:transparent}
+.row{display:grid;grid-template-columns:104px 1fr;gap:16px;padding:10px 0;border-top:1px solid var(--line2)}
+.row:first-child{border-top:0;padding-top:0}
+.row .lb{font-size:11px;color:var(--muted);font-family:Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.row .lb .en{display:block;font-size:9.5px;letter-spacing:.16em;color:#b3a99a;margin-top:2px}
+.row p{margin:0;font-size:15px;color:var(--ink2);line-height:1.8}
+a{color:var(--accent);border-bottom:1px solid rgba(140,47,57,.3)}
+a:hover{border-bottom-color:var(--accent)}
+.en-rows{margin-top:12px;padding-top:12px;border-top:1px solid var(--line2)}
+.en-rows p{margin:0 0 4px;font-size:12.5px;color:#9c9384;font-style:italic;line-height:1.75}
+.item{border-top:1px solid var(--line);padding:15px 0}
+.item .zh{font-size:15.5px;color:var(--ink)}
+.item .en{font-size:12.5px;color:var(--muted);font-style:italic;margin-top:2px}
+.item .v{font-size:11px;color:#b3a99a;margin-top:4px;display:flex;gap:8px;flex-wrap:wrap;font-family:Inter,sans-serif;letter-spacing:.06em}
+.item .note{font-size:13.5px;color:var(--ink2);margin-top:6px;line-height:1.75}
+.notes{margin-top:16px;background:var(--accent-soft);border:0;border-left:2px solid var(--line);padding:18px 22px;border-radius:0}
+.notes li{font-size:12.5px;color:var(--muted);line-height:1.85}
+details{border-top:1px solid var(--line);padding:12px 0}
+details summary{font-size:13.5px;color:var(--ink2)}
+details summary:before{color:#b3a99a}
+details .ab{font-size:12.5px;color:var(--muted);margin:10px 0 4px;line-height:1.8}
+details .src{font-size:11px;color:#b3a99a;margin-top:2px;font-family:Inter,sans-serif;letter-spacing:.06em}
+footer{margin-top:60px;padding-top:16px;border-top:2px solid var(--ink);font-size:11px;color:#b3a99a;line-height:1.9;font-family:Inter,sans-serif;letter-spacing:.04em}
+</style></head><body><div style="max-width:820px;margin:0 auto;padding:26px 30px 0;font-family:Inter,-apple-system,Segoe UI,PingFang SC,sans-serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#b3a99a"><a href="./index.html" style="color:#8c2f39;text-decoration:none;border-bottom:1px solid rgba(140,47,57,.3)">&larr; 全部日报 All issues</a></div><div class="wrap">
+<div class="kicker">Immune Repertoire · Daily Digest</div>
+<h1>免疫组库日报<span class="en">Immune Repertoire Daily</span></h1>
+<div class="sub"><span>2026-12-09</span><span class="dot">/</span><span>窗口 2026-12-06 – 2026-12-09</span><span class="dot">/</span><span>期刊 1 · 预印本 1</span><span class="dot">/</span><span>Journals 1 · Preprints 1</span></div>
+<p class="lead">两种「看得更全」的做法：三组学把克隆选择拆到染色质层，双链模型把识别面还给 α 链 / Two ways of seeing more — tri-omics splits clonal selection down to chromatin, and a paired-chain model gives the α chain back its half of the interface</p>
+<section class="sec"><h2>精选<span class="en">Selected</span><span class="n">2</span></h2><div class="sec-rule"></div>
+<article class="card">
+<div class="num">01</div>
+<h3>单细胞 TAI-seq：转录组 + 染色质 + 全长免疫组库三组学，定位外周 T 细胞克隆选择的染色质检查点</h3>
+<p class="t-en">Distinct chromatin checkpoints regulate peripheral T cell clonal selection as revealed by single-cell TAI-seq</p>
+<div class="meta"><span>Nature Methods</span><span class="dot">/</span><span>2026-12-07</span><span class="dot">/</span><span class="chip chip-j">期刊 Journal</span><span class="chip chip-if" title="JCR 影响因子（第三方数据快照，仅供粗筛）">IF 32.1</span><span class="chip chip-q" title="JCR 分区（第三方数据快照）">JCR Q1</span><span class="chip chip-cas" title="中科院分区（第三方数据快照）">中科院 1区</span></div>
+<div class="rows"><div class="row"><div class="lb">做了什么<span class="en">What</span></div><p>TAI-seq 在同一个细胞里同时测转录组、开放染色质与全长 TCR 组库。作者用它做初次/二次感染模型，构建跨组织、跨时间的纵向三组学图谱，用计算方法识别出标志单个 T 细胞状态转换的「染色质检查点」——每个检查点兼有倾向性（predisposition）与维持性（maintenance）两面，通过塑造表观景观约束谱系走向；检查点本身也因此成了一个可量化的 T 细胞状态指标。另一个结论更硬：除 TCR 亲和力之外，catch-bond 力学同样塑造外周克隆选择，决定哪些克隆被启动、哪些能被再次召回，并在初次应答峰值处给出倾向记忆形成的染色质状态。</p></div>
+<div class="row"><div class="lb">为什么重要<span class="en">Why</span></div><p>组库测序长期只能报「哪个克隆变多了」，扩增背后的状态转换只能靠旁证。把全长 VDJ 与染色质可及性放进同一个细胞，等于把「克隆扩增」拆成「能不能被选中」和「选中之后能不能维持」两个可分别读出的节点；而 catch-bond 这一层说明，单看亲和力排序会系统性地误判克隆命运。对做 TCR 组库功能解读的人来说，这是把读数从频率推进到机制的一次范式示范。</p></div></div>
+<div class="rows en-rows">
+<p>TAI-seq profiles transcriptome, accessible chromatin and the full-length immune repertoire in the same single cell. Applied to a primary-secondary infection model, it yields a longitudinal, cross-tissue tri-omics atlas from which the authors computationally identify &#x27;chromatin checkpoints&#x27; marking individual T cell state transitions — each defined jointly by chromatin predisposition and maintenance, shaping lineage through the epigenetic landscape, and serving as a quantifiable metric of T cell state. Beyond TCR affinity, catch-bond mechanics are shown to shape peripheral clonal selection, dictating priming and recall and eliciting a chromatin state that favours memory formation at the peak of the primary response.</p>
+<p class="why-en">Repertoire sequencing usually reports only which clones expanded, with state transitions inferred indirectly. Putting full-length VDJ and chromatin accessibility into one cell splits clonal enrichment into two separately readable nodes — whether a clone can be selected, and whether it can be maintained — while the catch-bond result shows that ranking clones by affinity alone systematically misjudges their fate.</p>
+</div>
+<a class="link" href="https://doi.org/10.1038/s41592-026-03386-2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="ic"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg> https://doi.org/10.1038/s41592-026-03386-2</a>
+</article>
+<article class="card">
+<div class="num">02</div>
+<h3>MIXaTCR：把 α/β 双链与肽一起建模，用互信息加权交叉注意力预测 TCR–肽结合</h3>
+<p class="t-en">MIXaTCR: Predicting TCR-Peptide Binding via Mutual Information-Weighted Cross-Attention</p>
+<div class="meta"><span>bioRxiv (bioinformatics)</span><span class="dot">/</span><span>2026-12-07</span><span class="dot">/</span><span class="chip chip-p">预印本 Preprint</span></div>
+<div class="rows"><div class="row"><div class="lb">做了什么<span class="en">What</span></div><p>输入配对的 CDR3α、CDR3β 与肽序列。每个残基用 26 维向量表示（残基 one-hot 身份 + 5 个 Atchley 理化因子），位置信息用旋转位置编码注入；三条并行交叉注意力通路分别建模三分子复合物的三张互作界面——α–β 共识别、α–肽接触、β–肽接触；再按基于互信息的最大相关–最小冗余（MRMS）准则给每个残基位置分配权重，由可调参数 σ_w 平衡「与结合标签的相关性」和「与其他位置的冗余度」。在 CROSSTCR、VDJdb、McPAS-TCR 三套数据、三个递增严格度的任务上评测并与现有方法比较，同时引入表位身份对照来约束评价口径。</p></div>
+<div class="row"><div class="lb">为什么重要<span class="en">Why</span></div><p>现有序列预测器大多只吃 β 链，等于主动丢掉一半识别面；而 CDR3 环上各位置对结合的贡献本来就不均匀，过去在注意力架构里没被显式处理。这篇把「哪些位置真的在参与结合」变成可学习的先验，思路上和 TCR 接触的物理图像是对齐的；对做配链数据的课题组，它也提供了一个提醒——α 链不是装饰。</p></div></div>
+<div class="rows en-rows">
+<p>Paired CDR3α, CDR3β and peptide sequences are modelled jointly: each residue is a 26-dimensional vector (one-hot identity plus five Atchley factors), positions enter via rotary position embedding, and three parallel cross-attention pathways model the three interaction surfaces of the trimolecular complex (α–β co-recognition, α–peptide and β–peptide contacts). Residue positions are then weighted by a mutual-information maximum-relevance/minimum-redundancy criterion with a tunable σ_w, and the method is benchmarked on CROSSTCR, VDJdb and McPAS-TCR across three tasks of increasing stringency, with an epitope-identity control added to constrain how the numbers are read.</p>
+<p class="why-en">Most sequence-based predictors use the β chain alone and discard half of the recognition surface, while the unequal contribution of CDR3 positions has not been encoded in attention architectures. Making positional relevance a learnable prior matches the physical picture of TCR contacts and matters for anyone working with paired-chain data.</p>
+</div>
+<a class="link" href="https://www.biorxiv.org/content/10.64898/2026.12.03.771213v1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="ic"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg> https://www.biorxiv.org/content/10.64898/2026.12.03.771213v1</a>
+</article>
+</section>
+<section class="sec"><h2>备注<span class="en">Notes</span></h2><div class="sec-rule"></div>
+<div class="notes"><ul>
+<li>窗口 2026-12-06 ~ 2026-12-09；arXiv 429、OpenAlex 403，故今日引用数缺席，IF 取自本地分区表。</li>
+<li>MIXaTCR 的 bioRxiv 页面直连返回 403，摘要取自 Europe PMC 索引，末尾评测数字在索引中被截断，故本条不引用具体性能数值。</li>
+</ul></div></section>
+<section class="sec"><h2>全部条目<span class="en">All entries</span><span class="n">2</span></h2><div class="sec-rule"></div>
+<details><summary>Distinct chromatin checkpoints regulate peripheral T cell clonal selection as revealed by single-cell TAI-seq</summary><div class="src">Nature methods · 2026-12-07 · 期刊 Journal · IF 32.1 · JCR Q1 · 中科院 1区</div>
+<div class="ab">Upon pathogen infection, epitope-specific T cells expand, contract and form memory, yet how peripheral clonal enrichment is regulated remains unclear. Here we developed TAI-seq, a single-cell tri-omics platform simultaneously profiling Transcriptome, Accessible chromatin and full-length Immune repertoire. Applying TAI-seq in a primary-secondary infection model, we constructed a longitudinal, cross-tissue tri-omics atlas spanning the immunological continuum. We computationally identified chromatin checkpoints indicating individual T cell-state transitions. These checkpoints, characterized dually by chromatin predisposition and maintenance, regulate lineage by shaping the epigenetic landscape to facilitate differentiation and plasticity, and provide a quantifiable metric for evaluating T cell state. We further demonstrate that, in addition to TCR affinity, catch-bond mechanics shape peripheral clonal selection, dictating priming and recall, and eliciting a chromatin state favoring memory formation at peak primary response. Thus, aided by TAI-seq, our findings provide a model for peripheral T cell clonal selection shaped by TCR-intrinsic mechanics and distinct chromatin regulatory states.</div>
+<div class="ab"><a href="https://doi.org/10.1038/s41592-026-03386-2">https://doi.org/10.1038/s41592-026-03386-2</a></div>
+</details>
+<details><summary>MIXaTCR: Predicting TCR-Peptide Binding via Mutual Information-Weighted Cross-Attention</summary><div class="src">bioRxiv (bioinformatics) · 2026-12-07 · 预印本 Preprint</div>
+<div class="ab">Identification of the peptides that are recognized by a T-cell receptor (TCR) is critically important for cancer immunotherapy, vaccine design, and for understanding the adaptive immune response. The recognition interface is formed jointly by the CDR3 and CDR3{beta} loops of the receptor and by the peptide presented on the major histocompatibility complex. However, most of the existing sequence-based predictors utilize only the {beta} chain, and thereby discard a part of the recognition surface. Further, all the residue positions of a CDR3 loop do not contribute equally to the binding, which has not been explored previously in the design of attention-based architectures. Assigning weight to the residue positions prior to the computation of attention can play an important role in TCR-peptide binding prediction. In this study, a novel method is developed in which the paired CDR3, CDR3{beta} and peptide sequences are modelled jointly. Every residue is represented by a 26-dimensional vector that combines the one-hot identity of the residue along-with the five Atchley factors, and the position information is incorporated through rotary position embedding. Three parallel cross attention pathways are used to model the three interaction surfaces of the trimolecular complex, that is, -{beta} co-recognition, -peptide contact and {beta} -peptide contact. A weight is assigned to every resi</div>
+<div class="ab"><a href="https://www.biorxiv.org/content/10.64898/2026.12.03.771213v1">https://www.biorxiv.org/content/10.64898/2026.12.03.771213v1</a></div>
+</details>
+</section>
+<footer>来源 Sources：Europe PMC（MEDLINE + 预印本库）· bioRxiv / medRxiv RSS · arXiv q-bio · OpenAlex (best effort)<br>生成 Generated 2026-12-09 09:03 (UTC+8) · 扫描 lit-scan/scan.py · 渲染 lit-scan/render.py</footer>
+</div></body></html>
