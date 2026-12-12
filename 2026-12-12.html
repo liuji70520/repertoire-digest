@@ -1,0 +1,112 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>免疫组库日报 · 2026-12-12 / Immune Repertoire Daily</title>
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-weight:400;line-height:1.7;-webkit-font-smoothing:antialiased}
+.wrap{margin:0 auto}
+.ic{width:14px;height:14px;display:inline-block;vertical-align:-2px}
+.kicker{font-weight:500}
+.dot{opacity:.55}
+.sec-rule{height:1px}
+.chip{font-weight:500}
+a{text-decoration:none}
+.notes ul{margin:0;padding-left:18px}
+details summary{cursor:pointer;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary:before{content:"+";margin-right:9px;font-weight:400}
+details[open] summary:before{content:"2"}
+@media (max-width:640px){
+  .wrap{padding:36px 18px 72px}
+  .row{grid-template-columns:1fr;gap:3px}
+  .row .lb .en{display:inline;margin-left:6px}
+}
+
+:root{--bg:#fdfcf8;--ink:#1f1b16;--ink2:#3f3830;--muted:#8a8175;--line:#e4dccd;--line2:#efe8dc;
+--accent:#8c2f39;--accent-soft:#f6f0e4;--warm:#8a5a20;--warm-soft:#f3e8d2}
+body{background:var(--bg);color:var(--ink);
+font-family:"Source Serif 4",Georgia,"Noto Serif SC","Songti SC",serif}
+.wrap{max-width:820px;padding:72px 30px 110px}
+.kicker{font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+h1{font-size:38px;line-height:1.2;font-weight:400;letter-spacing:.01em;margin:14px 0 0}
+h1 .en{display:block;font-size:14px;font-family:Inter,"PingFang SC",sans-serif;letter-spacing:.06em;
+color:var(--muted);margin-top:10px;text-transform:uppercase}
+.sub{font-size:12.5px;color:var(--muted);margin-top:16px;display:flex;gap:9px;flex-wrap:wrap;
+border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:9px 0}
+.lead{margin-top:28px;font-size:17px;line-height:1.85;color:var(--ink2);
+padding:4px 0 4px 20px;border-left:1px solid var(--accent);background:none}
+.sec{margin-top:56px}
+h2{display:flex;align-items:baseline;gap:10px;font-size:12px;font-weight:400;letter-spacing:.22em;
+text-transform:uppercase;color:var(--ink);margin:0 0 2px;font-family:Inter,"PingFang SC",sans-serif}
+h2 .en{font-size:10px;letter-spacing:.24em;color:var(--muted)}
+h2 .n{font-size:10px;color:var(--muted);letter-spacing:.16em}
+.sec-rule{background:var(--ink);margin:8px 0 4px;height:2px}
+.sec-rule:after{content:"";display:block;height:1px;background:var(--line);margin-top:3px}
+.card{padding:26px 0 24px;margin:0;border-bottom:1px solid var(--line);background:none;border-radius:0}
+.num{font-size:11px;letter-spacing:.2em;color:var(--accent);font-family:Inter,sans-serif}
+.card h3{font-size:22px;line-height:1.5;font-weight:400;letter-spacing:.005em;margin:8px 0 4px}
+.card .t-en{font-size:13px;line-height:1.6;color:var(--muted);font-style:italic;margin:0 0 12px}
+.meta{display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:11.5px;color:var(--muted);
+font-family:Inter,sans-serif;letter-spacing:.04em;margin-bottom:16px}
+.chip{font-size:10px;letter-spacing:.12em;padding:1px 6px;border:1px solid var(--line);border-radius:0;text-transform:uppercase}
+.chip-j{color:var(--muted);background:none}
+.chip-p{color:var(--warm);background:var(--warm-soft);border-color:transparent}
+.chip-if{background:var(--warm-soft);color:#6b5f45;border-color:transparent}
+.chip-q{background:#eef2f6;color:#455a75;border-color:transparent}
+.chip-cas{background:#eef4ee;color:#3f6245;border-color:transparent}
+.row{display:grid;grid-template-columns:104px 1fr;gap:16px;padding:10px 0;border-top:1px solid var(--line2)}
+.row:first-child{border-top:0;padding-top:0}
+.row .lb{font-size:11px;color:var(--muted);font-family:Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.row .lb .en{display:block;font-size:9.5px;letter-spacing:.16em;color:#b3a99a;margin-top:2px}
+.row p{margin:0;font-size:15px;color:var(--ink2);line-height:1.8}
+a{color:var(--accent);border-bottom:1px solid rgba(140,47,57,.3)}
+a:hover{border-bottom-color:var(--accent)}
+.en-rows{margin-top:12px;padding-top:12px;border-top:1px solid var(--line2)}
+.en-rows p{margin:0 0 4px;font-size:12.5px;color:#9c9384;font-style:italic;line-height:1.75}
+.item{border-top:1px solid var(--line);padding:15px 0}
+.item .zh{font-size:15.5px;color:var(--ink)}
+.item .en{font-size:12.5px;color:var(--muted);font-style:italic;margin-top:2px}
+.item .v{font-size:11px;color:#b3a99a;margin-top:4px;display:flex;gap:8px;flex-wrap:wrap;font-family:Inter,sans-serif;letter-spacing:.06em}
+.item .note{font-size:13.5px;color:var(--ink2);margin-top:6px;line-height:1.75}
+.notes{margin-top:16px;background:var(--accent-soft);border:0;border-left:2px solid var(--line);padding:18px 22px;border-radius:0}
+.notes li{font-size:12.5px;color:var(--muted);line-height:1.85}
+details{border-top:1px solid var(--line);padding:12px 0}
+details summary{font-size:13.5px;color:var(--ink2)}
+details summary:before{color:#b3a99a}
+details .ab{font-size:12.5px;color:var(--muted);margin:10px 0 4px;line-height:1.8}
+details .src{font-size:11px;color:#b3a99a;margin-top:2px;font-family:Inter,sans-serif;letter-spacing:.06em}
+footer{margin-top:60px;padding-top:16px;border-top:2px solid var(--ink);font-size:11px;color:#b3a99a;line-height:1.9;font-family:Inter,sans-serif;letter-spacing:.04em}
+</style></head><body><div style="max-width:820px;margin:0 auto;padding:26px 30px 0;font-family:Inter,-apple-system,Segoe UI,PingFang SC,sans-serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#b3a99a"><a href="./index.html" style="color:#8c2f39;text-decoration:none;border-bottom:1px solid rgba(140,47,57,.3)">&larr; 全部日报 All issues</a></div><div class="wrap">
+<div class="kicker">Immune Repertoire · Daily Digest</div>
+<h1>免疫组库日报<span class="en">Immune Repertoire Daily</span></h1>
+<div class="sub"><span>2026-12-12</span><span class="dot">/</span><span>窗口 2026-12-09 – 2026-12-12</span><span class="dot">/</span><span>期刊 1 · 预印本 0</span><span class="dot">/</span><span>Journals 1 · Preprints 0</span></div>
+<p class="lead">外周 TCR 组库与脑内类淋巴清除指标在同一条统计链上相连：ASD 儿童的 CDR3 更长、组库更分散，且这种外周读数部分经由额枕束的自由水分数与社交评分相关 / A peripheral TCR readout and a glymphatic MRI metric land on the same statistical chain — in ASD children the repertoire is more diverse with longer CDR3s, and CDR3 length relates to social scores partly through free water in the superior fronto-occipital fasciculus</p>
+<section class="sec"><h2>精选<span class="en">Selected</span><span class="n">1</span></h2><div class="sec-rule"></div>
+<article class="card">
+<div class="num">01</div>
+<h3>ASD 儿童的外周 TCRβ 组库与类淋巴清除影像：CDR3 更长、组库更多样，且与社交评分的关系部分经由左侧额枕上束自由水介导</h3>
+<p class="t-en">Peripheral T-cell receptor repertoire and glymphatic MRI metrics in children with autism spectrum disorder: A multimodal immune-imaging study</p>
+<div class="meta"><span>Psychological Medicine</span><span class="dot">/</span><span>2026-12-11</span><span class="dot">/</span><span class="chip chip-j">期刊 Journal</span><span class="chip chip-if" title="JCR 影响因子（第三方数据快照，仅供粗筛）">IF 5.5</span><span class="chip chip-q" title="JCR 分区（第三方数据快照）">JCR Q1</span><span class="chip chip-cas" title="中科院分区（第三方数据快照）">中科院 2区</span></div>
+<div class="rows"><div class="row"><div class="lb">做了什么<span class="en">What</span></div><p>120 名儿童，整合 TCRβ 测序、细胞因子谱与弥散 MRI，用沿血管周围间隙的弥散张量分析（ALPS 指数）与自由水（FW）分数作为类淋巴清除的间接指标。ASD 组表现为适应性免疫失调：TCR 组库多样性升高、CDR3 更长、疏水性与芳香性更高，TNF-α 升高；影像上 ALPS 指数更低（FDR P = 0.002），左侧额枕上束（SFOF_L）的 FW 亦有差异（FDR P = 0.032）。弹性网回归显示免疫与影像标志物协同可额外解释 SRS 总分 31.4% 的方差，最强预测项为 SFOF_L 的 FW × 分组交互（β = 2.018）、IL-6（β = 1.061）与 CDR3 长度（β = 0.909）。中介模型中，CDR3 长度与 SRS 的关联部分经由 SFOF_L 的自由水传递（间接效应 0.16，95% CI 0.07–0.29；直接效应 0.27，P = 0.023）。</p></div>
+<div class="row"><div class="lb">为什么重要<span class="en">Why</span></div><p>这篇的价值不在「ASD 有免疫异常」这种泛结论，而在于把两个平时互不相干的读数——外周 TCR 组库的形状参数与脑内清除的影像代理指标——放进同一个可检验的统计结构里，并且明确给出了「部分经由影像指标中介」的量化结果。对组库研究的方法学启示是：CDR3 长度/疏水性这类与抗原识别无直接关系的整体形状参数，仍可能携带疾病相关的系统信息；但也要清醒看待边界——ALPS 与 FW 都只是清除功能的间接代理，横断面设计无法定因果，作者自己也写明临床使用前需要纵向随访与直接的清除成像。</p></div></div>
+<div class="rows en-rows">
+<p>In 120 children, TCRβ sequencing, cytokine profiling and diffusion MRI were combined, using the ALPS index and free-water (FW) fraction as indirect proxies of glymphatic clearance. The ASD group showed adaptive immune dysregulation — increased repertoire diversity, longer CDR3, higher hydrophobicity and aromaticity, higher TNF-α — alongside a lower ALPS index (FDR P = 0.002) and differences in the left superior fronto-occipital fasciculus (FDR P = 0.032). Elastic-net regression showed immune and imaging markers jointly explained an additional 31.4% of variance in SRS total score, with top predictors being the FW × group interaction in SFOF_L (β = 2.018), IL-6 (β = 1.061) and CDR3 length (β = 0.909); in mediation analysis, CDR3 length related to SRS partly through FW in SFOF_L (indirect effect 0.16, 95% CI 0.07–0.29; direct effect 0.27, P = 0.023).</p>
+<p class="why-en">The point is not the generic claim of immune dysregulation but that a peripheral repertoire shape parameter and an imaging proxy for brain clearance are placed in one testable statistical structure, with a quantified partial mediation. For repertoire work it suggests global shape parameters such as CDR3 length and hydrophobicity can carry disease-related signal even without direct antigen specificity — while ALPS and FW remain indirect proxies, the design is cross-sectional, and the authors themselves require longitudinal follow-up and direct clearance imaging before clinical use.</p>
+</div>
+<a class="link" href="https://doi.org/10.1017/s0033291726106849"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="ic"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg> https://doi.org/10.1017/s0033291726106849</a>
+</article>
+</section>
+<section class="sec"><h2>备注<span class="en">Notes</span></h2><div class="sec-rule"></div>
+<div class="notes"><ul>
+<li>窗口 2026-12-09 ~ 2026-12-12，仅 1 条；已按规则重跑一次扫描，结果不变（属周末窗口，非抓取失败）。</li>
+<li>OpenAlex 403，引用数缺席；IF 取自本地分区表。</li>
+</ul></div></section>
+<section class="sec"><h2>全部条目<span class="en">All entries</span><span class="n">1</span></h2><div class="sec-rule"></div>
+<details><summary>Peripheral T-cell receptor repertoire and glymphatic MRI metrics in children with autism spectrum disorder: A multimodal immune-imaging study</summary><div class="src">Psychological medicine · 2026-12-11 · 期刊 Journal · IF 5.5 · JCR Q1 · 中科院 2区</div>
+<div class="ab">Background The neuroimmune mechanisms of autism spectrum disorder (ASD) have attracted increasing attention, yet the interplay between peripheral immunity and neuroimaging characteristics remains poorly understood. This study aimed to systematically characterize the peripheral T-cell receptor (TCR) repertoire and its association with diffusion MRI-derived glymphatic metrics in ASD. Methods We recruited 120 participants and integrated TCR β sequencing, cytokine profiling, and diffusion MRI, using the analysis along the perivascular space (ALPS) index and free-water (FW) fraction. Results The ASD group exhibited adaptive immune dysregulation: increased TCR repertoire diversity, longer CDR3 length, higher hydrophobicity and aromaticity, and higher TNF- α. Diffusion MRI showed a lower ALPS index (FDR_ P P = 0.002) and left superior fronto-occipital fasciculus (SFOF_L, FDR_ P = 0.032). Elastic net regression revealed that the synergy of immune and imaging markers explained an additional 31.4% of variance in SRS total score, with the top predictors being FW_SFOF_L × group interaction ( β = 2.018), IL-6 ( β = 1.061), and CDR3 length ( β = 0.909). In a statistical mediation model, CDR3 length was associated with SRS scores partly through FW in SFOF_L (indirect effect =0.16, 95% CI [0.07, 0.29]; direct effect = 0.27, p = 0.023). Conclusions Peripheral TCR features and diffusion MRI-deri</div>
+<div class="ab"><a href="https://doi.org/10.1017/s0033291726106849">https://doi.org/10.1017/s0033291726106849</a></div>
+</details>
+</section>
+<footer>来源 Sources：Europe PMC（MEDLINE + 预印本库）· bioRxiv / medRxiv RSS · arXiv q-bio · OpenAlex (best effort)<br>生成 Generated 2026-12-12 09:06 (UTC+8) · 扫描 lit-scan/scan.py · 渲染 lit-scan/render.py</footer>
+</div></body></html>
