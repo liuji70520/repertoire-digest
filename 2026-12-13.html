@@ -1,0 +1,123 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>免疫组库日报 · 2026-12-13 / Immune Repertoire Daily</title>
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-weight:400;line-height:1.7;-webkit-font-smoothing:antialiased}
+.wrap{margin:0 auto}
+.ic{width:14px;height:14px;display:inline-block;vertical-align:-2px}
+.kicker{font-weight:500}
+.dot{opacity:.55}
+.sec-rule{height:1px}
+.chip{font-weight:500}
+a{text-decoration:none}
+.notes ul{margin:0;padding-left:18px}
+details summary{cursor:pointer;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary:before{content:"+";margin-right:9px;font-weight:400}
+details[open] summary:before{content:"2"}
+@media (max-width:640px){
+  .wrap{padding:36px 18px 72px}
+  .row{grid-template-columns:1fr;gap:3px}
+  .row .lb .en{display:inline;margin-left:6px}
+}
+
+:root{--bg:#fdfcf8;--ink:#1f1b16;--ink2:#3f3830;--muted:#8a8175;--line:#e4dccd;--line2:#efe8dc;
+--accent:#8c2f39;--accent-soft:#f6f0e4;--warm:#8a5a20;--warm-soft:#f3e8d2}
+body{background:var(--bg);color:var(--ink);
+font-family:"Source Serif 4",Georgia,"Noto Serif SC","Songti SC",serif}
+.wrap{max-width:820px;padding:72px 30px 110px}
+.kicker{font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+h1{font-size:38px;line-height:1.2;font-weight:400;letter-spacing:.01em;margin:14px 0 0}
+h1 .en{display:block;font-size:14px;font-family:Inter,"PingFang SC",sans-serif;letter-spacing:.06em;
+color:var(--muted);margin-top:10px;text-transform:uppercase}
+.sub{font-size:12.5px;color:var(--muted);margin-top:16px;display:flex;gap:9px;flex-wrap:wrap;
+border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:9px 0}
+.lead{margin-top:28px;font-size:17px;line-height:1.85;color:var(--ink2);
+padding:4px 0 4px 20px;border-left:1px solid var(--accent);background:none}
+.sec{margin-top:56px}
+h2{display:flex;align-items:baseline;gap:10px;font-size:12px;font-weight:400;letter-spacing:.22em;
+text-transform:uppercase;color:var(--ink);margin:0 0 2px;font-family:Inter,"PingFang SC",sans-serif}
+h2 .en{font-size:10px;letter-spacing:.24em;color:var(--muted)}
+h2 .n{font-size:10px;color:var(--muted);letter-spacing:.16em}
+.sec-rule{background:var(--ink);margin:8px 0 4px;height:2px}
+.sec-rule:after{content:"";display:block;height:1px;background:var(--line);margin-top:3px}
+.card{padding:26px 0 24px;margin:0;border-bottom:1px solid var(--line);background:none;border-radius:0}
+.num{font-size:11px;letter-spacing:.2em;color:var(--accent);font-family:Inter,sans-serif}
+.card h3{font-size:22px;line-height:1.5;font-weight:400;letter-spacing:.005em;margin:8px 0 4px}
+.card .t-en{font-size:13px;line-height:1.6;color:var(--muted);font-style:italic;margin:0 0 12px}
+.meta{display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:11.5px;color:var(--muted);
+font-family:Inter,sans-serif;letter-spacing:.04em;margin-bottom:16px}
+.chip{font-size:10px;letter-spacing:.12em;padding:1px 6px;border:1px solid var(--line);border-radius:0;text-transform:uppercase}
+.chip-j{color:var(--muted);background:none}
+.chip-p{color:var(--warm);background:var(--warm-soft);border-color:transparent}
+.chip-if{background:var(--warm-soft);color:#6b5f45;border-color:transparent}
+.chip-q{background:#eef2f6;color:#455a75;border-color:transparent}
+.chip-cas{background:#eef4ee;color:#3f6245;border-color:transparent}
+.row{display:grid;grid-template-columns:104px 1fr;gap:16px;padding:10px 0;border-top:1px solid var(--line2)}
+.row:first-child{border-top:0;padding-top:0}
+.row .lb{font-size:11px;color:var(--muted);font-family:Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.row .lb .en{display:block;font-size:9.5px;letter-spacing:.16em;color:#b3a99a;margin-top:2px}
+.row p{margin:0;font-size:15px;color:var(--ink2);line-height:1.8}
+a{color:var(--accent);border-bottom:1px solid rgba(140,47,57,.3)}
+a:hover{border-bottom-color:var(--accent)}
+.en-rows{margin-top:12px;padding-top:12px;border-top:1px solid var(--line2)}
+.en-rows p{margin:0 0 4px;font-size:12.5px;color:#9c9384;font-style:italic;line-height:1.75}
+.item{border-top:1px solid var(--line);padding:15px 0}
+.item .zh{font-size:15.5px;color:var(--ink)}
+.item .en{font-size:12.5px;color:var(--muted);font-style:italic;margin-top:2px}
+.item .v{font-size:11px;color:#b3a99a;margin-top:4px;display:flex;gap:8px;flex-wrap:wrap;font-family:Inter,sans-serif;letter-spacing:.06em}
+.item .note{font-size:13.5px;color:var(--ink2);margin-top:6px;line-height:1.75}
+.notes{margin-top:16px;background:var(--accent-soft);border:0;border-left:2px solid var(--line);padding:18px 22px;border-radius:0}
+.notes li{font-size:12.5px;color:var(--muted);line-height:1.85}
+details{border-top:1px solid var(--line);padding:12px 0}
+details summary{font-size:13.5px;color:var(--ink2)}
+details summary:before{color:#b3a99a}
+details .ab{font-size:12.5px;color:var(--muted);margin:10px 0 4px;line-height:1.8}
+details .src{font-size:11px;color:#b3a99a;margin-top:2px;font-family:Inter,sans-serif;letter-spacing:.06em}
+footer{margin-top:60px;padding-top:16px;border-top:2px solid var(--ink);font-size:11px;color:#b3a99a;line-height:1.9;font-family:Inter,sans-serif;letter-spacing:.04em}
+</style></head><body><div style="max-width:820px;margin:0 auto;padding:26px 30px 0;font-family:Inter,-apple-system,Segoe UI,PingFang SC,sans-serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#b3a99a"><a href="./index.html" style="color:#8c2f39;text-decoration:none;border-bottom:1px solid rgba(140,47,57,.3)">&larr; 全部日报 All issues</a></div><div class="wrap">
+<div class="kicker">Immune Repertoire · Daily Digest</div>
+<h1>免疫组库日报<span class="en">Immune Repertoire Daily</span></h1>
+<div class="sub"><span>2026-12-13</span><span class="dot">/</span><span>窗口 2026-12-10 – 2026-12-13</span><span class="dot">/</span><span>期刊 1 · 预印本 1</span><span class="dot">/</span><span>Journals 1 · Preprints 1</span></div>
+<p class="lead">单倍体移植后记忆 T 细胞回输的 I/II 期设计，把 TCR 组库多样性写进机制终点：剂量按 CD3+ T 细胞恢复速度选，而不是按细胞数堆 / A phase I/II addback design after TCRαβ-depleted haplo-SCT makes TCR repertoire diversity a mechanistic endpoint — the dose is chosen by speed of CD3+ T-cell recovery, not by sheer cell number</p>
+<section class="sec"><h2>精选<span class="en">Selected</span><span class="n">1</span></h2><div class="sec-rule"></div>
+<article class="card">
+<div class="num">01</div>
+<h3>TCRαβ/CD19 清除单倍体移植后回输 CD45RO+ 记忆 T 细胞：Haplo+4 Kids 的 I/II 期无缝自适应设计，把 TCR 组库多样性列为机制终点</h3>
+<p class="t-en">Phase I/II, open-label, adaptive, seamless, multicentre study to evaluate the safety and efficacy of memory T-cells to improve immunity after TCRαβ/CD19-depleted haploidentical donor stem cell transplantation for inborn errors of immunity</p>
+<div class="meta"><span>BMJ Open</span><span class="dot">/</span><span>2026-12-11</span><span class="dot">/</span><span class="chip chip-j">期刊 Journal</span><span class="chip chip-if" title="JCR 影响因子（第三方数据快照，仅供粗筛）">IF 2.3</span><span class="chip chip-q" title="JCR 分区（第三方数据快照）">JCR Q2</span><span class="chip chip-cas" title="中科院分区（第三方数据快照）">中科院 4区</span></div>
+<div class="rows"><div class="row"><div class="lb">做了什么<span class="en">What</span></div><p>这是英国两家 IEI 移植中心开展的 Haplo+4 Kids 试验方案（ISRCTN11859866）：&lt;18 岁非 SCID 的先天性免疫缺陷患儿，接受 TCRαβ+/CD19 清除的单倍体移植后，第 +7 天单次回输供者 CD45RO+ 记忆 T 细胞。I 期阶段 12 例随机分到 0.3、0.6、1.0×10⁶/kg 三个剂量，期中分析按「CD3+ T 细胞恢复到 ≥200/µL 所需时间最短、且无重度急性 GVHD」挑一个剂量进入 II 期；II 期 30 例与前瞻性及历史无回输队列、以及前瞻性配型无关供者队列比较。主要终点是 CD3+ T 细胞达到 ≥200/µL 的时间，次要终点含免疫重建动力学、病毒感染、GVHD、生存、植入失败与生活质量；机制研究明确包括 T 细胞免疫表型、抗病毒应答与 TCR 组库多样性。另外从方案 V5.0 起对氟达拉滨做实时药代动力学指导给药。</p></div>
+<div class="row"><div class="lb">为什么重要<span class="en">Why</span></div><p>值得记的不是「回输记忆 T 细胞能加快免疫重建」这个假设，而是试验把 TCR 组库多样性放进了机制终点、并且用功能读数（CD3+ 恢复速度 + GVHD 安全性）而不是细胞剂量来定 II 期剂量——这等于承认「输了多少细胞」不如「重建出什么组库」重要。对做移植后组库监测的人来说，它是一个现成的、有对照的纵向采样框架；需要克制的是：这是方案论文，没有任何结果数据，剂量选择规则与终点都要等期中分析之后才知道是否成立。</p></div></div>
+<div class="rows en-rows">
+<p>Protocol of the Haplo+4 Kids trial (ISRCTN11859866) at the UK&#x27;s two supra-regional IEI transplant centres: children under 18 with non-SCID inborn errors of immunity receive a single donor CD45RO+ memory T-cell infusion on day +7 after TCRαβ+/CD19-depleted haploidentical transplantation. In stage 1, 12 participants are randomised to 0.3, 0.6 or 1.0×10⁶/kg; at interim analysis the dose giving the fastest recovery of CD3+ T cells to ≥200 cells/µL without severe acute GvHD proceeds to stage 2, where 30 participants are compared with prospective and historical cohorts without addback and a prospective matched unrelated donor cohort. The primary endpoint is time to CD3+ T cells ≥200 cells/µL; secondary endpoints include immune reconstitution kinetics, viral infections, GvHD, survival, graft failure, healthcare use and quality of life, and mechanistic studies cover T-cell immunophenotyping, antiviral responses and TCR repertoire diversity. From protocol V5.0, fludarabine dosing is guided by real-time pharmacokinetics.</p>
+<p class="why-en">The interesting part is not the hypothesis that memory T-cell addback speeds reconstitution, but that the trial writes TCR repertoire diversity into its mechanistic endpoints and picks the stage-2 dose by a functional readout (speed of CD3+ recovery plus GvHD safety) rather than by cell number — an explicit admission that how much is infused matters less than what repertoire gets rebuilt. For anyone monitoring repertoire after transplant it is a ready-made longitudinal framework with comparators. Keep the caveat: this is a protocol paper with no results, so both the dose-selection rule and the endpoints remain untested until the interim analysis.</p>
+</div>
+<a class="link" href="https://doi.org/10.1136/bmjopen-2026-127750"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="ic"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg> https://doi.org/10.1136/bmjopen-2026-127750</a>
+</article>
+</section>
+<section class="sec"><h2>其他<span class="en">More</span><span class="n">1</span></h2><div class="sec-rule"></div>
+<div class="item"><div class="zh">合成纳米抗体库设计综述：从 AI 辅助工程到生物医学应用</div>
+<div class="en">Advances in Synthetic Nanobody Library Design: From Artificial Intelligence-Assisted Engineering to Biomedical Applications</div>
+<div class="v">Preprints.org<span class="dot">/</span><a href="https://doi.org/10.20944/preprints202612.1210.v1">链接/Link</a></div>
+<div class="note">综述，非实验。主线是合成纳米抗体库的设计重心从「把库做大」转向框架稳定性、CDR 多样性与生物物理性质，再叠加蛋白语言模型与深度生成做结构预测、序列生成与亲和力优化。与 TCR/BCR 免疫组库只在「库的多样性与可开发性如何权衡」这一层相通，没有组库测序数据，列在此备查。</div>
+</div>
+</section>
+<section class="sec"><h2>备注<span class="en">Notes</span></h2><div class="sec-rule"></div>
+<div class="notes"><ul>
+<li>窗口 2026-12-10 ~ 2026-12-13：pooled 9 / kept 4 / fresh 2（期刊 1、预印本 1）。带告警重跑一次 --force，结果与首跑完全一致，属真实低产而非抓取失败。</li>
+<li>Europe PMC 正常；arXiv 429、OpenAlex 403 仍未恢复（只影响 arXiv q-bio 与引用数），bioRxiv/medRxiv RSS 本次未报错。</li>
+</ul></div></section>
+<section class="sec"><h2>全部条目<span class="en">All entries</span><span class="n">2</span></h2><div class="sec-rule"></div>
+<details><summary>Phase I/II, open-label, adaptive, seamless, multicentre study to evaluate the safety and efficacy of memory T-cells to improve immunity after TCRαβ/CD19-depleted haploidentical donor stem cell transplantation for inborn errors of immunity</summary><div class="src">BMJ open · 2026-12-11 · 期刊 Journal · IF 2.3 · JCR Q2 · 中科院 4区</div>
+<div class="ab">T-cell receptor αβ+ and cluster of differentiation 19 (CD19)-depleted haploidentical donor haematopoietic stem cell transplantation (TCRαβ-HaploSCT) provides a potentially curative treatment for children with inborn errors of immunity (IEI) who lack a suitably matched donor. However, profound T-cell depletion delays immune reconstitution and increases the risk of severe infections and mortality. Donor-derived cluster of differentiation 45, isoform RO (CD45RO)+memory T-cell addback may accelerate immune reconstitution and reduce viral infections without causing severe graft-versus-host disease (GvHD). The Haplo+4 Kids trial evaluates the safety and efficacy of addback following TCRαβ-HaploSCT in children (aged &lt;18 years) with non-severe combined immunodeficiency IEI. It also evaluates pharmacokinetics of all conditioning agents, including fludarabine, treosulfan, thiotepa, antithymocyte globulin (ATG; Grafalon) and alemtuzumab. Haplo+4 Kids is a phase I/II, open-label, adaptive, seamless, multicentre trial conducted at the UK&#x27;s two supra-regional IEI transplant centres. In stage 1, 12 participants are randomised to receive a single CD45RO+memory T-cell infusion at 0.3, 0.6 or 1.0×106 /kg on day +7 following TCRαβ-HaploSCT. At the interim analysis, the dose associated with the fastest recovery of CD3+T cells ≥200 cells/µL without severe acute GvHD will be selected for stage 2. 30</div>
+<div class="ab"><a href="https://doi.org/10.1136/bmjopen-2026-127750">https://doi.org/10.1136/bmjopen-2026-127750</a></div>
+</details>
+<details><summary>Advances in Synthetic Nanobody Library Design: From Artificial Intelligence-Assisted Engineering to Biomedical Applications</summary><div class="src">Preprints.org · 2026-12-10 · 预印本 Preprint</div>
+<div class="ab">Nanobodies (Nbs) have emerged as versatile tools for biomedical research, diagnostics, and therapeutic development due to their small size, high stability, and ease of engineering. While conventional Nb discovery often relies on immune libraries, synthetic libraries offer an animal-free alternative. Recent advances in synthetic library design have shifted the focus from maximizing library size toward optimizing framework stability, complementarity-determining region (CDR) diversity, and biophysical properties. In parallel, artificial intelligence (AI)-guided computational approaches are opening new opportunities for rational Nb design through structure prediction, sequence generation, and affinity optimization. Protein language models and deep generative methods may further improve library diversity and candidate developability, while high-throughput screening supports the identification of functional binders. Yet, accurately predicting CDR3 conformations and Nb-antigen binding interfaces remains challenging, requiring experimental validation. Limited Nb-specific datasets and biases during experimental selection also present issues for library design and screening. Despite these limitations, synthetic library-derived Nbs have demonstrated promising preclinical applications in targeted drug delivery, cell therapy, molecular imaging, and antivenom development. However, their clin</div>
+<div class="ab"><a href="https://doi.org/10.20944/preprints202612.1210.v1">https://doi.org/10.20944/preprints202612.1210.v1</a></div>
+</details>
+</section>
+<footer>来源 Sources：Europe PMC（MEDLINE + 预印本库）· bioRxiv / medRxiv RSS · arXiv q-bio · OpenAlex (best effort)<br>生成 Generated 2026-12-13 09:05 (UTC+8) · 扫描 lit-scan/scan.py · 渲染 lit-scan/render.py</footer>
+</div></body></html>
