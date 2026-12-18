@@ -1,3 +1,5 @@
 CON
 Thumbs.db
 desktop.ini
+.local/
+.node_modules/
