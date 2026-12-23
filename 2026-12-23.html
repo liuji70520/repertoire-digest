@@ -1,0 +1,202 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>免疫组库日报 · 2026-12-23 / Immune Repertoire Daily</title>
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-weight:400;line-height:1.7;-webkit-font-smoothing:antialiased}
+.wrap{margin:0 auto}
+.ic{width:14px;height:14px;display:inline-block;vertical-align:-2px}
+.kicker{font-weight:500}
+.dot{opacity:.55}
+.sec-rule{height:1px}
+.chip{font-weight:500}
+a{text-decoration:none}
+.notes ul{margin:0;padding-left:18px}
+details summary{cursor:pointer;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary:before{content:"+";margin-right:9px;font-weight:400}
+details[open] summary:before{content:"2"}
+@media (max-width:640px){
+  .wrap{padding:36px 18px 72px}
+  .row{grid-template-columns:1fr;gap:3px}
+  .row .lb .en{display:inline;margin-left:6px}
+}
+
+:root{--bg:#fdfcf8;--ink:#1f1b16;--ink2:#3f3830;--muted:#8a8175;--line:#e4dccd;--line2:#efe8dc;
+--accent:#8c2f39;--accent-soft:#f6f0e4;--warm:#8a5a20;--warm-soft:#f3e8d2}
+body{background:var(--bg);color:var(--ink);
+font-family:"Source Serif 4",Georgia,"Noto Serif SC","Songti SC",serif}
+.wrap{max-width:820px;padding:72px 30px 110px}
+.kicker{font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+h1{font-size:38px;line-height:1.2;font-weight:400;letter-spacing:.01em;margin:14px 0 0}
+h1 .en{display:block;font-size:14px;font-family:Inter,"PingFang SC",sans-serif;letter-spacing:.06em;
+color:var(--muted);margin-top:10px;text-transform:uppercase}
+.sub{font-size:12.5px;color:var(--muted);margin-top:16px;display:flex;gap:9px;flex-wrap:wrap;
+border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:9px 0}
+.lead{margin-top:28px;font-size:17px;line-height:1.85;color:var(--ink2);
+padding:4px 0 4px 20px;border-left:1px solid var(--accent);background:none}
+.sec{margin-top:56px}
+h2{display:flex;align-items:baseline;gap:10px;font-size:12px;font-weight:400;letter-spacing:.22em;
+text-transform:uppercase;color:var(--ink);margin:0 0 2px;font-family:Inter,"PingFang SC",sans-serif}
+h2 .en{font-size:10px;letter-spacing:.24em;color:var(--muted)}
+h2 .n{font-size:10px;color:var(--muted);letter-spacing:.16em}
+.sec-rule{background:var(--ink);margin:8px 0 4px;height:2px}
+.sec-rule:after{content:"";display:block;height:1px;background:var(--line);margin-top:3px}
+.card{padding:26px 0 24px;margin:0;border-bottom:1px solid var(--line);background:none;border-radius:0}
+.num{font-size:11px;letter-spacing:.2em;color:var(--accent);font-family:Inter,sans-serif}
+.card h3{font-size:22px;line-height:1.5;font-weight:400;letter-spacing:.005em;margin:8px 0 4px}
+.card .t-en{font-size:13px;line-height:1.6;color:var(--muted);font-style:italic;margin:0 0 12px}
+.meta{display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:11.5px;color:var(--muted);
+font-family:Inter,sans-serif;letter-spacing:.04em;margin-bottom:16px}
+.chip{font-size:10px;letter-spacing:.12em;padding:1px 6px;border:1px solid var(--line);border-radius:0;text-transform:uppercase}
+.chip-j{color:var(--muted);background:none}
+.chip-p{color:var(--warm);background:var(--warm-soft);border-color:transparent}
+.chip-if{background:var(--warm-soft);color:#6b5f45;border-color:transparent}
+.chip-q{background:#eef2f6;color:#455a75;border-color:transparent}
+.chip-cas{background:#eef4ee;color:#3f6245;border-color:transparent}
+.row{display:grid;grid-template-columns:104px 1fr;gap:16px;padding:10px 0;border-top:1px solid var(--line2)}
+.row:first-child{border-top:0;padding-top:0}
+.row .lb{font-size:11px;color:var(--muted);font-family:Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.row .lb .en{display:block;font-size:9.5px;letter-spacing:.16em;color:#b3a99a;margin-top:2px}
+.row p{margin:0;font-size:15px;color:var(--ink2);line-height:1.8}
+a{color:var(--accent);border-bottom:1px solid rgba(140,47,57,.3)}
+a:hover{border-bottom-color:var(--accent)}
+.en-rows{margin-top:12px;padding-top:12px;border-top:1px solid var(--line2)}
+.en-rows p{margin:0 0 4px;font-size:12.5px;color:#9c9384;font-style:italic;line-height:1.75}
+.item{border-top:1px solid var(--line);padding:15px 0}
+.item .zh{font-size:15.5px;color:var(--ink)}
+.item .en{font-size:12.5px;color:var(--muted);font-style:italic;margin-top:2px}
+.item .v{font-size:11px;color:#b3a99a;margin-top:4px;display:flex;gap:8px;flex-wrap:wrap;font-family:Inter,sans-serif;letter-spacing:.06em}
+.item .note{font-size:13.5px;color:var(--ink2);margin-top:6px;line-height:1.75}
+.notes{margin-top:16px;background:var(--accent-soft);border:0;border-left:2px solid var(--line);padding:18px 22px;border-radius:0}
+.notes li{font-size:12.5px;color:var(--muted);line-height:1.85}
+details{border-top:1px solid var(--line);padding:12px 0}
+details summary{font-size:13.5px;color:var(--ink2)}
+details summary:before{color:#b3a99a}
+details .ab{font-size:12.5px;color:var(--muted);margin:10px 0 4px;line-height:1.8}
+details .src{font-size:11px;color:#b3a99a;margin-top:2px;font-family:Inter,sans-serif;letter-spacing:.06em}
+footer{margin-top:60px;padding-top:16px;border-top:2px solid var(--ink);font-size:11px;color:#b3a99a;line-height:1.9;font-family:Inter,sans-serif;letter-spacing:.04em}
+</style></head><body><div style="max-width:820px;margin:0 auto;padding:26px 30px 0;font-family:Inter,-apple-system,Segoe UI,PingFang SC,sans-serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#b3a99a"><a href="./index.html" style="color:#8c2f39;text-decoration:none;border-bottom:1px solid rgba(140,47,57,.3)">&larr; 全部日报 All issues</a></div><div class="wrap">
+<div class="kicker">Immune Repertoire · Daily Digest</div>
+<h1>免疫组库日报<span class="en">Immune Repertoire Daily</span></h1>
+<div class="sub"><span>2026-12-23</span><span class="dot">/</span><span>窗口 2026-12-20 – 2026-12-23</span><span class="dot">/</span><span>期刊 8 · 预印本 1</span><span class="dot">/</span><span>Journals 8 · Preprints 1</span></div>
+<p class="lead">今天 9 条，主线是「抗原特异 CD8 在疾病里被重塑、共生菌在生命早期塑造 Treg 组库、以及用转录组生成 TCR」：MS 中 EBV 潜伏抗原特异 CD8 选择性扩增并带独特组库，早期共生菌把结肠 Rorγ+ Treg 的 CDR3 推向特定序列 / Nine items today along three threads: antigen-specific CD8 cells are reshaped in disease, early-life commensals steer the colonic Treg repertoire, and a generative model designs TCRs from single-cell transcriptomes — in MS, EBV latent-antigen-specific CD8 cells expand selectively with a distinct repertoire, and early-life commensals enrich specific CDR3 sequences among colonic Rorγ+ Tregs</p>
+<section class="sec"><h2>精选<span class="en">Selected</span><span class="n">3</span></h2><div class="sec-rule"></div>
+<article class="card">
+<div class="num">01</div>
+<h3>MS 中 EBV 特异 CD8 T 细胞按抗原分辨率被重塑：对 EBNA3A/EBNA1 等潜伏抗原选择性扩增，带独特 TCR 组库，遇到自体 EBV 转化 B 细胞后转入 I 型干扰素主导状态</h3>
+<p class="t-en">Antigen-resolved remodeling of EBV-specific CD8⁺ T cell immunity in people with multiple sclerosis</p>
+<div class="meta"><span>Nature Communications</span><span class="dot">/</span><span>2026-12-21</span><span class="dot">/</span><span class="chip chip-j">期刊 Journal</span><span class="chip chip-if" title="JCR 影响因子（第三方数据快照，仅供粗筛）">IF 15.7</span><span class="chip chip-q" title="JCR 分区（第三方数据快照）">JCR Q1</span><span class="chip chip-cas" title="中科院分区（第三方数据快照）">中科院 1区</span></div>
+<div class="rows"><div class="row"><div class="lb">做了什么<span class="en">What</span></div><p>在未经治疗的 MS 患者中，用抗原分辨的单细胞转录组加配对 TCR 谱，解析 EBV 特异 CD8 T 细胞应答。发现针对 EBV 潜伏抗原（包括 EBNA3A 与 EBNA1）的 CD8 T 细胞选择性扩增；这些抗原特异细胞细胞毒性增强、TCR 组库与总体不同，并在与自体 EBV 转化的 B 细胞接触后进入 I 型干扰素主导的转录状态。这些 MS 特异转录特征与高 EBNA1 IgG 水平相关，并与 MS 易感基因共享遗传结构（MS 与 EBV 的 GWAS 富集及脑来源 eQTL 支持）。作者据此把 MS 中的 EBV 特异免疫重新表述为「抗原特异的失调状态」，并提示对潜伏感染 B 细胞的监视异常是核心致病机制。</p></div>
+<div class="row"><div class="lb">为什么重要<span class="en">Why</span></div><p>过去「MS 与 EBV 相关」多靠血清学与流行病学，这篇把相关推进到抗原与克隆层：不是泛泛的 EBV 反应增强，而是对特定潜伏抗原的 CD8 克隆被选择性扩增，且带着不一样的组库、在识别自体转化 B 细胞时进入特定的干扰素状态。对组库研究者，最有价值的是「按表位解卷积」这一层——同一病毒的潜伏与裂解抗原本可以对应完全不同的克隆组成与功能状态，混在一起测就看不见。边界：横断面、样本量摘要未给，与易感基因「共享遗传结构」是富集层面的关联，不能读成因果；治疗靶点的说法仍是作者的推论。</p></div></div>
+<div class="rows en-rows">
+<p>In treatment-naïve people with MS, antigen-resolved single-cell transcriptomics with paired TCR profiling was used to delineate EBV-specific CD8 T cell responses. CD8 T cells directed to EBV-encoded latent antigens, including EBNA3A and EBNA1, were selectively expanded; these antigen-specific cells showed enhanced cytotoxicity, a distinct TCR repertoire, and upon engagement with autologous EBV-transformed B cells adopted a type I interferon-dominated transcriptional state. These MS-specific transcriptional signatures correlated with high EBNA1 IgG levels and shared genetic architecture with MS susceptibility genes, supported by enrichment in MS and EBV GWAS and brain-derived eQTL datasets. The authors reframe EBV-specific immunity in MS as antigen-specific dysregulation and implicate aberrant surveillance of latently infected B cells.</p>
+<p class="why-en">The MS–EBV link has mostly rested on serology and epidemiology; this works moves it to the antigen and clonotype level — not generic boosting of EBV reactivity but selective expansion of CD8 clones recognising particular latent antigens, carrying a distinct repertoire and entering a specific interferon state on recognising autologous transformed B cells. For repertoire researchers the key move is epitope-level deconvolution: latent and lytic antigens of the same virus can map to entirely different clonal composition and functional states, which bulk measurement hides. Limits: cross-sectional, sample size not given in the abstract, and the shared genetic architecture is an enrichment-level association, not causation; the therapeutic-target framing remains the authors&#x27; inference.</p>
+</div>
+<a class="link" href="https://doi.org/10.1038/s41467-026-79880-0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="ic"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg> https://doi.org/10.1038/s41467-026-79880-0</a>
+</article>
+<article class="card">
+<div class="num">02</div>
+<h3>生命早期共生菌塑造结肠 Rorγ+ Treg 的 TCR 组库：PedsCom 定植让特定 CDR3 序列反复出现、最高占 Rorγ+ Treg 的 15%</h3>
+<p class="t-en">Early-life commensal microbes shape the T cell receptor repertoire of colonic regulatory T cells</p>
+<div class="meta"><span>Mucosal Immunology</span><span class="dot">/</span><span>2026-12-21</span><span class="dot">/</span><span class="chip chip-j">期刊 Journal</span><span class="chip chip-if" title="JCR 影响因子（第三方数据快照，仅供粗筛）">IF 7.6</span><span class="chip chip-q" title="JCR 分区（第三方数据快照）">JCR Q1</span><span class="chip chip-cas" title="中科院分区（第三方数据快照）">中科院 2区</span></div>
+<div class="rows"><div class="row"><div class="lb">做了什么<span class="en">What</span></div><p>在易患 1 型糖尿病的 NOD 小鼠中，用先前建立的九种细菌组成的 PedsCom 联合体模拟生命早期肠道菌群。PedsCom 定植塑造 CD4 T 细胞组库、富集特定 TCR 序列：结肠 Rorγ+ Treg 中重复的 TCRβ CDR3 氨基酸序列比其它定植条件更多，且不同克隆型汇聚到相同的 CDR3 序列。这些扩增的 CDR3 在多个实验重复中反复出现，丰度最高可达 Rorγ+ Treg 的 15%，在无菌小鼠与只定植 PedsCom 部分菌种的小鼠中缺失。作者据此判断这是由 TCR 对 PedsCom 定植小鼠体内抗原的识别驱动，抗原很可能来自 Parabacteroides distasonis、Anaerostipes sp. 或 Clostridium intestinale。</p></div>
+<div class="row"><div class="lb">为什么重要<span class="en">Why</span></div><p>这篇是「微生物—Treg 组库」因果链比较扎实的一例：不是只说菌群影响免疫，而是显示特定 CDR3 序列收敛、跨重复出现、可达 15% 丰度，并且在无菌或减去部分菌种时消失——这三点合起来把「抗原驱动扩增」和「随机漂移」区分开。对做 TCR 组库的人，价值在于结肠 Rorγ+ Treg 是少见的「抗原识别—分化命运」可对应上的系统：同一个 CDR3 的扩增直接指向共生菌抗原。边界：NOD 小鼠、九种菌的合成联合体，抗原来源只是基于三株菌的推断、尚未做四聚体或敲除验证；能否外推到人 Treg 组库仍需实验。</p></div></div>
+<div class="rows en-rows">
+<p>In diabetes-susceptible NOD mice, PedsCom — a defined consortium of nine bacterial species modelling the early-life gut microbiota — shaped CD4 T cell repertoires and enriched specific TCR sequences. Among colonic Rorγ+ regulatory T cells, PedsCom-colonised mice had more repeated TCRβ CDR3 amino acid sequences than other colonisation conditions, and different clonotypes converged upon shared CDR3 sequences. Expanded CDR3 sequences recurred across experimental replicates, reached abundances up to 15% of Rorγ+ Tregs, and were absent from germ-free mice and from mice colonised with only a subset of PedsCom microbes. The authors infer TCR recognition of antigens within PedsCom-colonised mice, likely microbial antigens from Parabacteroides distasonis, Anaerostipes sp. or Clostridium intestinale.</p>
+<p class="why-en">This is a reasonably rigorous causal chain for microbiota–Treg repertoire: not just that microbes influence immunity, but that specific CDR3 sequences converge, recur across replicates, reach 15% abundance and disappear in germ-free mice or with a subset of species — together separating antigen-driven expansion from drift. For TCR repertoire work its value is that colonic Rorγ+ Tregs are one of the few systems where antigen recognition can be mapped onto a differentiation fate: expansion of a given CDR3 points directly at commensal antigen. Limits: NOD mice and a nine-species synthetic consortium; the antigen source is inferred from three species and not confirmed by tetramer or knockout, and extension to human Treg repertoires remains to be tested.</p>
+</div>
+<a class="link" href="https://doi.org/10.1016/j.mucimm.2026.100443"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="ic"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg> https://doi.org/10.1016/j.mucimm.2026.100443</a>
+</article>
+<article class="card">
+<div class="num">03</div>
+<h3>TCR-GACGen：以单细胞基因表达谱与抗原特异性为条件生成 TCR 候选序列的生成模型</h3>
+<p class="t-en">Generating Antigen-specific and Functional T-cell Receptors Conditioned on Single-cell Transcriptome</p>
+<div class="meta"><span>Bioinformatics</span><span class="dot">/</span><span>2026-12-21</span><span class="dot">/</span><span class="chip chip-j">期刊 Journal</span><span class="chip chip-if" title="JCR 影响因子（第三方数据快照，仅供粗筛）">IF 5.4</span><span class="chip chip-q" title="JCR 分区（第三方数据快照）">JCR Q1</span><span class="chip chip-cas" title="中科院分区（第三方数据快照）">中科院 3区</span></div>
+<div class="rows"><div class="row"><div class="lb">做了什么<span class="en">What</span></div><p>TCR-GACGen 是一个门控注意力（gated-attention）生成模型，同时以基因表达谱（GEX）和抗原特异性为条件生成 TCR 候选序列。门控注意力被用来跨越连续表达谱与离散 TCR 序列之间的语义鸿沟；双向解码器从保守侧翼区起始 CDR3 生成以补偿迭代成本；并借用自然语言生成的句法平滑方法减少 TCR 分布偏倚。作者报告它在生成与指定 GEX 谱、指定抗原目标相关的多样化 TCR 候选上表现有效，并称这为「数据驱动的理性 TCR 设计」提供了一个方向。数据与代码在 github.com/gaol00034/TCR-GACGen。</p></div>
+<div class="row"><div class="lb">为什么重要<span class="en">Why</span></div><p>一个值得跟踪的方向是「把单细胞转录状态也当成生成条件」——现有的 TCR 生成模型大多只以抗原为条件，丢掉了 T 细胞自身的状态信息；这篇把 GEX 也放进门控条件里，等于试图回答「处于某种功能状态的 T 细胞，其组库长什么样、能不能反过来设计」。工程上也较务实（双向解码器、句法平滑降偏置）。但必须克制：这是一篇方法学论文，摘要给的是「computational performance」与定性有效性，没有任何湿实验验证生成序列是否真能识别抗原或发挥功能，也没有给出具体的 AUC/成功率数字；应把它读成模型设计+计算评估，而非可用的 TCR 设计工具。</p></div></div>
+<div class="rows en-rows">
+<p>TCR-GACGen is a gated-attention-based generative model that produces TCR candidates conditioned on both gene expression (GEX) profiles and antigen specificity. Gated attention bridges the gap between continuous expression profiles and discrete TCR sequences; a bidirectional decoder initiates CDR3 generation from the conserved flanking regions to compensate for iteration cost, and a syntactic smoothing method borrowed from natural language generation reduces bias in the TCR distribution. The authors report effective computational performance in generating diverse TCR candidates associated with specified GEX profiles and antigen targets, and frame it as a step toward rational, data-driven TCR design. Code available at github.com/gaol00034/TCR-GACGen.</p>
+<p class="why-en">One direction worth watching is using single-cell transcriptional state as a generation condition: most TCR generative models condition on antigen only and discard the T cell&#x27;s own state, while this one gates on GEX as well, effectively asking what the repertoire of a functionally defined T cell subset looks like and whether it can be designed backwards. The engineering is also pragmatic (bidirectional decoder, syntactic smoothing to cut bias). Be restrained, though: this is a method paper whose abstract reports &#x27;computational performance&#x27; and qualitative effectiveness, with no wet-lab validation that generated sequences actually recognise antigen or function, and no AUC or success-rate numbers; read it as model design plus computational evaluation, not a ready TCR design tool.</p>
+</div>
+<a class="link" href="https://doi.org/10.1093/bioinformatics/btag950"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="ic"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg> https://doi.org/10.1093/bioinformatics/btag950</a>
+</article>
+</section>
+<section class="sec"><h2>其他<span class="en">More</span><span class="n">6</span></h2><div class="sec-rule"></div>
+<div class="item"><div class="zh">外分泌胰腺的组织驻留 Treg：表达 ST2、产生双调蛋白，组库呈寡克隆，在急性胰腺炎时由成纤维细胞释放 IL-33 驱动快速扩增</div>
+<div class="en">Tissue-regulatory T cells influence anti-cancer and pro-repair functions in the exocrine pancreas</div>
+<div class="v">Gut<span class="dot">/</span>IF 25.8 · JCR Q1 · 中科院 1区<span class="dot">/</span><a href="https://doi.org/10.1136/gutjnl-2025-337515">链接/Link</a></div>
+<div class="note">小鼠与人胰腺的高参数流式、多重免疫荧光、组织学与 RNA-seq 显示外分泌胰腺存在罕见的组织 Treg，具 ST2+ 与 amphiregulin 等组织 Treg 特征，且 TCR 组库呈寡克隆。功能上：急性胰腺炎时成纤维细胞释放 IL-33 驱动其快速扩增，损伤后清除 Treg 会通过直接影响腺泡细胞增殖而损害外分泌实质再生；在已建立的原位胰腺肿瘤里瞬时清除 Treg 可致肿瘤退缩，但会引发周围外分泌实质的长期异型增生。适合当「组织 Treg 在修复与抗癌之间存在权衡」的例子，组库只到寡克隆这一层，没有具体克隆型数据。</div>
+</div>
+<div class="item"><div class="zh">allo-HSCT 后 T 细胞动态重塑：FGFBP2 标记的低耗竭 CD8 效应亚群在持续缓解者中出现</div>
+<div class="en">Dynamic T cell remodeling post-allogeneic hematopoietic stem cell transplantation identifies an FGFBP2-marked low-exhaustion effector T cell subset in patients with sustained remission</div>
+<div class="v">Biomarker Research<span class="dot">/</span>IF 11.5 · JCR Q1 · 中科院 2区<span class="dot">/</span><a href="https://doi.org/10.1186/s40364-026-01070-3">链接/Link</a></div>
+<div class="note">5 例 AML 患者移植前及移植后 1、3、6 个月共 23 份 PBMC 样本（加对应健康供者动员前样本）的纵向 scRNA-seq + 配对 scTCR-seq。早期免疫格局重构：髓系一过性占优、T 细胞区室显著收缩；重建的 T 细胞活化、细胞毒与耗竭特征升高，伴克隆扩增和 TCR 多样性下降。轨迹与 STARTRAC 克隆分析区分出 TBX21 相关的细胞毒效应态 S2_CD8_Teff（FGFBP2、ADGRG1 等 NK 样效应基因高表达）与易耗竭态 S3_CD8_Teff；S2 保持相对多样、功能胜任的 TCR 组库、耗竭特征有限，且在独立移植队列中持续缓解者的 CD8 效应 T 细胞 FGFBP2 更高。样本量小、属探索性，适合当「移植后组库重建的克隆—状态联合读数」来看。</div>
+</div>
+<div class="item"><div class="zh">转移性葡萄膜黑色素瘤 II 期：relatlimab+nivolumab 疗效有限，但单细胞显示应答者存在 CD8 状态与 TCR 组库的进行性重塑</div>
+<div class="en">Phase II clinical trial of relatlimab and nivolumab in metastatic uveal melanoma: Patient outcomes and T cell dynamics at single-cell resolution</div>
+<div class="v">medRxiv<span class="dot">/</span><a href="https://doi.org/10.64898/2026.12.17.26370148">链接/Link</a></div>
+<div class="note">27 例未接受过免疫检查点抑制剂的转移性 UM 接受 LAG-3 抑制剂 relatlimab + PD-1 抑制剂 nivolumab（NCT04552223）。主要疗效人群 26 例中 2 例 PR（7.7%）、11 例 SD，疾病控制率 50.0%；中位 PFS 2.4 个月、OS 12.0 个月，未达到预设疗效标准。纵向单细胞 + 配对 TCRα/β（另补 bulk TCR/BCR）刻画 53 份样本的 438,687 个循环 T 细胞：25 例基线可检出推算的黑色素瘤反应性 T 细胞；PR 与基线 CD8 丰度更高、耗竭 CD8 状态富集、以及治疗后 CD8 状态与 TCR 组库的重塑相关，TCR 测序见到非最初优势克隆的扩增。结论是疗效有限，但提示预先存在的抗肿瘤 T 细胞被动员；属预印本，需同行评议。</div>
+</div>
+<div class="item"><div class="zh">体内 CD19 CAR-T 治疗 r/r DLBCL 三例长期随访：无需清淋，1 月时全部代谢完全缓解，但 2/3 仍复发</div>
+<div class="en">Long-term follow-up of three patients receiving in vivo CD19 CAR-T cell therapy for relapsed or refractory diffuse large B-cell lymphoma</div>
+<div class="v">Journal of Hematology &amp; Oncology<span class="dot">/</span>IF 40.4 · JCR Q1 · 中科院 1区<span class="dot">/</span><a href="https://doi.org/10.1186/s13045-026-01883-7">链接/Link</a></div>
+<div class="note">非预设的汇总分析，3 例 r/r DLBCL（NCT06689917、NCT06890065）在 10 mg 静脉地塞米松后单次输注 JY231（编码抗 CD19 CAR 的慢病毒载体，2×10⁹ 转导单位），不做清淋。3/3 在 1 个月达代谢完全缓解；截至 2026-10-31，例 1 维持缓解 16.5 个月，例 2 第 6 个月复发、第 9 个月死于进展，例 3 第 3 个月复发后经放疗、polatuzumab vedotin、干细胞移植与体外 CD19/CD22 CAR-T 获持续二次缓解。无 ≥2 级 CRS/ICANS 或剂量限制毒性（0/3，95% CI 0–70.8%）。例 2、3 第 28 天外周血探索性单细胞与 TCR 分析：例 2 的效应相关 CD8 T 细胞与多细胞 TCR 克隆型多于例 3。作者强调需更大规模前瞻研究。</div>
+</div>
+<div class="item"><div class="zh">靶向间日疟原虫 CSP 中央重复区的小鼠单抗在小鼠疟疾模型中提供无菌保护</div>
+<div class="en">A Monoclonal Antibody Against the Plasmodium vivax Circumsporozoite Protein Repeat Domain Confers Sterile Protection in a Murine Malaria Model</div>
+<div class="v">The Journal of Infectious Diseases<span class="dot">/</span>IF 4.5 · JCR Q1 · 中科院 2区<span class="dot">/</span><a href="https://doi.org/10.1093/infdis/jiag537">链接/Link</a></div>
+<div class="note">为扩展抗 PvCSP 抗体库，作者建立了新的报告转基因疟原虫系，配合已有转基因虫株与 2 种小鼠品系评估新制备的小鼠单抗。鉴定出一株靶向 PvCSP 中央重复区、在体外（间日疟子孢子）与体内均高效的抗体，被认为是间日疟暴露后预防的候选生物制剂。属于抗体制备与功能验证，不涉及组库测序，列此备查。</div>
+</div>
+<div class="item"><div class="zh">AlphaFold 指导优化靶向 Aβ42 的单域抗体：把 CDR3 与表位嫁接到 β-发夹支架上以 sub-pLDDT 筛选</div>
+<div class="en">AlphaFold-Based Optimization of a Single-Domain Antibody Targeting Aβ42</div>
+<div class="v">ACS Chemical Biology<span class="dot">/</span>IF 3.8 · JCR Q2 · 中科院 2区<span class="dot">/</span><a href="https://doi.org/10.1021/acschembio.6c00672">链接/Link</a></div>
+<div class="note">针对短而高度无序的表位难以预测抗体—抗原界面这一问题，作者把 CDR3 候选序列与 Aβ42 表位嫁接到稳定的 β-发夹支架上，把互补位—表位识别重述为折叠问题，用嫁接残基的平均预测局部距离差检验分数（sub-pLDDT）作为计算筛选指标。从已有表征的抗体出发生成并筛选 CDR3 候选，选 4 个设计做实验评估。摘要末尾被截断（只到 &#x27;All…&#x27;），实验结论未取得；方法思路属蛋白设计而非免疫组库。</div>
+</div>
+</section>
+<section class="sec"><h2>备注<span class="en">Notes</span></h2><div class="sec-rule"></div>
+<div class="notes"><ul>
+<li>00:00 的自动扫描写出的 digests/2026-12-23 为 0 条（仅 OpenAlex 403 告警）；09:02 按规则重跑 scan.py --days 4 后得到 pooled 10 / kept 9 / fresh 9（期刊 8、预印本 1），digest 已刷新为 9 条。</li>
+<li>Europe PMC 本轮正常；OpenAlex 403 为唯一告警，不影响 IF/分区（本地表）。预印本 1 条来自 medRxiv。</li>
+</ul></div></section>
+<section class="sec"><h2>全部条目<span class="en">All entries</span><span class="n">9</span></h2><div class="sec-rule"></div>
+<details><summary>Early-life commensal microbes shape the T cell receptor repertoire of colonic regulatory T cells</summary><div class="src">Mucosal immunology · 2026-12-21 · 期刊 Journal · IF 7.6 · JCR Q1 · 中科院 2区</div>
+<div class="ab">Early-life commensal gut microbes shape immune development and influence long-term risk of autoimmune and inflammatory diseases. We previously established PedsCom, a defined consortium of nine bacterial species that models the early-life gut microbiota, to determine the overall impact of early-life commensal microbes on immune ontogeny and, in particular, the risk of developing type 1 diabetes (T1D). Here, we show that PedsCom microbes shape CD4 + T cell repertoires in diabetes-susceptible non-obese diabetic (NOD) mice by enriching for specific T cell receptor (TCR) sequences. Among colonic Rorγ + regulatory T cells (Tregs), mice colonized with PedsCom microbes have more repeated TCR beta chain complementarity-determining region 3 (CDR3) amino acid sequences than do mice from other microbial colonization conditions. Colonic Rorγ + Treg repertoires across PedsCom-colonized mice are highly enriched for specific CDR3 sequences, with different TCR clonotypes converging upon shared CDR3 sequences. Expanded CDR3 sequences recur in PedsCom-colonized mice across multiple experimental replicates, reach abundances up to 15% of Rorγ + Tregs, and are absent from germ-free mice and from mice colonized with a subset of PedsCom microbes. These findings provide strong evidence that the enrichment for specific CDR3 sequences among PedsCom Rorγ + Tregs is driven by TCR recognition of antigens wi</div>
+<div class="ab"><a href="https://doi.org/10.1016/j.mucimm.2026.100443">https://doi.org/10.1016/j.mucimm.2026.100443</a></div>
+</details>
+<details><summary>Tissue-regulatory T cells influence anti-cancer and pro-repair functions in the exocrine pancreas</summary><div class="src">Gut · 2026-12-21 · 期刊 Journal · IF 25.8 · JCR Q1 · 中科院 1区</div>
+<div class="ab">Background Regulatory T cells (Tregs) are fundamentally important for maintaining immune homeostasis, and their potent immune-suppressive roles make them attractive immunotherapeutic targets in cancer. Moreover, tissue-Tregs are emerging as regulators of tissue-repair and epithelial cell homeostasis. Objective To explore whether tissue-Tregs populate the exocrine pancreas and assess their function in pancreatic diseases. Design Tregs were characterised in mouse and human pancreas using high-parameter flow cytometry, multiplex immunofluorescence, histology and RNA-sequencing. Functional roles of pancreatic Tregs were studied in mouse models of pancreatitis and pancreatic cancer with Treg depletion, along with co-culture of pancreatic Tregs with acinar cells. Results We describe a rare population of tissue-Tregs in the exocrine pancreas. We show that these cells share common features of tissue-Tregs, including expression of the IL-33 receptor ST2 and production of the epithelial growth factor amphiregulin, and display an oligoclonal T cell receptor repertoire. In acute pancreatitis, we show that pancreatic Tregs rapidly expand on release of IL-33 by fibroblasts. Moreover, depletion of Tregs after initiation of pancreatic injury impairs the regeneration of the exocrine parenchyma. This effect is due, in part, through a direct effect of Tregs on acinar cell proliferation. Finally, </div>
+<div class="ab"><a href="https://doi.org/10.1136/gutjnl-2025-337515">https://doi.org/10.1136/gutjnl-2025-337515</a></div>
+</details>
+<details><summary>Antigen-resolved remodeling of EBV-specific CD8⁺ T cell immunity in people with multiple sclerosis</summary><div class="src">Nature communications · 2026-12-21 · 期刊 Journal · IF 15.7 · JCR Q1 · 中科院 1区</div>
+<div class="ab">Multiple sclerosis (MS) is strongly linked to Epstein-Barr Virus (EBV) infection, yet how antiviral immunity contributes to disease pathogenesis remains unclear. Here, we delineate EBV-specific CD8 + T cell responses at antigen and single-cell resolution in treatment-naïve people with MS. Using antigen-resolved single-cell transcriptomics and paired TCR profiling, we identify a selective expansion of CD8 + T cells directed to EBV-encoded latent antigens, including EBNA3A and EBNA1. These antigen-specific T cells display enhanced cytotoxicity, a distinct T cell receptor repertoire, and, upon engagement with autologous EBV-transformed B cells, adopt a type I interferon-dominated transcriptional state. Most importantly, these MS-specific transcriptional signatures correlate with high EBNA1 IgG levels and exhibit shared genetic architecture with MS susceptibility genes, supported by enrichment in MS and EBV genome-wise association studies and brain-derived expression quantitative trait loci datasets. Thus, our findings reframe EBV-specific immunity in MS as a state of antigen-specific dysregulation and implicate aberrant surveillance of latently infected B cells as a central pathogenic mechanism, uncovering latent EBV-specific CD8⁺ T cells as targets for therapeutic intervention.</div>
+<div class="ab"><a href="https://doi.org/10.1038/s41467-026-79880-0">https://doi.org/10.1038/s41467-026-79880-0</a></div>
+</details>
+<details><summary>Generating Antigen-specific and Functional T-cell Receptors Conditioned on Single-cell Transcriptome</summary><div class="src">Bioinformatics (Oxford, England) · 2026-12-21 · 期刊 Journal · IF 5.4 · JCR Q1 · 中科院 3区</div>
+<div class="ab">Motivation Recent advances in single-cell RNA sequencing (scRNA-seq) and single-cell T-cell receptor (TCR) profiling have enabled joint characterization of T cell transcriptional states and clonal landscapes at single-cell resolution. This provides an opportunity to investigate associations between T cell gene programs and clonal expansion, particularly to identify clonotypes enriched in T cell subsets of high cytotoxicity, exhaustion, or proliferation signatures. Results In this work, we introduce TCR-GACGen, a gated-attention-based generative model that generates TCR candidates conditioned on both gene expression (GEX) profiles and antigen specificity. The gated attention mechanism bridges the semantic gap between continuous expression profiles and discrete TCR sequences. A bidirectional decoder architecture is employed to initiate CDR3 generation from the conserved flanking regions and compensate for the cost of iterations. We adapt the syntactic smoothing method from natural language generation tasks to reduce biases in TCR distribution. TCR-GACGen shows effective computational performance in generating diverse TCR candidates associated with specified GEX profiles and antigen targets. This integration with scRNA-seq data not only bridges GEX and TCR sequence spaces but also directs the generated sequences to functional T cell phenotypes. Overall, this study can provide deep</div>
+<div class="ab"><a href="https://doi.org/10.1093/bioinformatics/btag950">https://doi.org/10.1093/bioinformatics/btag950</a></div>
+</details>
+<details><summary>A Monoclonal Antibody Against the Plasmodium vivax Circumsporozoite Protein Repeat Domain Confers Sterile Protection in a Murine Malaria Model</summary><div class="src">The Journal of infectious diseases · 2026-12-21 · 期刊 Journal · IF 4.5 · JCR Q1 · 中科院 2区</div>
+<div class="ab">Background The only World Health Organization-approved vaccines for malaria are based on the circumsporozoite protein (CSP) of Plasmodium falciparum. Additionally, due to their ability to provide rapid protection, human monoclonal antibodies (mAbs) reactive to this protein are being evaluated as next-generation prophylactics. However, the lack of continuous in vitro culture has hindered research and development efforts, resulting in a sparse prophylactic portfolio against Plasmodium vivax. Because no protective mAbs against CSP of P. vivax (PvCSP) are available, this study was initiated to expand the anti-PvCSP antibody repertoire and identify new protective candidates. Methods This manuscript reports the generation of a new reporter transgenic parasite line that was used along with previously published transgenic parasites to evaluate the efficacy of new murine mAbs that we generated against PvCSP. In vitro and in vivo assays were used to identify the specificity and test the efficacy of domain-specific mAbs. Results Based on evaluation in an in vitro assay using P. vivax sporozoites and in vivo assays using 2 transgenic parasites and 2 mouse strains, we identified a new mAb with high efficacy both in vitro and in vivo. Conclusions The potent mAb that targets the central repeat region of PvCSP is a promising candidate for the development of a much-needed biological interventio</div>
+<div class="ab"><a href="https://doi.org/10.1093/infdis/jiag537">https://doi.org/10.1093/infdis/jiag537</a></div>
+</details>
+<details><summary>AlphaFold-Based Optimization of a Single-Domain Antibody Targeting Aβ42</summary><div class="src">ACS chemical biology · 2026-12-21 · 期刊 Journal · IF 3.8 · JCR Q2 · 中科院 2区</div>
+<div class="ab">Antibodies can now be designed de novo to recognize predefined epitopes on folded proteins. For short, disordered epitopes, however, predicting the antibody-antigen interface with sufficient accuracy to guide functional optimization remains challenging. Here, we present an AlphaFold-guided strategy for optimizing single-domain antibodies that inhibit the aggregation of amyloid-β42 (Aβ42), a peptide implicated in Alzheimer&#x27;s disease. We recast paratope-epitope recognition as a folding problem by grafting candidate CDR3 and target epitope sequences onto a stable β-hairpin scaffold. The mean predicted local distance difference test score over the grafted residues (sub-pLDDT) was then used as a computational screening metric. Starting from previously characterized antibodies, we generated and screened candidate CDR3 sequences and selected four designs for experimental evaluation. All four designed antibodies retained the β-sheet-rich fold of the framework and delayed Aβ42 amyloid fibril formation in vitro. These results support the use of AlphaFold-derived confidence scores to guide the functional optimization of single-domain antibodies that modulate Aβ42 aggregation.</div>
+<div class="ab"><a href="https://doi.org/10.1021/acschembio.6c00672">https://doi.org/10.1021/acschembio.6c00672</a></div>
+</details>
+<details><summary>Dynamic T cell remodeling post-allogeneic hematopoietic stem cell transplantation identifies an FGFBP2-marked low-exhaustion effector T cell subset in patients with sustained remission</summary><div class="src">Biomarker research · 2026-12-21 · 期刊 Journal · IF 11.5 · JCR Q1 · 中科院 2区</div>
+<div class="ab">Background Relapse remains the leading cause of treatment failure in patients with acute myeloid leukemia (AML) following allogeneic hematopoietic stem cell transplantation (allo-HSCT). Although donor T cell-mediated graft-versus-leukemia (GVL) activity contributes to durable disease control, the transcriptional and clonal dynamics of post-transplant T cell reconstitution associated with sustained remission remain poorly understood. Methods We performed longitudinal integrative analyses of single-cell RNA sequencing (scRNA-seq) and paired single-cell T cell receptor sequencing (scTCR-seq) data from a total of 23 peripheral blood mononuclear cell samples collected from five patients with AML before and at 1, 3, and 6 months after allo-HSCT, together with their corresponding healthy donors (HD) sampled before mobilization. Key findings were further examined in independent cohorts. Results Early post-allo-HSCT, the immune landscape underwent profound remodeling, characterized by transient myeloid predominance and marked contraction of the T cell compartment. Reconstituting T cells exhibited increased activation, cytotoxicity, and exhaustion features, accompanied by clonal expansion and reduced TCR diversity. Integrated trajectory inference and STARTRAC-based clonal analyses revealed distinct CD8⁺ T cell differentiation states, including a cytotoxic effector state (S2_CD8_Teff) and</div>
+<div class="ab"><a href="https://doi.org/10.1186/s40364-026-01070-3">https://doi.org/10.1186/s40364-026-01070-3</a></div>
+</details>
+<details><summary>Phase II clinical trial of relatlimab and nivolumab in metastatic uveal melanoma: Patient outcomes and T cell dynamics at single-cell resolution</summary><div class="src">medRxiv · 2026-12-21 · 预印本 Preprint</div>
+<div class="ab">Background: Uveal melanoma (UM) frequently metastasizes and is refractory to immune checkpoint blockade. Our previous studies identified LAG3 as the predominant checkpoint molecule expressed on UM-infiltrating CD8+ T cells. To further investigate this inadequately investigated immunoregulatory pathway, we conducted a phase II trial of the LAG-3 inhibitor relatlimab plus the PD-1 inhibitor nivolumab in metastatic UM and performed longitudinal single-cell and immune-repertoire profiling to define T cell dynamics associated with clinical activity. Methods: Twenty-seven patients with immune checkpoint inhibitor-naive metastatic UM received relatlimab plus nivolumab ( NCT04552223 ). Peripheral blood was collected longitudinally before and during treatment and at response, progression, or end of treatment. Circulating T cells underwent single-cell RNA sequencing with paired TCRα/β sequencing, complemented by bulk TCR and B cell receptor sequencing. T cell states, repertoire dynamics, clonality, and predicted TCR epitope specificities were evaluated in relation to clinical outcomes. Results: Among 26 patients in the primary efficacy population, 2 had a partial response (7.7%) and 11 had stable disease, yielding a disease control rate of 50.0%. One treated patient died before assessment. Among all 27 treated patients, objective response and disease control rates were 7.4% and 48.1%, re</div>
+<div class="ab"><a href="https://doi.org/10.64898/2026.12.17.26370148">https://doi.org/10.64898/2026.12.17.26370148</a></div>
+</details>
+<details><summary>Long-term follow-up of three patients receiving in vivo CD19 CAR-T cell therapy for relapsed or refractory diffuse large B-cell lymphoma</summary><div class="src">Journal of hematology &amp; oncology · 2026-12-22 · 期刊 Journal · IF 40.4 · JCR Q1 · 中科院 1区</div>
+<div class="ab">Background Conventional chimeric antigen receptor (CAR) T-cell therapy for relapsed/refractory diffuse large B-cell lymphoma (r/r DLBCL) faces access barriers; in vivo CAR-T offers a potential alternative. Methods We report a non-prespecified pooled analysis of three patients with r/r DLBCL (NCT06689917 and NCT06890065). Each patient received a single intravenous infusion of JY231 (a lentiviral vector encoding an anti-CD19 CAR; 2 × 10⁹ transduction units) following 10-mg intravenous dexamethasone, without lymphodepleting. Exploratory single-cell transcriptomic and T-cell receptor (TCR) profiling was performed on day 28 peripheral blood from Patients 2 and 3. Results All three patients achieved complete metabolic response at month 1 (3/3, 95% CI, 29-100%). At cutoff (October 31, 2026), Patient 1 remained in remission (16.5 months); Patient 2 relapsed at month 6 and died of progressive disease at month 9; Patient 3 relapsed at month 3 and achieved a sustained second remission after radiotherapy, polatuzumab vedotin, stem-cell transplantation, and ex vivo CD19/CD22 CAR-T therapy. No grade ≥ 2 cytokine release syndrome (CRS) or immune effector cell-associated neurotoxicity syndrome (ICANS) or dose-limiting toxicities occurred (0/3, exact 95% CI, 0-70.8%). CAR transgene levels peaked between days 14 and 20. Day 28 profiling showed more effector-associated CD8 T cells and multicell T</div>
+<div class="ab"><a href="https://doi.org/10.1186/s13045-026-01883-7">https://doi.org/10.1186/s13045-026-01883-7</a></div>
+</details>
+</section>
+<footer>来源 Sources：Europe PMC（MEDLINE + 预印本库）· bioRxiv / medRxiv RSS · arXiv q-bio · OpenAlex (best effort)<br>生成 Generated 2026-12-23 09:03 (UTC+8) · 扫描 lit-scan/scan.py · 渲染 lit-scan/render.py</footer>
+</div></body></html>
