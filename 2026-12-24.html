@@ -1,0 +1,157 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>免疫组库日报 · 2026-12-24 / Immune Repertoire Daily</title>
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-weight:400;line-height:1.7;-webkit-font-smoothing:antialiased}
+.wrap{margin:0 auto}
+.ic{width:14px;height:14px;display:inline-block;vertical-align:-2px}
+.kicker{font-weight:500}
+.dot{opacity:.55}
+.sec-rule{height:1px}
+.chip{font-weight:500}
+a{text-decoration:none}
+.notes ul{margin:0;padding-left:18px}
+details summary{cursor:pointer;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary:before{content:"+";margin-right:9px;font-weight:400}
+details[open] summary:before{content:"2"}
+@media (max-width:640px){
+  .wrap{padding:36px 18px 72px}
+  .row{grid-template-columns:1fr;gap:3px}
+  .row .lb .en{display:inline;margin-left:6px}
+}
+
+:root{--bg:#fdfcf8;--ink:#1f1b16;--ink2:#3f3830;--muted:#8a8175;--line:#e4dccd;--line2:#efe8dc;
+--accent:#8c2f39;--accent-soft:#f6f0e4;--warm:#8a5a20;--warm-soft:#f3e8d2}
+body{background:var(--bg);color:var(--ink);
+font-family:"Source Serif 4",Georgia,"Noto Serif SC","Songti SC",serif}
+.wrap{max-width:820px;padding:72px 30px 110px}
+.kicker{font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+h1{font-size:38px;line-height:1.2;font-weight:400;letter-spacing:.01em;margin:14px 0 0}
+h1 .en{display:block;font-size:14px;font-family:Inter,"PingFang SC",sans-serif;letter-spacing:.06em;
+color:var(--muted);margin-top:10px;text-transform:uppercase}
+.sub{font-size:12.5px;color:var(--muted);margin-top:16px;display:flex;gap:9px;flex-wrap:wrap;
+border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:9px 0}
+.lead{margin-top:28px;font-size:17px;line-height:1.85;color:var(--ink2);
+padding:4px 0 4px 20px;border-left:1px solid var(--accent);background:none}
+.sec{margin-top:56px}
+h2{display:flex;align-items:baseline;gap:10px;font-size:12px;font-weight:400;letter-spacing:.22em;
+text-transform:uppercase;color:var(--ink);margin:0 0 2px;font-family:Inter,"PingFang SC",sans-serif}
+h2 .en{font-size:10px;letter-spacing:.24em;color:var(--muted)}
+h2 .n{font-size:10px;color:var(--muted);letter-spacing:.16em}
+.sec-rule{background:var(--ink);margin:8px 0 4px;height:2px}
+.sec-rule:after{content:"";display:block;height:1px;background:var(--line);margin-top:3px}
+.card{padding:26px 0 24px;margin:0;border-bottom:1px solid var(--line);background:none;border-radius:0}
+.num{font-size:11px;letter-spacing:.2em;color:var(--accent);font-family:Inter,sans-serif}
+.card h3{font-size:22px;line-height:1.5;font-weight:400;letter-spacing:.005em;margin:8px 0 4px}
+.card .t-en{font-size:13px;line-height:1.6;color:var(--muted);font-style:italic;margin:0 0 12px}
+.meta{display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:11.5px;color:var(--muted);
+font-family:Inter,sans-serif;letter-spacing:.04em;margin-bottom:16px}
+.chip{font-size:10px;letter-spacing:.12em;padding:1px 6px;border:1px solid var(--line);border-radius:0;text-transform:uppercase}
+.chip-j{color:var(--muted);background:none}
+.chip-p{color:var(--warm);background:var(--warm-soft);border-color:transparent}
+.chip-if{background:var(--warm-soft);color:#6b5f45;border-color:transparent}
+.chip-q{background:#eef2f6;color:#455a75;border-color:transparent}
+.chip-cas{background:#eef4ee;color:#3f6245;border-color:transparent}
+.row{display:grid;grid-template-columns:104px 1fr;gap:16px;padding:10px 0;border-top:1px solid var(--line2)}
+.row:first-child{border-top:0;padding-top:0}
+.row .lb{font-size:11px;color:var(--muted);font-family:Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.row .lb .en{display:block;font-size:9.5px;letter-spacing:.16em;color:#b3a99a;margin-top:2px}
+.row p{margin:0;font-size:15px;color:var(--ink2);line-height:1.8}
+a{color:var(--accent);border-bottom:1px solid rgba(140,47,57,.3)}
+a:hover{border-bottom-color:var(--accent)}
+.en-rows{margin-top:12px;padding-top:12px;border-top:1px solid var(--line2)}
+.en-rows p{margin:0 0 4px;font-size:12.5px;color:#9c9384;font-style:italic;line-height:1.75}
+.item{border-top:1px solid var(--line);padding:15px 0}
+.item .zh{font-size:15.5px;color:var(--ink)}
+.item .en{font-size:12.5px;color:var(--muted);font-style:italic;margin-top:2px}
+.item .v{font-size:11px;color:#b3a99a;margin-top:4px;display:flex;gap:8px;flex-wrap:wrap;font-family:Inter,sans-serif;letter-spacing:.06em}
+.item .note{font-size:13.5px;color:var(--ink2);margin-top:6px;line-height:1.75}
+.notes{margin-top:16px;background:var(--accent-soft);border:0;border-left:2px solid var(--line);padding:18px 22px;border-radius:0}
+.notes li{font-size:12.5px;color:var(--muted);line-height:1.85}
+details{border-top:1px solid var(--line);padding:12px 0}
+details summary{font-size:13.5px;color:var(--ink2)}
+details summary:before{color:#b3a99a}
+details .ab{font-size:12.5px;color:var(--muted);margin:10px 0 4px;line-height:1.8}
+details .src{font-size:11px;color:#b3a99a;margin-top:2px;font-family:Inter,sans-serif;letter-spacing:.06em}
+footer{margin-top:60px;padding-top:16px;border-top:2px solid var(--ink);font-size:11px;color:#b3a99a;line-height:1.9;font-family:Inter,sans-serif;letter-spacing:.04em}
+</style></head><body><div style="max-width:820px;margin:0 auto;padding:26px 30px 0;font-family:Inter,-apple-system,Segoe UI,PingFang SC,sans-serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#b3a99a"><a href="./index.html" style="color:#8c2f39;text-decoration:none;border-bottom:1px solid rgba(140,47,57,.3)">&larr; 全部日报 All issues</a></div><div class="wrap">
+<div class="kicker">Immune Repertoire · Daily Digest</div>
+<h1>免疫组库日报<span class="en">Immune Repertoire Daily</span></h1>
+<div class="sub"><span>2026-12-24</span><span class="dot">/</span><span>窗口 2026-12-21 – 2026-12-24</span><span class="dot">/</span><span>期刊 4 · 预印本 0</span><span class="dot">/</span><span>Journals 4 · Preprints 0</span></div>
+<p class="lead">今天 4 条，主线是「组库怎么被微生物、抗原与治疗塑造」：结肠 Treg 分成菌群依赖与不依赖两套克隆池，AML1-ETO 新非经典新抗原被 HLA-A*11:01 呈递并引来特异 T 细胞，AI 优化的 scFv 让 CAR-T 更挑肿瘤 / Four items today, all about how repertoires are shaped by microbes, antigens and therapy: colonic Tregs split into microbiota-dependent and independent clonal pools, a previously unannotated AML1-ETO transcript yields a non-canonical neoantigen presented on HLA-A*11:01, and AI-refined scFv makes CAR-T more tumour-selective</p>
+<section class="sec"><h2>精选<span class="en">Selected</span><span class="n">3</span></h2><div class="sec-rule"></div>
+<article class="card">
+<div class="num">01</div>
+<h3>结肠 Foxp3+ Treg 分成两套克隆池：菌群不依赖的稳定核心 + 菌群依赖池；抗生素留下持久的「多样性疤痕」，TCRα CDR3 中央 4-mer 的理化特征可当菌群定植的读数</h3>
+<p class="t-en">Beyond tTregs and pTregs: a microbiota-encoded functional dichotomy in the colonic regulatory T-cell repertoire</p>
+<div class="meta"><span>Cellular &amp; Molecular Immunology</span><span class="dot">/</span><span>2026-12-22</span><span class="dot">/</span><span class="chip chip-j">期刊 Journal</span><span class="chip chip-if" title="JCR 影响因子（第三方数据快照，仅供粗筛）">IF 19.8</span><span class="chip chip-q" title="JCR 分区（第三方数据快照）">JCR Q1</span><span class="chip chip-cas" title="中科院分区（第三方数据快照）">中科院 1区</span></div>
+<div class="rows"><div class="row"><div class="lb">做了什么<span class="en">What</span></div><p>用 TCRmini 小鼠的全景 TCRαβ 条形码，跨生命历程、在多种微生物条件下追踪结肠 CD4+ T 细胞。结肠 Foxp3+ Treg 分为两池：一个在所有条件下都持续存在的稳定、菌群不依赖（BI）核心；一个菌群依赖（BD）池，无菌小鼠中缺失、被抗生素耗竭、粪菌移植（FMT）只能部分恢复，且恢复随宿主年龄与菌群复杂度变化。相比 12 株定义联合体 oMM12，来自常规供者的 FMT 恢复 BD 克隆广度的效果更好，但两者在老年宿主中都更差。单细胞谱显示 BD 与 BI 共享核心 Treg 身份，但前者偏激活与组织驻留、后者偏静息与淋巴归巢。BD 的 TCRα CDR3 中央 4-mer 基序带有独特的理化特征，只依赖菌群「是否存在」而非其组成或宿主年龄；这些特征同样出现在对共生菌和鼠柠檬酸杆菌（C. rodentium）反应性的 TCR 上。复杂菌群与 C. rodentium 感染时的疾病耐受相关，病原反应性 Treg 克隆型在各定植状态都可检出。结论：抗生素会在成年与老年宿主留下持久的 Treg 「多样性疤痕」，修复需要足够复杂的菌群，TCRα CDR3 组成可作为菌群定植的候选读数。</p></div>
+<div class="row"><div class="lb">为什么重要<span class="en">Why</span></div><p>把「Treg 分为胸腺来源 tTreg 与外周 pTreg」这套经典分类，换成按「这个克隆依赖不依赖菌群来维持」来分，是概念上的推进：BI 核心是任何微生物条件下都守住的底盘，BD 池则对环境开放、可被菌群重塑，也能被抗生素打出长期缺口。更有操作意义的是发现 TCRα CDR3 中央 4-mer 的理化特征随菌群有无而变、却不随组成或年龄变——这给「用组库反推菌群暴露状态」提供了一个可检验的候选读数，而不只是描述差异。边界要讲清：TCRmini 小鼠模型，不能直接搬到人；中央 4-mer 理化特征只是关联，机制未明；FMT 恢复不佳的老年宿主结果提示临床干预要考虑年龄分层，但这还是动物层面的推论。</p></div></div>
+<div class="rows en-rows">
+<p>Comprehensive TCRαβ barcoding in TCRmini mice tracked colonic CD4+ T cells across the lifespan under various microbial conditions. Colonic Foxp3+ Tregs formed two pools: a stable, microbiota-independent (BI) core that persisted under all conditions, and a microbiota-dependent (BD) pool that was absent in germ-free mice, depleted by antibiotics and only partially restored by faecal microbiota transplantation (FMT), with age- and complexity-dependent recovery. FMT from conventional donors restored BD clonal breadth better than the defined 12-member oMM12 consortium, and both were less effective in older hosts. Single-cell profiling showed BD and BI Tregs share a core Treg identity but differ in activation and tissue residency (BD) versus quiescence and lymphoid homing (BI). BD TCRα CDR3 central 4-mer motifs showed a distinct physicochemical signature that depended on the presence of a microbiota, not its composition or host age, and these properties also characterise TCRs reactive to commensals and Citrobacter rodentium. Antibiotics left a lasting Treg &#x27;diversity scar&#x27; in adult and old hosts, with repair requiring a sufficiently complex microbiota.</p>
+<p class="why-en">Replacing the classic thymic-tTreg versus peripheral-pTreg division with a split by whether a clone depends on the microbiota for its maintenance is a conceptual advance: the BI core holds the floor under any microbial condition, while the BD pool is open to environmental shaping and can be knocked into a long-lasting deficit by antibiotics. More practically, the finding that the physicochemical signature of TCRα CDR3 central 4-mers tracks microbial presence but not composition or age offers a testable candidate readout of microbial colonisation rather than a purely descriptive difference. Limits: a TCRmini mouse model that does not transfer directly to humans; the 4-mer signature is associative, not mechanistic; and the poorer FMT recovery in older hosts is an animal-level inference that argues for age-stratified intervention.</p>
+</div>
+<a class="link" href="https://doi.org/10.1038/s41423-026-01500-0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="ic"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg> https://doi.org/10.1038/s41423-026-01500-0</a>
+</article>
+<article class="card">
+<div class="num">02</div>
+<h3>t(8;21) AML 中一个内含子保留的 AML1-ETO 转录本编码非经典新抗原：HLA-A*11:01 限制性肽 SZ-P05 诱导的 CTL 选择性杀伤抗原阳性白血病细胞，3 例探索性回输可行</h3>
+<p class="t-en">Previously unannotated AML1-ETO transcript encodes candidate non-canonical neoantigens for T-cell immunotherapy in t(8;21) acute myeloid leukemia</p>
+<div class="meta"><span>Journal for Immunotherapy of Cancer</span><span class="dot">/</span><span>2026-12-21</span><span class="dot">/</span><span class="chip chip-j">期刊 Journal</span><span class="chip chip-if" title="JCR 影响因子（第三方数据快照，仅供粗筛）">IF 10.6</span><span class="chip chip-q" title="JCR 分区（第三方数据快照）">JCR Q1</span><span class="chip chip-cas" title="中科院分区（第三方数据快照）">中科院 1区</span></div>
+<div class="rows"><div class="row"><div class="lb">做了什么<span class="en">What</span></div><p>对 t(8;21) AML 细胞系与原代白血病样本做 RNA 测序、转录组组装与分子验证，鉴定出一个内含子保留的 AML1-ETO 转录本 AML1-ETO-CRA_f，它编码一个此前未被识别的蛋白产物，含候选非经典新抗原序列。由其衍生、受 HLA-A*11:01 限制的肽 SZ-P05 能结合 HLA 并诱导肽反应性细胞毒 T 细胞；SZ-P05 特异 T 细胞选择性识别并杀伤 HLA-A*11:01 匹配且 AML1-ETO-CRA_f 阳性的白血病细胞，不伤 HLA 不匹配或抗原阴性对照，也能杀伤 HLA-A*11:01 匹配的原代 AML 细胞。对 P03 来源 CTL 做单细胞 TCR 测序，发现 SZ-P05 相关的扩增克隆型；对回输产物做配对单细胞 RNA/TCR 分析刻画其转录状态。3 例 t(8;21) AML 患者的探索性回输显示可行、可耐受，伴随时长不一的分子学应答（NCT06499025）。</p></div>
+<div class="row"><div class="lb">为什么重要<span class="en">Why</span></div><p>AML 免疫治疗最大的瓶颈是缺「广泛共享又白血病特异」的靶点，融合基因理论上是最好的来源，但此前可用的免疫靶点很有限。这篇的做法是：不只看经典融合转录本，而是去找未注释的、内含子保留的异常转录本，从中推出常规注释流程会漏掉的非经典新抗原，再用 HLA 稳定性、细胞毒与单细胞 TCR 把它做成有克隆型证据的候选靶点。对做组库的人来说，两点值得注意：一是单细胞 TCR 显示 SZ-P05 特异的克隆型在 CTL 产物里被扩增，把「抗原—克隆型」对上了；二是探索性回输只有 3 例、分子学应答时长不一，可行性结论不等于疗效。</p></div></div>
+<div class="rows en-rows">
+<p>RNA sequencing, transcriptome assembly and molecular validation of t(8;21) AML cells and primary leukaemia samples identified an intron-retained AML1-ETO transcript, AML1-ETO-CRA_f, encoding a previously unrecognised protein product containing candidate non-canonical neoantigen sequences. An HLA-A*11:01-restricted peptide derived from this transcript, SZ-P05, bound HLA and induced peptide-reactive cytotoxic T cells; SZ-P05-specific T cells selectively recognised and killed HLA-A*11:01-matched, AML1-ETO-CRA_f-positive leukaemia cells while sparing HLA-mismatched or antigen-negative controls, and also killed HLA-A*11:01-matched primary AML cells. Single-cell TCR sequencing of P03-derived CTLs identified expanded SZ-P05-associated clonotypes, and paired single-cell RNA/TCR analysis of the infusion product characterised their transcriptional states. Exploratory administration of SZ-P05-specific CTLs in three patients with t(8;21) AML was feasible and tolerable and was accompanied by molecular responses of variable duration (NCT06499025).</p>
+<p class="why-en">The bottleneck for AML immunotherapy is the lack of broadly shared, leukaemia-specific targets, and fusion genes are theoretically the best source yet have yielded limited actionable immune targets. This study looks beyond the canonical fusion transcript to unannotated, intron-retained aberrant transcripts and derives non-canonical neoantigens that conventional annotation pipelines miss, then supports the target with HLA stabilisation, cytotoxicity and single-cell TCR evidence. For repertoire work two things stand out: single-cell TCR sequencing showed SZ-P05-associated clonotypes expanded in the CTL product, tying antigen to clonotype; and with only three exploratory infusions and molecular responses of variable duration, the feasibility result is not an efficacy claim.</p>
+</div>
+<a class="link" href="https://doi.org/10.1136/jitc-2026-016889"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="ic"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg> https://doi.org/10.1136/jitc-2026-016889</a>
+</article>
+<article class="card">
+<div class="num">03</div>
+<h3>CARTelligence + MatuRL：把哺乳动物细胞展示与单细胞 RNA/组库测序结合，构建三阴性乳腺癌 scFv-CAR 组库图谱，AI 优化的 CAR-T 靶向糖基化相关抗原、提高实体瘤选择性</h3>
+<p class="t-en">AI-Guided scFv Optimization Enhances CAR-T Cell Selectivity and Efficacy in Solid Tumors</p>
+<div class="meta"><span>Cancer Research</span><span class="dot">/</span><span>2026-12-22</span><span class="dot">/</span><span class="chip chip-j">期刊 Journal</span><span class="chip chip-if" title="JCR 影响因子（第三方数据快照，仅供粗筛）">IF 16.6</span><span class="chip chip-q" title="JCR 分区（第三方数据快照）">JCR Q1</span><span class="chip chip-cas" title="中科院分区（第三方数据快照）">中科院 1区</span></div>
+<div class="rows"><div class="row"><div class="lb">做了什么<span class="en">What</span></div><p>针对 CAR-T 治疗实体瘤的脱靶毒性（OTOT）——scFv 可能识别肿瘤与正常细胞共有的抗原——作者开发了 CARTelligence 与 MatuRL。CARTelligence 把哺乳动物细胞展示与单细胞 RNA 及组库测序结合，高分辨率绘制 scFv 依赖的 CAR 功能应答，构建了靶向三阴性乳腺癌的 scFv-CAR 组库全景图谱。AI 模型 MatuRL 用该图谱指导针对糖基化相关肿瘤抗原的 scFv 优化；经实验筛选的 AI 优化 CAR-T（靶向 PD-L1 或 EGFR）表现出更高的肿瘤选择性。机制研究表明，肿瘤相关 PD-L1 的糖基化（包括岩藻糖基化的 N35 相关聚糖）促成 CAR 的优先识别，抑制糖基化会降低 CAR 激活与肿瘤细胞杀伤。AI 优化的 CAR-T 在荷瘤免疫缺陷小鼠中抗肿瘤活性增强，在 PD-L1 人源化小鼠模型中安全性良好。</p></div>
+<div class="row"><div class="lb">为什么重要<span class="en">Why</span></div><p>实体瘤 CAR-T 的老问题是「打得准不准」：同一抗原在肿瘤和正常组织都表达时，单靠亲和力很难分开。这篇的思路是把区分点转到抗原的糖基化修饰上，并且不是靠猜——用单细胞 RNA 加组库测序把 scFv-CAR 的功能应答做成可学习的图谱，再让模型反过来指导 scFv 改造。对免疫组库方向的读者，值得看的是它把「组库测序」用成了工程优化的反馈数据（类似抗体发现里的 repertoire mining），而不仅是描述工具。边界：数据主要来自体外与小鼠模型，人源化小鼠的安全性结论不能直接等同于临床安全性；AI 优化的具体序列改动与增益幅度摘要未给。</p></div></div>
+<div class="rows en-rows">
+<p>To address on-target, off-tumour toxicity — scFvs recognising antigens shared by tumours and normal cells — the authors developed CARTelligence and MatuRL for CAR-T cell engineering. Combining mammalian cell display with single-cell RNA and repertoire sequencing, CARTelligence mapped scFv-dependent CAR functional responses at high resolution and generated an atlas of scFv-CAR repertoires targeting triple-negative breast cancer. The AI model MatuRL used this atlas to guide scFv optimisation against glycosylation-associated tumour antigens; experimentally selected AI-refined CAR-T cells targeting either PD-L1 or EGFR showed improved tumour selectivity. Mechanistically, tumour-associated PD-L1 glycosylation, including fucosylated N35-associated glycans, contributed to preferential CAR recognition, and glycosylation inhibition reduced CAR activation and tumour cytotoxicity. AI-refined CAR-T cells showed enhanced antitumour activity in tumour-bearing immunocompromised mice and a favourable safety profile in a PD-L1-humanised mouse model.</p>
+<p class="why-en">The old problem in solid-tumour CAR-T is precision: when the same antigen is expressed on tumour and normal tissue, affinity alone struggles to separate them. This work shifts the discriminator to antigen glycosylation and does not guess — single-cell RNA plus repertoire sequencing turns scFv-CAR functional responses into a learnable atlas, and the model then guides scFv engineering. For repertoire readers the notable move is using sequencing as feedback data for engineering optimisation, much like repertoire mining in antibody discovery, rather than only as a descriptive tool. Limits: data come mainly from in vitro systems and mouse models, so the humanised-mouse safety result does not equal clinical safety, and the abstract omits the specific sequence changes and the size of the gains.</p>
+</div>
+<a class="link" href="https://doi.org/10.1158/0008-5472.can-26-2864"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="ic"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg> https://doi.org/10.1158/0008-5472.can-26-2864</a>
+</article>
+</section>
+<section class="sec"><h2>其他<span class="en">More</span><span class="n">1</span></h2><div class="sec-rule"></div>
+<div class="item"><div class="zh">氯氮平致中性粒细胞减少与独特的自身抗体谱相关：抗 MAPKAPK5 抗体在三种互补平台上均富集</div>
+<div class="en">Clozapine-induced neutropenia is associated with a distinct autoantibody repertoire</div>
+<div class="v">Brain, Behavior, and Immunity<span class="dot">/</span>IF 7.6 · JCR Q1 · 中科院 1区<span class="dot">/</span><a href="https://doi.org/10.1016/j.bbi.2026.107347">链接/Link</a></div>
+<div class="note">从 Mass General Brigham Biobank 回顾性构建匹配队列（按性别、年龄、自报种族/族裔匹配），比较服用氯氮平的精神分裂症谱系障碍患者中发生中性粒细胞减少（n=11）与未发生者（n=24）。血清用 PhIP-Seq、变性与天然全长人蛋白微阵列（HPMA）、MIPSA 三种互补平台做全蛋白质组自身抗体谱。差异富集的抗体中有 4 个在多个平台检出，抗 MAPKAPK5 是唯一在三种平台都收敛的信号（PhIP-Seq p=0.0063，log2FC=4.16；变性 HPMA p=0.025，log2FC=1.55；天然 HPMA p=0.025，log2FC=2.18；MIPSA p=0.025，log2FC=2.72）；将其加入已有遗传标志物的模型后判别改善（AUC=0.716；该处 p 值在 Europe PMC 文本中被截断，未引用）。作者定位为探索性横断面研究，提示 MHC 遗传易感背景下的抗原/T 细胞反应异常可能参与 CIN，自身抗体签名需在独立前瞻队列验证。</div>
+</div>
+</section>
+<section class="sec"><h2>备注<span class="en">Notes</span></h2><div class="sec-rule"></div>
+<div class="notes"><ul>
+<li>窗口 2026-12-21 ~ 2026-12-24：4 条（期刊 4、预印本 0），00:00 自动扫描已写出，按规则无需重跑。</li>
+<li>Europe PMC 正常；仅 OpenAlex 403 告警，不影响 IF/分区（本地表）。</li>
+</ul></div></section>
+<section class="sec"><h2>全部条目<span class="en">All entries</span><span class="n">4</span></h2><div class="sec-rule"></div>
+<details><summary>Clozapine-induced neutropenia is associated with a distinct autoantibody repertoire</summary><div class="src">Brain, behavior, and immunity · 2026-12-22 · 期刊 Journal · IF 7.6 · JCR Q1 · 中科院 1区</div>
+<div class="ab">Clozapine is a highly effective medication for schizophrenia, yet its use is primarily reserved for treatment-resistant cases due in part to its rare but potentially life-threatening risk of neutropenia. Because there is no way to predict who will develop neutropenia, risk is currently mitigated by regular hematological monitoring that is cumbersome and further constrains real-world use. Although the mechanism of clozapine-induced neutropenia (CIN) is unknown, recent studies have implicated rare variants in genetic loci (HLA-DQB1 and HLA-B) encoding the Major Histocompatibility Complex (MHC), raising the possibility that aberrant antigen presentation drives T cell-mediated destruction of neutrophils. Because T cell recognition of autoantigens can be associated with autoantibodies to related targets, we hypothesized that autoantibodies might serve as biomarkers of CIN. From participants in the Mass General Brigham Biobank, we retrospectively constructed a matched cohort (matched sex, age, and self-reported race/ethnicity) of individuals with schizophrenia spectrum disorders who developed neutropenia (n = 11) or did not develop neutropenia (n = 24) while treated with clozapine. The serum samples underwent high-throughput, proteome-wide autoantibody profiling using three complementary platforms: peptide phage immunoprecipitation sequencing (PhIP-Seq), denatured and native full-len</div>
+<div class="ab"><a href="https://doi.org/10.1016/j.bbi.2026.107347">https://doi.org/10.1016/j.bbi.2026.107347</a></div>
+</details>
+<details><summary>Previously unannotated AML1-ETO transcript encodes candidate non-canonical neoantigens for T-cell immunotherapy in t(8;21) acute myeloid leukemia</summary><div class="src">Journal for immunotherapy of cancer · 2026-12-21 · 期刊 Journal · IF 10.6 · JCR Q1 · 中科院 1区</div>
+<div class="ab">Adoptive T-cell immunotherapy has shown promise in hematological malignancies; however, its application in acute myeloid leukemia (AML) remains limited by the lack of broadly shared and leukemia-specific antigens. The recurrent AML1-ETO fusion generated by t(8;21) translocation represents a genetically defined AML subtype, but clinically actionable immune targets derived from alternative AML1-ETO transcripts remain largely unexplored. We hypothesized that aberrant AML1-ETO transcripts may generate previously unrecognized non-canonical neoantigens suitable for T-cell targeting. RNA sequencing, transcriptome assembly, and molecular validation were performed to identify previously unannotated AML1-ETO-derived transcripts in t(8;21) AML cells and primary leukemia samples. Candidate peptide epitopes were predicted based on HLA binding algorithms and evaluated using HLA stabilization assays. Peptide-reactive T cells were generated and characterized by flow cytometry, cytokine assays, cytotoxicity assays, and single-cell RNA/T-cell receptor sequencing. The antileukemic activity of antigen-reactive T cells was assessed against AML cell lines and primary leukemia cells. Exploratory administration of SZ-P05-specific cytotoxic T lymphocytes (CTLs) was performed in three patients with t(8;21) AML, with longitudinal clinical and molecular monitoring. We identified an intron-retained AML1-ET</div>
+<div class="ab"><a href="https://doi.org/10.1136/jitc-2026-016889">https://doi.org/10.1136/jitc-2026-016889</a></div>
+</details>
+<details><summary>Beyond tTregs and pTregs: a microbiota-encoded functional dichotomy in the colonic regulatory T-cell repertoire</summary><div class="src">Cellular &amp; molecular immunology · 2026-12-22 · 期刊 Journal · IF 19.8 · JCR Q1 · 中科院 1区</div>
+<div class="ab">Regulatory T cells (Tregs) are continuously shaped by the gut microbiota, yet the clonal rules governing this relationship and how they erode with age or antibiotic disruption remain unclear. Using comprehensive TCRαβ barcoding in TCRmini mice, we tracked colonic CD4+ T cells across the lifespan under various microbial conditions. Colonic Foxp3+ Tregs formed two pools: a stable, microbiota-independent (BI) core that persisted under all conditions and a microbiota-dependent (BD) pool that was absent in germ-free mice, depleted by antibiotics, and only partially restored by fecal microbiota transplantation (FMT), with age- and complexity-dependent recovery. Compared with the defined 12-member oMM12 consortium, the FMT from conventional donors restored BD clonal breadth better, and both were less effective in older hosts. Single-cell profiling revealed that BD and BI Tregs share a core Treg identity but differ in activation and tissue residency (BD) versus quiescence and lymphoid-homing (BI) programs, which is consistent with a continuum of microbial engagement. BD TCRα CDR3 central 4-mer motifs exhibited a distinct physicochemical signature that depended on the presence of a microbiota but not on its composition or host age. These properties also characterize TCRs that are reactive to commensals and Citrobacter rodentium. A complex microbiota was associated with disease tolerance</div>
+<div class="ab"><a href="https://doi.org/10.1038/s41423-026-01500-0">https://doi.org/10.1038/s41423-026-01500-0</a></div>
+</details>
+<details><summary>AI-Guided scFv Optimization Enhances CAR-T Cell Selectivity and Efficacy in Solid Tumors</summary><div class="src">Cancer research · 2026-12-22 · 期刊 Journal · IF 16.6 · JCR Q1 · 中科院 1区</div>
+<div class="ab">Among the barriers limiting chimeric antigen receptor (CAR)-T therapy in solid tumors, on-target, off-tumor toxicity (OTOT) remains a major safety challenge because single-chain variable fragments (scFvs) can recognize antigens shared by tumors and normal cells. Defining the antigenic &quot;syntax&quot; distinguishing tumor from healthy cell surfaces could help improve efficacy and safety. Here, we developed CARTelligence and MatuRL for CAR-T cell engineering. By combining mammalian cell display with single-cell RNA and repertoire sequencing approaches, CARTelligence enabled high-resolution mapping of scFv-dependent CAR functional responses and generated a comprehensive atlas of scFv-CAR repertoires targeting triple-negative breast cancer. The AI model MatuRL used this atlas to guide scFv optimization targeting glycosylation-associated tumor antigens. Experimentally selected AI-refined CAR-T cells targeting either PD-L1 or EGFR exhibited improved tumor selectivity. Mechanistic studies further showed that tumor-associated PD-L1 glycosylation, including fucosylated N35-associated glycans, contributed to preferential CAR recognition, as glycosylation inhibition reduced CAR activation and tumor cell cytotoxicity. AI-refined CAR-T cells showed enhanced antitumor activity in vivo in tumor-bearing immunocompromised mice and a favorable safety profile in a PD-L1-humanized mouse model. Together, </div>
+<div class="ab"><a href="https://doi.org/10.1158/0008-5472.can-26-2864">https://doi.org/10.1158/0008-5472.can-26-2864</a></div>
+</details>
+</section>
+<footer>来源 Sources：Europe PMC（MEDLINE + 预印本库）· bioRxiv / medRxiv RSS · arXiv q-bio · OpenAlex (best effort)<br>生成 Generated 2026-12-24 09:01 (UTC+8) · 扫描 lit-scan/scan.py · 渲染 lit-scan/render.py</footer>
+</div></body></html>
