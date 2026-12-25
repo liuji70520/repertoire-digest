@@ -1,0 +1,158 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>免疫组库日报 · 2026-12-25 / Immune Repertoire Daily</title>
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-weight:400;line-height:1.7;-webkit-font-smoothing:antialiased}
+.wrap{margin:0 auto}
+.ic{width:14px;height:14px;display:inline-block;vertical-align:-2px}
+.kicker{font-weight:500}
+.dot{opacity:.55}
+.sec-rule{height:1px}
+.chip{font-weight:500}
+a{text-decoration:none}
+.notes ul{margin:0;padding-left:18px}
+details summary{cursor:pointer;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary:before{content:"+";margin-right:9px;font-weight:400}
+details[open] summary:before{content:"2"}
+@media (max-width:640px){
+  .wrap{padding:36px 18px 72px}
+  .row{grid-template-columns:1fr;gap:3px}
+  .row .lb .en{display:inline;margin-left:6px}
+}
+
+:root{--bg:#fdfcf8;--ink:#1f1b16;--ink2:#3f3830;--muted:#8a8175;--line:#e4dccd;--line2:#efe8dc;
+--accent:#8c2f39;--accent-soft:#f6f0e4;--warm:#8a5a20;--warm-soft:#f3e8d2}
+body{background:var(--bg);color:var(--ink);
+font-family:"Source Serif 4",Georgia,"Noto Serif SC","Songti SC",serif}
+.wrap{max-width:820px;padding:72px 30px 110px}
+.kicker{font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+h1{font-size:38px;line-height:1.2;font-weight:400;letter-spacing:.01em;margin:14px 0 0}
+h1 .en{display:block;font-size:14px;font-family:Inter,"PingFang SC",sans-serif;letter-spacing:.06em;
+color:var(--muted);margin-top:10px;text-transform:uppercase}
+.sub{font-size:12.5px;color:var(--muted);margin-top:16px;display:flex;gap:9px;flex-wrap:wrap;
+border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:9px 0}
+.lead{margin-top:28px;font-size:17px;line-height:1.85;color:var(--ink2);
+padding:4px 0 4px 20px;border-left:1px solid var(--accent);background:none}
+.sec{margin-top:56px}
+h2{display:flex;align-items:baseline;gap:10px;font-size:12px;font-weight:400;letter-spacing:.22em;
+text-transform:uppercase;color:var(--ink);margin:0 0 2px;font-family:Inter,"PingFang SC",sans-serif}
+h2 .en{font-size:10px;letter-spacing:.24em;color:var(--muted)}
+h2 .n{font-size:10px;color:var(--muted);letter-spacing:.16em}
+.sec-rule{background:var(--ink);margin:8px 0 4px;height:2px}
+.sec-rule:after{content:"";display:block;height:1px;background:var(--line);margin-top:3px}
+.card{padding:26px 0 24px;margin:0;border-bottom:1px solid var(--line);background:none;border-radius:0}
+.num{font-size:11px;letter-spacing:.2em;color:var(--accent);font-family:Inter,sans-serif}
+.card h3{font-size:22px;line-height:1.5;font-weight:400;letter-spacing:.005em;margin:8px 0 4px}
+.card .t-en{font-size:13px;line-height:1.6;color:var(--muted);font-style:italic;margin:0 0 12px}
+.meta{display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:11.5px;color:var(--muted);
+font-family:Inter,sans-serif;letter-spacing:.04em;margin-bottom:16px}
+.chip{font-size:10px;letter-spacing:.12em;padding:1px 6px;border:1px solid var(--line);border-radius:0;text-transform:uppercase}
+.chip-j{color:var(--muted);background:none}
+.chip-p{color:var(--warm);background:var(--warm-soft);border-color:transparent}
+.chip-if{background:var(--warm-soft);color:#6b5f45;border-color:transparent}
+.chip-q{background:#eef2f6;color:#455a75;border-color:transparent}
+.chip-cas{background:#eef4ee;color:#3f6245;border-color:transparent}
+.row{display:grid;grid-template-columns:104px 1fr;gap:16px;padding:10px 0;border-top:1px solid var(--line2)}
+.row:first-child{border-top:0;padding-top:0}
+.row .lb{font-size:11px;color:var(--muted);font-family:Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.row .lb .en{display:block;font-size:9.5px;letter-spacing:.16em;color:#b3a99a;margin-top:2px}
+.row p{margin:0;font-size:15px;color:var(--ink2);line-height:1.8}
+a{color:var(--accent);border-bottom:1px solid rgba(140,47,57,.3)}
+a:hover{border-bottom-color:var(--accent)}
+.en-rows{margin-top:12px;padding-top:12px;border-top:1px solid var(--line2)}
+.en-rows p{margin:0 0 4px;font-size:12.5px;color:#9c9384;font-style:italic;line-height:1.75}
+.item{border-top:1px solid var(--line);padding:15px 0}
+.item .zh{font-size:15.5px;color:var(--ink)}
+.item .en{font-size:12.5px;color:var(--muted);font-style:italic;margin-top:2px}
+.item .v{font-size:11px;color:#b3a99a;margin-top:4px;display:flex;gap:8px;flex-wrap:wrap;font-family:Inter,sans-serif;letter-spacing:.06em}
+.item .note{font-size:13.5px;color:var(--ink2);margin-top:6px;line-height:1.75}
+.notes{margin-top:16px;background:var(--accent-soft);border:0;border-left:2px solid var(--line);padding:18px 22px;border-radius:0}
+.notes li{font-size:12.5px;color:var(--muted);line-height:1.85}
+details{border-top:1px solid var(--line);padding:12px 0}
+details summary{font-size:13.5px;color:var(--ink2)}
+details summary:before{color:#b3a99a}
+details .ab{font-size:12.5px;color:var(--muted);margin:10px 0 4px;line-height:1.8}
+details .src{font-size:11px;color:#b3a99a;margin-top:2px;font-family:Inter,sans-serif;letter-spacing:.06em}
+footer{margin-top:60px;padding-top:16px;border-top:2px solid var(--ink);font-size:11px;color:#b3a99a;line-height:1.9;font-family:Inter,sans-serif;letter-spacing:.04em}
+</style></head><body><div style="max-width:820px;margin:0 auto;padding:26px 30px 0;font-family:Inter,-apple-system,Segoe UI,PingFang SC,sans-serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#b3a99a"><a href="./index.html" style="color:#8c2f39;text-decoration:none;border-bottom:1px solid rgba(140,47,57,.3)">&larr; 全部日报 All issues</a></div><div class="wrap">
+<div class="kicker">Immune Repertoire · Daily Digest</div>
+<h1>免疫组库日报<span class="en">Immune Repertoire Daily</span></h1>
+<div class="sub"><span>2026-12-25</span><span class="dot">/</span><span>窗口 2026-12-22 – 2026-12-25</span><span class="dot">/</span><span>期刊 3 · 预印本 1</span><span class="dot">/</span><span>Journals 3 · Preprints 1</span></div>
+<p class="lead">今天 4 条，主线是「抗体/抗原受体组库从体液到演化」：从罕见 isoD7-Aβ 特异 B 细胞里重构 IGH 克隆型、母乳抗体组库如何被感染与疫苗重塑，以及无颌脊椎动物 VLR 与 ITAM 信号偶联的起源 / Four items today along one theme — antibody and antigen-receptor repertoires from biofluids to evolution: IGH clonotypes reconstructed from rare isoD7-Aβ-specific B cells, how maternal infection and vaccination reshape the breast-milk immunoglobulinome, and jawless-vertebrate VLRs signalling through ITAMs</p>
+<section class="sec"><h2>精选<span class="en">Selected</span><span class="n">3</span></h2><div class="sec-rule"></div>
+<article class="card">
+<div class="num">01</div>
+<h3>从罕见 isoD7-Aβ 特异 B 细胞中分选并重构 IGH 组库：双色四聚体加对照多聚体提高特异性，在 2 名健康老年人与 2 名阿尔茨海默病患者中拿到抗原结合组库并识别出相似 IGH 克隆型簇</h3>
+<p class="t-en">An Approach for Identifying IGH Variants from isoD7-Aβ-Specific B Cells in Elderly Donors Based on Sorting and Immunoglobulin Repertoire Analysis</p>
+<div class="meta"><span>Doklady Biochemistry and Biophysics</span><span class="dot">/</span><span>2026-12-23</span><span class="dot">/</span><span class="chip chip-j">期刊 Journal</span><span class="chip chip-if" title="OpenAlex 2 年平均被引（无 JCR 值时的代理）">IF≈1.08</span><span class="chip chip-cas" title="中科院分区（第三方数据快照）">中科院 4区</span></div>
+<div class="rows"><div class="row"><div class="lb">做了什么<span class="en">What</span></div><p>β-淀粉样蛋白的翻译后修饰形式（如 Asp7 异构化为 isoD7-Aβ）在阿尔茨海默病与健康供者中都可能是体液免疫的不同靶点，但识别这些蛋白形式的 B 细胞在人中基本未被刻画。作者建立了一套识别并分选外周血中极罕见 isoD7-Aβ 结合 B 细胞的流程，随后分析其免疫球蛋白组库：用两种不同荧光标记的 isoD7-Aβ 四聚体加一个对照链霉亲和素多聚体来提高选择特异性。在 2 名健康老年供者与 2 名阿尔茨海默病患者中，同时鉴定到 isoD7-Aβ 特异的 B 细胞和结合未修饰 Aβ 的交叉反应 B 细胞；尽管这些群体频率极低，仍从分选细胞中重构出了免疫球蛋白受体序列，并识别出主要在抗原结合组库中出现的相似 IGH 克隆型簇。作者认为这证实了对罕见 Aβ 反应性人 B 细胞做组库分析的可行性，为后续抗体功能验证打基础。</p></div>
+<div class="row"><div class="lb">为什么重要<span class="en">Why</span></div><p>组库研究里最难的不是测序，而是把「认某个抗原的极稀有克隆」从海量背景里干净地分出来，并且证明分到的细胞是真特异而不是粘在上面的噪声。这篇的做法值得记：两种荧光标记的同一抗原四聚体加一个对照多聚体做门控，本质上是把「结合」变成一个需要双信号冗余才通过的事件；在这之上还能从极少细胞里重构 IGH 序列并看到克隆型成簇，说明整套流程从分选到组库重建是贯通的。边界：只有 4 名供者、横断面，摘要里没有给出具体频率、克隆型数目或抗体亲和力数据；重构出的序列只到「相似克隆型簇」，功能验证（是否真的识别人脑内 Aβ、是否有保护或致病作用）还在后续。</p></div></div>
+<div class="rows en-rows">
+<p>Post-translationally modified forms of β-amyloid may be distinct targets of humoral immunity in Alzheimer&#x27;s disease and in healthy donors, yet B cells recognising these proteoforms are largely uncharacterised in humans. The authors developed a workflow to identify and sort rare peripheral blood B cells binding the Asp7-isomerised proteoform isoD7-Aβ, using two differently fluorophore-labelled isoD7-Aβ tetramers plus a control streptavidin multimer to increase selection specificity, then analysed their immunoglobulin repertoires. In two healthy elderly donors and two patients with Alzheimer&#x27;s disease they identified both isoD7-Aβ-specific and cross-reactive B cells binding unmodified Aβ; despite extremely low frequencies, immunoglobulin receptor sequences were reconstructed from sorted cells and clusters of similar IGH clonotypes were found predominantly in the antigen-binding repertoires. The authors conclude that repertoire analysis of rare Aβ-reactive human B cells is feasible.</p>
+<p class="why-en">The hard part in repertoire work is not sequencing but cleanly separating clones that recognise a given antigen from the background, and showing that the sorted cells are truly specific rather than sticky noise. The design is worth noting: two fluorophore-labelled tetramers of the same antigen plus a control multimer gate makes binding a two-signal redundant event, and on top of that IGH sequences can be reconstructed from very few cells and seen to cluster into clonotypes, so the chain from sorting to repertoire reconstruction works end to end. Limits: only four donors, cross-sectional; the abstract gives no frequencies, clonotype counts or affinity data, and the reconstructed sequences stop at clusters of similar clonotypes — functional validation (whether they recognise Aβ in human brain, whether protective or pathogenic) remains future work.</p>
+</div>
+<a class="link" href="https://doi.org/10.1134/s1607672926600703"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="ic"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg> https://doi.org/10.1134/s1607672926600703</a>
+</article>
+<article class="card">
+<div class="num">02</div>
+<h3>母乳抗体组库（immunoglobulinome）综述：妊娠或哺乳期的母体感染与疫苗接种如何动态改变乳汁抗体的同种型、亚类、特异性与功能，以及这些抗体经肠道的婴儿端传递</h3>
+<p class="t-en">Characterization of Breast Milk Antibodies Following Maternal Infection and Vaccination</p>
+<div class="meta"><span>Clinical Reviews in Allergy &amp; Immunology</span><span class="dot">/</span><span>2026-12-23</span><span class="dot">/</span><span class="chip chip-j">期刊 Journal</span><span class="chip chip-if" title="JCR 影响因子（第三方数据快照，仅供粗筛）">IF 11.3</span><span class="chip chip-q" title="JCR 分区（第三方数据快照）">JCR Q1</span><span class="chip chip-cas" title="中科院分区（第三方数据快照）">中科院 1区</span></div>
+<div class="rows"><div class="row"><div class="lb">做了什么<span class="en">What</span></div><p>综述。母乳喂养保护婴儿免受多种感染性与非感染性疾病，但机制只被初步理解。作者梳理母乳抗体的来源与转运（包括分泌进入母乳的机制，以及在人与其他哺乳动物中经肠道传给婴儿的机制），综合母体感染与疫苗接种如何改变乳汁抗体组成——抗体数量、病原中和能力以及 Fc 介导的效应功能——的证据；重点指出早产与功能性抗体谱刻画方面的主要知识空白，并认为更清楚地理解母乳免疫球蛋白组将有助于母体疫苗策略以及用于填补婴儿出生后脆弱期免疫保护的抗体干预开发。</p></div>
+<div class="row"><div class="lb">为什么重要<span class="en">Why</span></div><p>把母乳抗体当成一个「可被感染与疫苗动态重塑的组库」来读，是把母婴免疫从流行病学关联推进到抗体特异性与功能层的视角。对组库方向的参考在于，乳汁抗体不是血清抗体的简单镜像：同种型分布、Fc 效应功能与经肠道转运都各有机制，所以「母体免疫如何变成婴儿的保护」需要按抗体亚类与特异性拆开看。边界：这是综述，摘要中没有新数据；早产儿与功能性抗体谱仍是明确的知识空白，不能把成人或足月婴儿的推论直接外推。</p></div></div>
+<div class="rows en-rows">
+<p>This review examines how maternal infection and vaccination during pregnancy or lactation dynamically reshape the breast milk immunoglobulin repertoire (immunoglobulinome), influencing antibody isotype, subclass, specificity and function of antibodies transferred to the infant. It covers the origins and transfer of breast milk antibodies, including mechanisms governing secretion into milk and transfer across the intestine in humans and other mammals, and synthesises evidence on how maternal infection and vaccination alter antibody quantity, pathogen neutralisation and Fc-mediated effector functions. It highlights major knowledge gaps regarding prematurity and functional antibody profiling, and argues that a better understanding of the breast milk immunoglobulinome will inform maternal vaccination strategies and antibody-based interventions to bridge infant immunity in the vulnerable early months of life.</p>
+<p class="why-en">Reading breast-milk antibodies as a repertoire dynamically reshaped by infection and vaccination moves maternal–infant immunity from epidemiological association to antibody specificity and function. The relevance for repertoire work is that milk antibodies are not a simple mirror of serum: isotype distribution, Fc effector function and intestinal transfer each have their own mechanisms, so how maternal immunity becomes infant protection must be dissected by subclass and specificity. Limits: this is a review with no new data in the abstract, and prematurity plus functional antibody profiling remain explicit gaps, so findings from adults or term infants cannot simply be extrapolated.</p>
+</div>
+<a class="link" href="https://doi.org/10.1007/s12016-026-09225-8"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="ic"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg> https://doi.org/10.1007/s12016-026-09225-8</a>
+</article>
+<article class="card">
+<div class="num">03</div>
+<h3>无颌脊椎动物抗原受体与血小板糖蛋白样受体的关联：海七鳃鳗 VLRA/VLRB 淋巴细胞差异表达 GP9 与 GPIBB 同源物，GPIBB 样受体胞内段含 ITAM，七鳃鳗来源的嵌合抗原受体可在人 T 细胞系触发钙与 ERK 信号</h3>
+<p class="t-en">Jawless vertebrate antigen receptors associate with platelet glycoprotein-like receptors and signal through ITAMs</p>
+<div class="meta"><span>bioRxiv</span><span class="dot">/</span><span>2026-12-23</span><span class="dot">/</span><span class="chip chip-p">预印本 Preprint</span></div>
+<div class="rows"><div class="row"><div class="lb">做了什么<span class="en">What</span></div><p>无颌脊椎动物的适应性免疫由表达可变淋巴细胞受体（VLR）的 T 样与 B 样细胞承担，但这些抗原受体的复合物组成与下游效应分子长期不清楚。海七鳃鳗（Petromyzon marinus）的 VLRA 与 VLRB 淋巴细胞差异表达血小板糖蛋白 IX（GP9）与糖蛋白 IB-β（GPIBB）同源物；免疫沉淀显示 VLRA 与 VLRB 分别与不同的糖蛋白家族成员结合。GPIBB 样受体的胞内段含有免疫受体酪氨酸激活基序（ITAM）；含 ITAM 的七鳃鳗嵌合抗原受体能在人 T 细胞系中引发钙流与 ERK 信号，提示功能保守。表达分析显示七鳃鳗 T 样与 B 样细胞差异表达 SRC、SYK 与 TEC 家族激酶、衔接蛋白及其它信号蛋白（摘要在此截断）。</p></div>
+<div class="row"><div class="lb">为什么重要<span class="en">Why</span></div><p>VLR 是研究「抗原受体如何把识别信号传进细胞」的天然对照系统：它们的抗原识别结构域（LRR 串联）与哺乳动物 TCR/BCR 的 Ig 结构域完全不同，如果下游仍落在 ITAM–SRC/SYK/TEC 这条轴上，就说明这条信号模块在适应性免疫出现之前就已存在、并可被不同受体结构域借用。七鳃鳗 ITAM 嵌合受体能驱动人 T 细胞系钙与 ERK 反应，是功能保守最直接的实验证据。边界：这是预印本，摘要被截断，未看到完整实验细节与重复数；七鳃鳗到人的跨物种嵌合阳性只能说明通路可复用，不能反推哺乳动物受体的演化路径。</p></div></div>
+<div class="rows en-rows">
+<p>Jawless vertebrate adaptive immunity features T-like and B-like cells expressing Variable Lymphocyte Receptors (VLRs), antigen receptors whose complexes and downstream effectors are poorly characterised. Sea lamprey (Petromyzon marinus) VLRA and VLRB lymphocytes differentially express Glycoprotein IX (GP9) and Glycoprotein IB-β (GPIBB) homologues, and immunoprecipitated VLRA and VLRB associated with distinct glycoprotein family members. GPIBB-like receptors contain cytoplasmic immunoreceptor tyrosine-based activation motifs (ITAMs), and lamprey ITAM-containing chimeric antigen receptors stimulated calcium and ERK signalling in a human T cell line, suggesting functional conservation. Expression analyses show SRC-, SYK- and TEC-family kinases, adaptors and other signalling proteins differentially expressed in lamprey T-like and B-like cells.</p>
+<p class="why-en">VLRs are a natural comparator for asking how antigen receptors transmit recognition into the cell: their recognition domains (LRR tandems) are entirely different from the Ig domains of mammalian TCR/BCR, so if downstream signalling still runs on the ITAM–SRC/SYK/TEC axis it suggests the module predates adaptive immunity and can be borrowed by different receptor scaffolds. That lamprey ITAM chimeras drive calcium and ERK responses in a human T cell line is the most direct experimental evidence of functional conservation. Limits: preprint with a truncated abstract, no full experimental detail or replicate counts seen; positive cross-species chimeras show the pathway is reusable, not the actual evolutionary trajectory of mammalian receptors.</p>
+</div>
+<a class="link" href="https://www.biorxiv.org/content/10.64898/2026.12.17.774920v1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="ic"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg> https://www.biorxiv.org/content/10.64898/2026.12.17.774920v1</a>
+</article>
+</section>
+<section class="sec"><h2>其他<span class="en">More</span><span class="n">1</span></h2><div class="sec-rule"></div>
+<div class="item"><div class="zh">犬 T 细胞淋巴瘤的组织病理分类：用新型抗犬 CD4 抗体做免疫表型刻画</div>
+<div class="en">Histopathological classification of canine T-cell lymphoma: immunophenotypic characterization using a novel anti-dog CD4 antibody</div>
+<div class="v">Veterinary Pathology<span class="dot">/</span>IF 1.7 · JCR Q2 · 中科院 2区<span class="dot">/</span><a href="https://doi.org/10.1177/03009858261514075">链接/Link</a></div>
+<div class="note">作者制备了一种适用于犬福尔马林固定石蜡包埋组织的抗犬 CD4 抗体，在 153 例犬 T 细胞淋巴瘤中评估 CD3、CD4、CD8、CD20、CD56、颗粒酶 B（部分病例加 CD30、CD45、TIA-1、穿孔素）。皮肤与口腔的 T 细胞淋巴瘤以 CD4-CD8+（46/66，70%）或双阴（17/66，26%）为主，45/66（68%）表达细胞毒颗粒；肠道 T 细胞淋巴瘤以双阴（32/42，76%）或 CD4-CD8+（9/42，21%）为主，37/42（88%）表达细胞毒颗粒；肝脾 T 细胞淋巴瘤均为双阴且表达细胞毒颗粒（7/7）；淋巴结内 T 区淋巴瘤与 PTCL-NOS 的 CD4/CD8 表达可变。这里「antibody repertoire」指诊断用抗体种类，与免疫组库测序无关，列此备查。</div>
+</div>
+</section>
+<section class="sec"><h2>备注<span class="en">Notes</span></h2><div class="sec-rule"></div>
+<div class="notes"><ul>
+<li>窗口 2026-12-22 ~ 2026-12-25：4 条（期刊 3、预印本 1），00:00 自动扫描已写出，按规则无需重跑。</li>
+<li>Europe PMC 正常；仅 OpenAlex 403 告警，不影响 IF/分区（本地表）。</li>
+<li>预印本 1 条（bioRxiv 七鳃鳗 VLR）未在 Europe PMC 检索到，摘要取自 digest，结果段被截断，已在正文注明。</li>
+</ul></div></section>
+<section class="sec"><h2>全部条目<span class="en">All entries</span><span class="n">4</span></h2><div class="sec-rule"></div>
+<details><summary>An Approach for Identifying IGH Variants from isoD7-Aβ-Specific B Cells in Elderly Donors Based on Sorting and Immunoglobulin Repertoire Analysis</summary><div class="src">Doklady. Biochemistry and biophysics · 2026-12-23 · 期刊 Journal · IF≈1.08 · 中科院 4区</div>
+<div class="ab">Post-translationally modified forms of β-amyloid may represent distinct targets of the humoral immune response both in Alzheimer&#x27;s disease and in healthy donors. However, B cells recognizing such proteoforms remain largely uncharacterized in humans. In the present study, we developed an approach for identifying and sorting rare peripheral blood B cells that bind the Asp7-isomerized proteoform (isoD7-Aβ), followed by analysis of their immunoglobulin repertoires. To increase the specificity of selection, we used two isoD7-Aβ tetramers labeled with different fluorophores, together with a control streptavidin multimer. In two healthy elderly donors and two patients with Alzheimer&#x27;s disease, we identified both isoD7-Aβ-specific and cross-reactive B cells binding unmodified Aβ. Despite the extremely low frequency of these populations, we were able to reconstruct immunoglobulin receptor sequences from the sorted cells and identify clusters of similar immunoglobulin heavy-chain (IGH) clonotypes predominantly represented in the antigen-binding repertoires. The obtained data confirm the feasibility of repertoire analysis of rare Aβ-reactive human B cells and provide a basis for subsequent functional validation of the identified antibodies.</div>
+<div class="ab"><a href="https://doi.org/10.1134/s1607672926600703">https://doi.org/10.1134/s1607672926600703</a></div>
+</details>
+<details><summary>Characterization of Breast Milk Antibodies Following Maternal Infection and Vaccination</summary><div class="src">Clinical reviews in allergy &amp; immunology · 2026-12-23 · 期刊 Journal · IF 11.3 · JCR Q1 · 中科院 1区</div>
+<div class="ab">Breastfeeding protects infants against a broad range of infectious and non-infectious diseases, yet the immunological mechanisms underlying this protection are only beginning to be understood. Maternal infection and vaccination during pregnancy or lactation dynamically reshape the breast milk immunoglobulin repertoire (immunoglobulinome) influencing antibody isotype, subclass, specificity, and function of antibodies transferred to the infant. In this review, we examine the origins and transfer of breast milk antibodies, including the mechanisms governing their secretion into breast milk and their transfer across the intestine in human and other mammalian species. We synthesize evidence on how maternal infection and vaccination alter breast milk antibody composition including antibody quantity, pathogen neutralization, and Fragment crystallizable-mediated effector functions. We highlight major knowledge gaps regarding prematurity and functional antibody profiling. A better understanding of the breast milk immunoglobulinome will inform maternal vaccination strategies and the development of antibody-based interventions to bridge infant immunity during the vulnerable early months of life.</div>
+<div class="ab"><a href="https://doi.org/10.1007/s12016-026-09225-8">https://doi.org/10.1007/s12016-026-09225-8</a></div>
+</details>
+<details><summary>Histopathological classification of canine T-cell lymphoma: immunophenotypic characterization using a novel anti-dog CD4 antibody</summary><div class="src">Veterinary pathology · 2026-12-23 · 期刊 Journal · IF 1.7 · JCR Q2 · 中科院 2区</div>
+<div class="ab">Canine T-cell lymphomas are heterogeneous and often aggressive neoplasms; however, histopathological classification remains challenging, partly due to the limited availability of antibodies applicable to formalin-fixed paraffin-embedded tissues. To achieve precise immunophenotypic classification of canine T-cell lymphomas, it is essential to expand the antibody repertoire applicable to routine diagnosis. Here, we generated an anti-dog CD4 antibody applicable to canine formalin-fixed paraffin-embedded tissues and evaluated its expression in 153 cases of canine T-cell lymphomas. CD3, CD4, CD8, CD20, CD56, and granzyme B were evaluated in all cases, whereas CD30, CD45, TIA-1, and perforin were examined in selected cases based on histopathological and immunophenotypic features. In the skin and oral cavity, both epitheliotropic and non-epitheliotropic lymphomas were predominantly CD4-CD8+ (46/66, 70%) or CD4-CD8- (17/66, 26%), and 45/66 cases (68%) expressed cytotoxic granules. Intestinal T-cell lymphomas, including large cell and small cell lymphomas, were predominantly CD4-CD8- (32/42, 76%) or CD4-CD8+ (9/42, 21%), and 37/42 cases (88%) expressed cytotoxic granules. Hepatosplenic T-cell lymphomas consistently showed a CD4-CD8- immunophenotype with cytotoxic granule expression (7/7, 100%). In lymph nodes, CD4/CD8 expression was variable in both T-zone lymphomas (17 cases; CD4+CD8-,</div>
+<div class="ab"><a href="https://doi.org/10.1177/03009858261514075">https://doi.org/10.1177/03009858261514075</a></div>
+</details>
+<details><summary>Jawless vertebrate antigen receptors associate with platelet glycoprotein-like receptors and signal through ITAMs</summary><div class="src">bioRxiv (immunology) · 2026-12-23 · 预印本 Preprint</div>
+<div class="ab">Jawless vertebrate adaptive immunity features T-like and B-like cells expressing Variable Lymphocyte Receptors (VLRs), antigen receptors with poorly characterized complexes and downstream effectors. Sea lamprey (Petromyzon marinus) VLRA and VLRB lymphocytes differentially express Glycoprotein IX (GP9) and Glycoprotein IB-beta (GPIBB) homologs. Immunoprecipitated VLRA and VLRB associated with distinct glycoprotein family members. GPIBB-like receptors contain cytoplasmic Immunoreceptor Tyrosine-based Activation Motifs (ITAMs). Lamprey ITAM-containing chimeric antigen receptors can stimulate calcium and ERK signaling in a human T cell line, suggesting functional conservation. Expression analyses revealed parallel SRC-, SYK-, and TEC-family kinases, adaptors and other signaling proteins differentially expressed in lamprey T-like and B-like cells. Lamprey SRC- and SYK-family kinases can rescue TCR signaling in human T cell lines. Mutation of a GPIBB homolog severely reduces lamprey VLRB clonotype diversity. We propose that an ancient signal pathway evolved to interface with VLRs in jawless vertebrates and to TCRs and BCRs in jawed vertebrates.</div>
+<div class="ab"><a href="https://www.biorxiv.org/content/10.64898/2026.12.17.774920v1">https://www.biorxiv.org/content/10.64898/2026.12.17.774920v1</a></div>
+</details>
+</section>
+<footer>来源 Sources：Europe PMC（MEDLINE + 预印本库）· bioRxiv / medRxiv RSS · arXiv q-bio · OpenAlex (best effort)<br>生成 Generated 2026-12-25 09:01 (UTC+8) · 扫描 lit-scan/scan.py · 渲染 lit-scan/render.py</footer>
+</div></body></html>
